@@ -111,4 +111,4 @@ See [Pen Button Actions](Pen-Button-Actions) for more details.
 
 ## Document-level Settings
 
-See [Document-level Settings](Document-level-Settings) for more details.
+See [Document-level Settings](Document-Level-Settings) for more details.
