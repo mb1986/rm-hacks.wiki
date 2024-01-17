@@ -3,11 +3,28 @@
 ## Toolbar additions
 
 - Clock display
+
+![image](https://github.com/mb1986/rm-hacks/assets/154367947/4f5ecf76-ed7b-4722-9fab-2fa1e0775a64)
+
 - Battery and WiFi indicators
+
+![image](https://github.com/mb1986/rm-hacks/assets/154367947/57925bfe-9cda-4fa9-99af-21461460ff08)
+
 - Current page / Page count display and button
+
+![image](https://github.com/mb1986/rm-hacks/assets/154367947/d6826bc9-1fe0-41ce-b39c-ce4c6b5427e8)
+
 - Bookmarks button to toggle bookmark and show navigation grid
+
+![image](https://github.com/mb1986/rm-hacks/assets/154367947/90ed49b5-1d55-4439-a197-84dd3907b0b9)
+
 - Table of Contents button
+
+![image](https://github.com/mb1986/rm-hacks/assets/154367947/66015db5-aa4f-49be-a37a-1c1db006c971)
+
 - Brush / Tool icon (when toolbar is closed)
+
+![image](https://github.com/mb1986/rm-hacks/assets/154367947/9d78c541-4fbb-4366-987d-a7c5a0b39429)
 
 ## Navigation
 
