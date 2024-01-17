@@ -97,7 +97,22 @@
 ### Bookmarks
 
 - Tap in the top corner opposite the toolbar to toggle a bookmark for the current page.
+
+![image](https://github.com/mb1986/rm-hacks/assets/154367947/751ec481-3a6f-4a3e-855a-57b06d6ffc4f)
+
 - Long press in the top corner opposite the toolbar to create a named bookmark or to change the name of an existing one.
+
+![image](https://github.com/mb1986/rm-hacks/assets/154367947/7803e072-a820-4aa8-ba00-04a4f39a5217)
+
 - New toolbar bookmarks button showing all bookmarks in the currently open document.
+
+![image](https://github.com/mb1986/rm-hacks/assets/154367947/cb663813-64b1-4c0d-a6ec-d8c44af6e322)
+
 - Long press the bookmarks toolbar button to toggle a bookmark for the current page.
+
+![image](https://github.com/mb1986/rm-hacks/assets/154367947/67ee78c7-ee85-4d0c-8708-385995d833dc)
+
 - Long press the bookmark grid item from the bookmarks menu to rename the bookmark.
+
+![image](https://github.com/mb1986/rm-hacks/assets/154367947/65f8a81a-2d1f-4acc-b8d9-754356b7990f)
+
