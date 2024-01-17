@@ -118,6 +118,10 @@ See [Strokes](Strokes) for more details.
 
 ## Bookmarks
 
+With Bookmarks enabled, any page can be bookmarked and each bookmark can have short text to describe it.
+
+On any page, tapping the bookmarks toolbar icon will show the bookmarks navigation grid where you can jump to any bookmark.
+
 See [Bookmarks](Bookmarks) for more details.
 
 ## Pen Button Actions
