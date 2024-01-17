@@ -48,7 +48,7 @@ See [Features Overview](Features-Overview) for more details.
 
 ## Writing
 
-### Gestures
+### Gestures for writing
 
 - Swipe one finger down in the body of the page to open/close toolbar.
 - Swipe one finger down in the top left corner (right-handed)/right corner (left-handed) to switch between the last two tools.
@@ -62,7 +62,7 @@ See [Features Overview](Features-Overview) for more details.
 - Enable sleep mode by swiping up from the top of the screen (light or deep sleep selectable in Settings/Security).
 - Display `...zzZ` in the top right corner during light sleep mode instead of a big black banner.
 
-### Bookmarks
+### Bookmarks for writing
 
 - Tap in the top corner opposite the toolbar to toggle a bookmark for the current page.
 - Long press in the top corner opposite the toolbar to create a named bookmark or to change the name of an existing one.
@@ -94,6 +94,16 @@ See [Features Overview](Features-Overview) for more details.
 # Features Deep Dive
 
 ## Gestures
+
+Gestures include
+- Open / close toolbar
+- Swap the last two tools
+- Swap last tool with eraser
+- Swap the last two pen thicknesses (strokes)
+- Swap the last two colors
+- Open previous document
+- Full screen refresh
+- Sleep mode
 
 See [Gestures](Gestures) for more details.
 
