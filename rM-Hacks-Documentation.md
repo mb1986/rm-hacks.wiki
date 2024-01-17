@@ -130,4 +130,13 @@ See [Pen Button Actions](Pen-Button-Actions) for more details.
 
 ## Document-level Settings
 
+This feature allows you to toggle some settings without leaving a document.
+
+- WiFi Connection
+- All Gestures
+- Automatic Updates
+- Clock
+- Battery/WiFi Levels
+- Straight Lines
+
 See [Document-level Settings](Document-Level-Settings) for more details.
