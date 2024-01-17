@@ -12,7 +12,7 @@ to open the rM Hacks Configuration page.
 This page has entry points for
   * [General Settings](#General-Settings)
   * [Gesture Configuration](#Gesture-Configuration)
-  * [Bookmarks Configuration](#Gesture-Configuration)
+  * [Bookmarks Configuration](#Bookmarks-Configuration)
 
 ### General Settings
 
