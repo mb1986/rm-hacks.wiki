@@ -36,27 +36,63 @@
 
 ## Navigation
 
-- Bookmarks navigation grid
+- Short tap on the bookmarks button opens/closes the bookmarks navigation grid.
+
+![image](https://github.com/mb1986/rm-hacks/assets/154367947/758117fd-5d9b-43bf-b776-10f3830d51ab)
+
 - Compressed List option for document lists
+
+![image](https://github.com/mb1986/rm-hacks/assets/154367947/31416876-391b-4a8b-97d3-34171cb3450c)
+
 - Tags are alphabetized on Menu &#x21D2; Tags display
+
+![image](https://github.com/mb1986/rm-hacks/assets/154367947/666487dd-9452-42f5-83f7-ea306a887ee7)
+
 - Swipe two fingers up from the bottom of the page to cycle between two recent documents.
+
+![image](https://github.com/mb1986/rm-hacks/assets/154367947/9b19d762-c32c-465b-b488-f5805575e9df)
+
 - Tap the current page/page count numbers to open fast page scroll.
+
+![image](https://github.com/mb1986/rm-hacks/assets/154367947/b470ea49-cde0-4f3d-aec6-303a413df967)
 
 ## Writing
 
 ### Gestures
 
 - Swipe one finger down in the body of the page to open/close toolbar.
+
+![image](https://github.com/mb1986/rm-hacks/assets/154367947/caf54988-42ad-4d2b-9175-ceada76d3bde)
+
 - Swipe one finger down in the top left corner (right-handed)/right corner (left-handed) to switch between the last two tools.
+
+![image](https://github.com/mb1986/rm-hacks/assets/154367947/fe12e62b-a21f-4d68-b849-9e457fea5519)
+
 - Swipe one finger up in the top left corner (right-handed)/right corner (left-handed) to switch between the writing tool and eraser.
+
+![image](https://github.com/mb1986/rm-hacks/assets/154367947/9ddf0063-72d4-4a39-bbd5-83fac82bc662)
+
 - Swipe one finger down in the top right corner (right-handed)/left corner (left-handed) to swap the last two pen thicknesses (strokes).
+
+![image](https://github.com/mb1986/rm-hacks/assets/154367947/6a9b1888-8000-45ff-a595-96211d36b8d5)
+
 - Swipe one finger up in the top right corner (right-handed)/left corner (left-handed) to swap the last two colors.
+
+![image](https://github.com/mb1986/rm-hacks/assets/154367947/b92962d5-633e-478b-a43c-6bf90d2d0ec6)
+
 - Five-finger tap triggers screen refresh
+
+![image](https://github.com/mb1986/rm-hacks/assets/154367947/0d5e1302-eb23-41c0-b57b-fb19ad411986)
 
 ### Sleep mode
 
 - Enable sleep mode by swiping up from the top of the screen (light or deep sleep selectable in Settings/Security).
+
+![image](https://github.com/mb1986/rm-hacks/assets/154367947/4c63469b-cf0b-4660-8c1a-74917928c991)
+
 - Display `...zzZ` in the top right corner during light sleep mode instead of a big black banner.
+
+![image](https://github.com/mb1986/rm-hacks/assets/154367947/c8cc3257-e9e9-4412-a34b-ba5023e7d2e6)
 
 ### Bookmarks
 
