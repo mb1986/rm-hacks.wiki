@@ -82,6 +82,7 @@ See [Features Overview](Features-Overview) for more details.
 
 - Enable/disable WiFi Connection
 - Enable/disable All Gestures
+- Enable/disable rM1 Buttons (rM1 only)
 - Enable/disable Automatic Updates
 - Show/hide clock display
 - Show/hide Batter/WiFi Levels display
@@ -134,6 +135,7 @@ This feature allows you to toggle some settings without leaving a document.
 
 - WiFi Connection
 - All Gestures
+- rM1 Buttons (rM1 only)
 - Automatic Updates
 - Clock
 - Battery/WiFi Levels
