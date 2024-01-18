@@ -85,7 +85,7 @@ See [Features Overview](Features-Overview) for more details.
 - Enable/disable rM1 Buttons (rM1 only)
 - Enable/disable Automatic Updates
 - Show/hide clock display
-- Show/hide Batter/WiFi Levels display
+- Show/hide Battery/WiFi Levels display
 - Enable/disable Straight Lines
 
 ### Miscellaneous
