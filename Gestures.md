@@ -62,10 +62,11 @@ Turn on light sleep mode from the Menu &#x21D2; Settings &#x21D2; Security page.
 
 Adds a new page on a double tap on edge (left or right) and go to this page.
 
-![Add page on edge double tap](https://github.com/knox-dawson/rm-hacks/assets/154367947/806e38fa-22ac-46f4-8449-e6067d151a01)
+![Add page on edge double tap](https://github.com/mb1986/rm-hacks/assets/154367947/1b98d1f4-6864-489b-9901-b381e92d0b68)
 
 ## Remove on double tap (new in 0.0.9)
 
 Double tap on an empty page removes this empty page
 
-![Remove empty page on double tap](https://github.com/knox-dawson/rm-hacks/assets/154367947/660beeb8-0b8d-4f6e-bd50-0a69ff9f1767)
+![Remove empty page on double tap](https://github.com/mb1986/rm-hacks/assets/154367947/cb79f57b-40a7-49d3-b0cc-1d1974aeda91)
+
