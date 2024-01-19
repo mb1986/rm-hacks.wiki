@@ -1,4 +1,4 @@
-# [rM Hacks Documentation](rM-Hacks-Documentation) Features Overview
+# [rM Hacks Documentation](rM-Hacks-Documentation-0.0.8) Features Overview
 
 ## Toolbar additions
 
