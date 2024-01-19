@@ -103,6 +103,10 @@ See [Features Overview](Features-Overview) for more details.
 - Long press the bookmarks toolbar button to toggle a bookmark for the current page.
 - Long press the bookmark grid item from the bookmarks menu to rename the bookmark.
 
+#### Miscellaneous
+
+- New notebook name defaults to the current date and time (format: `yyyy-mm-dd_hhmmss`).
+
 ### Settings
 
 #### Settings / Configurations menus under
@@ -120,10 +124,6 @@ See [Features Overview](Features-Overview) for more details.
 - Show/hide clock display
 - Show/hide Battery/WiFi Levels display
 - Enable/disable Straight Lines
-
-#### Miscellaneous
-
-- New notebook name defaults to the current date and time (format: `yyyy-mm-dd_hhmmss`).
 
 --------------------------------------------------
 
