@@ -8,7 +8,7 @@
 
 - Decreased toolbar width (new in 0.0.9)
 
-![Default toolbar width](https://github.com/knox-dawson/rm-hacks/assets/154367947/b867b7c0-a539-4944-9827-57992af97efc) ![Decreased toolbar width](https://github.com/knox-dawson/rm-hacks/assets/154367947/2bd50581-f04c-4fc7-a167-c4b1135d4263)
+![Default toolbar width](https://github.com/mb1986/rm-hacks/assets/154367947/451b3028-5b08-4bf9-bc21-e7c08ebcfe2c) ![Decreased toolbar width](https://github.com/mb1986/rm-hacks/assets/154367947/aea9a112-743b-4d6f-b4d5-4fb8afe88f22)
 
 - When the toolbar is closed a brush/tool icon displays instead of the default open/close icon.
 
@@ -29,7 +29,7 @@
 
 - Jump straight to the tags view (new in 0.0.9)
 
-![Jump straight to the tags view](https://github.com/knox-dawson/rm-hacks/assets/154367947/f3408b2b-ccac-4dcc-b5c1-7578dd80e10a)
+![Jump straight to the tags view](https://github.com/mb1986/rm-hacks/assets/154367947/1d3640f9-a0f1-4bd1-b9be-b2bfb74836d5)
 
 - Bookmarks button to toggle bookmark and show navigation grid displays between the tags and layers icons.
 
@@ -77,7 +77,7 @@
 
 - Jump straight to the tags view (new in 0.0.9)
 
-![Jump straight to the tags view](https://github.com/knox-dawson/rm-hacks/assets/154367947/f3408b2b-ccac-4dcc-b5c1-7578dd80e10a)
+![Jump straight to the tags view](https://github.com/mb1986/rm-hacks/assets/154367947/1d3640f9-a0f1-4bd1-b9be-b2bfb74836d5)
 
 --------------------------------------------------
 
@@ -111,11 +111,11 @@
 
 - Add page on edge double tap (new in 0.0.9)
 
-![Add page on edge double tap](https://github.com/knox-dawson/rm-hacks/assets/154367947/806e38fa-22ac-46f4-8449-e6067d151a01)
+![Add page on edge double tap](https://github.com/mb1986/rm-hacks/assets/154367947/1b98d1f4-6864-489b-9901-b381e92d0b68)
 
 - Remove current empty page on double tap (new in 0.0.9)
 
-![Remove empty page on double tap](https://github.com/knox-dawson/rm-hacks/assets/154367947/660beeb8-0b8d-4f6e-bd50-0a69ff9f1767)
+![Remove empty page on double tap](https://github.com/mb1986/rm-hacks/assets/154367947/cb79f57b-40a7-49d3-b0cc-1d1974aeda91)
 
 ### Sleep mode
 
