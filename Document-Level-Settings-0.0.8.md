@@ -1,4 +1,4 @@
-# [rM Hacks Documentation](rM-Hacks-Documentation) Document-Level Settings
+# [rM Hacks Documentation](rM-Hacks-Documentation-0.0.8) Document-Level Settings
 
 When you enable Document-level toggle buttons, more entries appear in the Export / Share menu.
 
