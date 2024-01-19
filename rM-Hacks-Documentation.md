@@ -69,6 +69,7 @@ See [Features Overview](Features-Overview) for more details.
 - Compressed List option for document lists
 - Tags are alphabetized on Menu &#x21D2; Tags display
 - Jump straight to the tags view (new in 0.0.9)
+- Persist the tags filter (new in 0.0.9)
 - Swipe two fingers up from the bottom of the page to cycle between two recent documents.
 - Tap the current page/page count numbers to open fast page scroll.
 - Screen orientation button (new in 0.0.9)
@@ -101,10 +102,6 @@ See [Features Overview](Features-Overview) for more details.
 - Long press in the top corner opposite the toolbar to create a named bookmark or to change the name of an existing one.
 - Long press the bookmarks toolbar button to toggle a bookmark for the current page.
 - Long press the bookmark grid item from the bookmarks menu to rename the bookmark.
-
-#### Miscellaneous
-
-- Persist the tags filter (new in 0.0.9)
 
 ### Settings
 
