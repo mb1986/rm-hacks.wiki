@@ -1,4 +1,4 @@
-# [rM Hacks Documentation](rM-Hacks-Documentation) Bookmarks
+# [rM Hacks Documentation](rM-Hacks-Documentation-0.0.8) Bookmarks
 
 ## Bookmarks Configuration
 
