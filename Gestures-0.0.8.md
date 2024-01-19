@@ -1,4 +1,4 @@
-# [rM Hacks Documentation](rM-Hacks-Documentation) Gestures
+# [rM Hacks Documentation](rM-Hacks-Documentation-0.0.8) Gestures
 
 ## Open / close toolbar
 
