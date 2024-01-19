@@ -19,6 +19,8 @@ For all the writing tools except highligher, the sizes are
 
 ![More stroke sizes, writing tools](https://github.com/mb1986/rm-hacks/assets/154367947/12b0a4b6-0cc5-4415-8bc9-af26f641a009)
 
+--------------------------------------------------
+
 ## Eraser
 
 For the eraser, the sizes are
