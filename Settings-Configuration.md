@@ -7,7 +7,7 @@ After installing rM Hacks (see [README](https://github.com/mb1986/rm-hacks?tab=r
 
 to open the rM Hacks Configuration page.
 
-![rM Hacks Configuration page](https://github.com/knox-dawson/rm-hacks/assets/154367947/c9d353f9-4e0d-4520-92e6-75091d8f1cdd)
+![rM Hacks Configuration page](https://github.com/mb1986/rm-hacks/assets/154367947/7e0b2c9f-3a8a-471b-80af-f9f2541c7903)
 
 This page has entry points for
   * [General Settings](#General-Settings)
@@ -24,29 +24,29 @@ This page has entry points for
 
 When this setting is on, an additional Compressed List menu option is available to display a more compressed files list.
 
-![Compressed files list](https://github.com/knox-dawson/rm-hacks/assets/154367947/b1c7d9fd-4420-4021-9004-240779953e44)
+![Compressed files list](https://github.com/mb1986/rm-hacks/assets/154367947/16934978-4722-4299-a185-82d67b987cd2)
 
 ### Alphabetize tags filter list
 
 When this setting is off, the default tag order (newest first?) displays in the Menu &#x21D2; Tags filter list.
 
-![Default tags filter list](https://github.com/knox-dawson/rm-hacks/assets/154367947/fcd122bb-972c-49df-9333-ebedbea5755a)
+![Default tags filter list](https://github.com/mb1986/rm-hacks/assets/154367947/f7e86cb0-d4e8-48d8-a4c9-294b16445099)
 
 When this setting is on, the tags display in alphabetical order.
 
-![Alphabetized tags filter list](https://github.com/knox-dawson/rm-hacks/assets/154367947/1dc7fd4b-f405-41dc-9fb7-142bcdb40f7f)
+![Alphabetized tags filter list](https://github.com/mb1986/rm-hacks/assets/154367947/2d2496bf-08fa-493d-b57d-4399f2a8d407)
 
 ### Screen orientation button (new in 0.0.9)
 
 A new icon button shows above the documents list. Press this button to cycle through all four screen orientation modes (two portrait modes, two landscape modes)
 
-![Screen orientation button](https://github.com/knox-dawson/rm-hacks/assets/154367947/25d8a633-5846-4358-9e84-29eeafb16fa2)
+![Screen orientation button](https://github.com/mb1986/rm-hacks/assets/154367947/36554ede-934b-4d94-b4df-b14becb6ff20)
 
 ### Persist the tags filter (new in 0.0.9)
 
 Maintains the selection of tags used for filtering in the Menu &#x21D2; Tags view.
 
-![image](https://github.com/knox-dawson/rm-hacks/assets/154367947/25b8e095-9cf1-4ca2-a9dd-f8604f994772)
+![Persist the tags filterimage](https://github.com/mb1986/rm-hacks/assets/154367947/effea6b7-ff38-42a3-945f-47048a0c0d9b)
 
 ### Replace the sleep-mode black banner with '...zzZ'
 
@@ -74,7 +74,7 @@ When this setting is on, the close button will not appear, but it is still possi
 
 Hides the new page button when you swipe to next page and creates new pages automatically.
 
-![Hide new page button](https://github.com/knox-dawson/rm-hacks/assets/154367947/2a1c7254-46bb-4a51-b01a-bb5e4716856b)
+![Hide new page button](https://github.com/mb1986/rm-hacks/assets/154367947/2af65556-a39a-4fb6-a1b6-9c3eb59910fd)
 
 ### Hide page numbers
 
@@ -110,8 +110,7 @@ Enables a clock (_HH_:_MM_) to display at the top of the toolbar.
 
 The toolbar width is decreased to 75% of its original size.
 
-![Default toolbar width](https://github.com/knox-dawson/rm-hacks/assets/154367947/b867b7c0-a539-4944-9827-57992af97efc) ![Decreased toolbar width](https://github.com/knox-dawson/rm-hacks/assets/154367947/2bd50581-f04c-4fc7-a167-c4b1135d4263)
-
+![Default toolbar width](https://github.com/mb1986/rm-hacks/assets/154367947/451b3028-5b08-4bf9-bc21-e7c08ebcfe2c) ![Decreased toolbar width](https://github.com/mb1986/rm-hacks/assets/154367947/aea9a112-743b-4d6f-b4d5-4fb8afe88f22)
 
 ### Show current brush icon
 
@@ -152,7 +151,7 @@ When this setting is on, if a document has a table of contents, a table-of-conte
 
 Long-pressing the tags toolbar button in an open document closes it and jumps to the Menu/Tags view.
 
-![Jump straight to the tags view](https://github.com/knox-dawson/rm-hacks/assets/154367947/367b330c-cdec-4fc9-ab0a-2cdc3cec4061)
+![Jump straight to the tags view](https://github.com/mb1986/rm-hacks/assets/154367947/1d3640f9-a0f1-4bd1-b9be-b2bfb74836d5)
 
 ### Document-level toggle buttons
 
@@ -178,7 +177,7 @@ Enables battery level and WiFi signal strength indicators to display at the bott
 
 This setting enables bookmarks feature for documents.  Note that in rM Hacks version 0.0.9, the bookmarks tool appears lower down in the toolbar.
 
-![Bookmarks tool](https://github.com/knox-dawson/rm-hacks/assets/154367947/97004876-3b57-443e-8cda-78ce62daf805)
+![Bookmarks tool](https://github.com/mb1986/rm-hacks/assets/154367947/18300c3b-a9f4-4e2e-a63e-87f503c61606)
 
 ### Bookmarks corner tap
 
@@ -256,11 +255,12 @@ Tap with all five fingers to trigger a whole screen refresh.
 
 Adds a new page on a double tap on edge (left or right) and go to this page.
 
-![Add page on edge double tap](https://github.com/knox-dawson/rm-hacks/assets/154367947/806e38fa-22ac-46f4-8449-e6067d151a01)
+![Add page on edge double tap](https://github.com/mb1986/rm-hacks/assets/154367947/1b98d1f4-6864-489b-9901-b381e92d0b68)
 
 ### Remove on double tap (new in 0.0.9)
 
 Double tap on an empty page removes this empty page
 
-![Remove empty page on double tap](https://github.com/knox-dawson/rm-hacks/assets/154367947/660beeb8-0b8d-4f6e-bd50-0a69ff9f1767)
+![Remove empty page on double tap](https://github.com/mb1986/rm-hacks/assets/154367947/cb79f57b-40a7-49d3-b0cc-1d1974aeda91)
+
 
