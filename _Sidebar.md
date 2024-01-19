@@ -1,0 +1,23 @@
+- [Home](Home)
+
+## Coming soon (0.0.9)
+
+- [rM Hacks Documentation](rM-Hacks-Documentation)
+  - [Settings Configuration](Settings-Configuration)
+  - [Features Overview](Features-Overview)
+    - [Gestures](Gestures)
+    - [Strokes](Strokes)
+    - [Bookmarks](Bookmarks)
+    - [Pen Button Actions](Pen-Button-Actions)
+    - [Document Level Settings](Document-Level-Settings)
+
+## Current 0.0.8
+
+- [rM Hacks Documentation](rM-Hacks-Documentation-0.0.8)
+  - [Settings Configuration](Settings-Configuration-0.0.8)
+  - [Features Overview](Features-Overview-0.0.8)
+    - [Gestures](Gestures-0.0.8)
+    - [Strokes](Strokes-0.0.8)
+    - [Bookmarks](Bookmarks-0.0.8)
+    - [Pen Button Actions](Pen-Button-Actions-0.0.8)
+    - [Document Level Settings](Document-Level-Settings-0.0.8)
