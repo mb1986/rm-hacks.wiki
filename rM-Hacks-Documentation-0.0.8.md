@@ -21,13 +21,13 @@ After installing rM Hacks, tap
 
 This displays the rM Hacks Configuration page.
 
-See [Settings / Configuration](Settings---Configuration) for more details.
+See [Settings / Configuration](Settings-Configuration-0.0.8) for more details.
 
 # Features Overview
 
 Below is a brief listing of features.
 
-See [Features Overview](Features-Overview) for more details.
+See [Features Overview](Features-Overview-0.0.8) for more details.
 
 ## Toolbar additions
 
@@ -106,7 +106,7 @@ Gestures include
 - Full screen refresh
 - Sleep mode
 
-See [Gestures](Gestures) for more details.
+See [Gestures](Gestures-0.0.8) for more details.
 
 ## Strokes
 
@@ -115,7 +115,7 @@ rM Hacks adds additional stroke sizes (line thicknesses).
 - five additional sizes for writing tools
 - three additionsl sizes for the eraser
 
-See [Strokes](Strokes) for more details.
+See [Strokes](Strokes-0.0.8) for more details.
 
 ## Bookmarks
 
@@ -123,11 +123,11 @@ With Bookmarks enabled, any page can be bookmarked and each bookmark can have sh
 
 On any page, tapping the bookmarks toolbar icon will show the bookmarks navigation grid where you can jump to any bookmark.
 
-See [Bookmarks](Bookmarks) for more details.
+See [Bookmarks](Bookmarks-0.0.8) for more details.
 
 ## Pen Button Actions
 
-See [Pen Button Actions](Pen-Button-Actions) for more details.
+See [Pen Button Actions](Pen-Button-Actions-0.0.8) for more details.
 
 ## Document-level Settings
 
@@ -141,4 +141,4 @@ This feature allows you to toggle some settings without leaving a document.
 - Battery/WiFi Levels
 - Straight Lines
 
-See [Document-level Settings](Document-Level-Settings) for more details.
+See [Document-level Settings](Document-Level-Settings-0.0.8) for more details.
