@@ -10,6 +10,8 @@
    - [Pen Button Actions](#pen-button-actions)
    - [Document-level Settings](#document-level-settings)
 
+--------------------------------------------------
+
 ## Installation
 
 > [!NOTE]  
@@ -26,6 +28,8 @@
 >
 > Also see installation instructions in the [README](https://github.com/mb1986/rm-hacks/blob/main/README.md).
 
+--------------------------------------------------
+
 ## Settings / Configuration
 
 After installing rM Hacks, tap
@@ -36,6 +40,8 @@ After installing rM Hacks, tap
 This displays the rM Hacks Configuration page.
 
 See [Settings / Configuration](Settings-Configuration) for more details.
+
+--------------------------------------------------
 
 ## Features Overview
 
@@ -121,6 +127,8 @@ See [Features Overview](Features-Overview) for more details.
 #### Miscellaneous
 
 - New notebook name defaults to the current date and time (format: `yyyy-mm-dd_hhmmss`).
+
+--------------------------------------------------
 
 ## Features Deep Dive
 
