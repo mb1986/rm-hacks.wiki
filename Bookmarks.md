@@ -36,7 +36,7 @@ Whether the icon appears or not, a long press in this area will open the Rename 
 
 ![Long press in corner opposite toolbar for named bookmark](https://github.com/mb1986/rm-hacks/assets/154367947/7803e072-a820-4aa8-ba00-04a4f39a5217)
 
-That name will appear in the bookmarks navigaion grid along with the page number.
+That name will appear in the bookmarks navigation grid along with the page number.
 
 ![Bookmark name appears in navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/00586684-829c-4987-8651-0b0ee1cda54c)
 
