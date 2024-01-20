@@ -1,9 +1,9 @@
 # rM Hacks Documentation
 
-1. [Installation](#installation)
-1. [Settings / Configuration](#settings--configuration)
-1. [Features Overview](#features-overview)
-1. [Features Deep Dive](#features-deep-dive)
+- [Installation](#installation)
+- [Settings / Configuration](#settings--configuration)
+- [Features Overview](#features-overview)
+- [Features Deep Dive](#features-deep-dive)
    - [Gestures](#gestures)
    - [Strokes](#strokes)
    - [Bookmarks](#bookmarks)
