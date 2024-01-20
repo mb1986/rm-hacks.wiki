@@ -113,7 +113,7 @@ See [Gestures](Gestures-0.0.8) for more details.
 rM Hacks adds additional stroke sizes (line thicknesses).
 
 - five additional sizes for writing tools
-- three additionsl sizes for the eraser
+- three additional sizes for the eraser
 
 See [Strokes](Strokes-0.0.8) for more details.
 
