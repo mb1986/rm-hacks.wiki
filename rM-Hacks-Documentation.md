@@ -61,7 +61,7 @@ See [Features Overview](Features-Overview) for more details.
 - Table of Contents button
 - Brush / Tool icon (when toolbar is closed)
 - Jump straight to the tags view (new in 0.0.9)
-- Document-level toogle buttons in the export/share popout
+- Document-level toggle buttons in the export/share popout
 
 ### Navigation
 
