@@ -2,7 +2,7 @@
 
 When you enable Document-level toggle buttons, more entries appear in the Export / Share menu.
 
-![Docuement level toggle buttons](https://github.com/mb1986/rm-hacks/assets/154367947/70f190f1-4f4d-46ee-a1b2-0aaee6ef3094)
+![Document level toggle buttons](https://github.com/mb1986/rm-hacks/assets/154367947/70f190f1-4f4d-46ee-a1b2-0aaee6ef3094)
 
 This allows you to toggle these settings without leaving the document.
 
