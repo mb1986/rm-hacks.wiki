@@ -6,7 +6,7 @@ By default, there are three stroke sizes (line thicknesses) for all the writing 
 
 rM Hacks adds additional stroke sizes, five additional for the writing tools and three additional for the eraser.
 
-For all the writing tools except highligher, the sizes are
+For all the writing tools except highlighter, the sizes are
 
 - Thinner (0.5)
 - Thin (1)
