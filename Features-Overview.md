@@ -103,7 +103,7 @@
 
 - Swipe one finger up in the top right corner (right-handed)/left corner (left-handed) to swap the last two colors.
 
-![Sipe one finger up in corner opposite toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/b92962d5-633e-478b-a43c-6bf90d2d0ec6)
+![Swipe one finger up in corner opposite toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/b92962d5-633e-478b-a43c-6bf90d2d0ec6)
 
 - Five-finger tap triggers screen refresh
 
