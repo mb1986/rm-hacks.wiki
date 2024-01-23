@@ -104,7 +104,7 @@ When this setting is on, new notebooks are named with the current date in the fo
 
 Enables a clock (_HH_:_MM_) to display at the top of the toolbar.
 
-![Clock display in toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/4f5ecf76-ed7b-4722-9fab-2fa1e0775a64)
+![Clock display in toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/0c71da9e-9467-4bac-98a9-4a10fed4ca96)
 
 ### Decrease toolbar width (new in 0.0.9)
 
@@ -151,7 +151,7 @@ When this setting is on, if a document has a table of contents, a table-of-conte
 
 Long-pressing the tags toolbar button in an open document closes it and jumps to the Menu/Tags view.
 
-![Jump straight to the tags view](https://github.com/mb1986/rm-hacks/assets/154367947/1d3640f9-a0f1-4bd1-b9be-b2bfb74836d5)
+![Jump straight to the tags view](https://github.com/mb1986/rm-hacks/assets/154367947/72257e94-5839-480f-a530-d7fe3f4cbc05)
 
 ### Document-level toggle buttons
 
@@ -167,7 +167,7 @@ When this setting is on, more options are available in this menu, allowing you t
 
 Enables battery level and WiFi signal strength indicators to display at the bottom of the toolbar.
 
-![Battery / WiFi display in toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/57925bfe-9cda-4fa9-99af-21461460ff08)
+![Battery / WiFi display in toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/9e473d88-fcad-49cb-92b3-add636a421ce)
 
 ------------------------------------------------------------
 
@@ -205,37 +205,37 @@ This setting adds 'Last Page' to the bookmarks grid.
 
 Swipe one finger down to open or close the toolbar.
 
-![Gesture to toggle toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/605fc34f-f402-4354-b925-e92b8ed067a8)
+![Gesture to toggle toolbar, one finger down in center](https://github.com/mb1986/rm-hacks/assets/154367947/d8bf0715-2327-4568-8ff7-2fb65480c219)
 
 ### Gesture to swap last two tools
 
 Swipe one finger down in the corner closest to the toolbar to switch between the last two tools.
 
-![Gesture to swap last two tools](https://github.com/mb1986/rm-hacks/assets/154367947/b15b1fa1-7991-4f79-a61c-d80de2c6794c)
+![Gesture to swap last two tools, one finger down upper left](https://github.com/mb1986/rm-hacks/assets/154367947/f6ad56c8-da6c-4889-8dd9-3aae51ecb542)
 
 ### Gesture to swap last tool with eraser
 
 Swipe one finger up in the corner closest to the toolbar to switch to the eraser and back.
 
-![Gesture to swap tool with eraser](https://github.com/mb1986/rm-hacks/assets/154367947/5142ce04-eeee-49d4-8702-7818459313cb)
+![Gesture to swap tool with eraser, one finger up-upper left](https://github.com/mb1986/rm-hacks/assets/154367947/d75d0f29-ad3f-45fd-a2c9-8ccb44640097)
 
 ### Gesture to swap the last two pen strokes
 
 Swipe one finger down in the corner opposite the toolbar to switch between the last two pen strokes.
 
-![Gesture to swap the last two pen strokes](https://github.com/mb1986/rm-hacks/assets/154367947/ac9c592b-2d77-40aa-801e-1d0e75d59678)
+![Gesture to swap the last two pen strokes, one finger down upper right-25](https://github.com/mb1986/rm-hacks/assets/154367947/74fc768d-1c2f-4ce6-bc13-96d121c9c6b0)
 
 ### Gesture to swap the last two colors
 
 Swipe one finger up in the corner opposite the toolbar to switch between the last two colors.
 
-![Gesture to swap the last two colors](https://github.com/mb1986/rm-hacks/assets/154367947/89917c8d-dc7a-463a-8073-d2a4a8c612a4)
+![Gesture to swap the last two colors, one finger up upper right](https://github.com/mb1986/rm-hacks/assets/154367947/8c0d1199-8925-440a-906e-4a8988efd81e)
 
 ### Gesture to open previous document
 
 Swipe two fingers up from the bottom of the page to open previously edited document.
 
-![Gesture to open previous document](https://github.com/mb1986/rm-hacks/assets/154367947/8e3faa79-c75b-4a60-b18b-fa765cd86247)
+![Gesture to open previous document, two fingers up from bottom](https://github.com/mb1986/rm-hacks/assets/154367947/da8dfd70-5c72-479e-b762-279e656be361)
 
 ### Gesture to put the device into light sleep mode
 
@@ -243,24 +243,22 @@ Swipe on finger up from the top of the page to enable light sleep mode.
 
 Turn on light sleep mode from the Menu &#x21D2; Settings &#x21D2; Security page.  If light sleep is not turned on, this gesture will put the device into normal sleep mode.
 
-![Gesture to put the device into light sleep mode](https://github.com/mb1986/rm-hacks/assets/154367947/db94a6e8-2a17-4535-8922-e3f7c1cd48b4)
+![Gesture to put the device into sleep mode, one finger up at top](https://github.com/mb1986/rm-hacks/assets/154367947/de5d0348-d637-41c8-9ed9-d41b01d872ca)
 
 ### Gesture to force screen refresh
 
 Tap with all five fingers to trigger a whole screen refresh.
 
-![Gesture to force screen refresh](https://github.com/mb1986/rm-hacks/assets/154367947/f387b25e-67b3-451f-9fc1-9839cf7fb180)
+![Gesture to force screen refresh, five finger tap](https://github.com/mb1986/rm-hacks/assets/154367947/ca799093-f561-43e7-8317-f80e744a2aac)
 
 ### Add page on edge double tap (new in 0.0.9)
 
 Adds a new page on a double tap on edge (left or right) and go to this page.
 
-![Add page on edge double tap](https://github.com/mb1986/rm-hacks/assets/154367947/1b98d1f4-6864-489b-9901-b381e92d0b68)
+![Add page on edge double tap, left and right](https://github.com/mb1986/rm-hacks/assets/154367947/921a1f34-b8e7-4c5f-81e2-ac3ba99987b9)
 
 ### Remove on double tap (new in 0.0.9)
 
 Double tap on an empty page removes this empty page
 
-![Remove empty page on double tap](https://github.com/mb1986/rm-hacks/assets/154367947/cb79f57b-40a7-49d3-b0cc-1d1974aeda91)
-
-
+![Remove empty page on double tap in center](https://github.com/mb1986/rm-hacks/assets/154367947/e69ded81-eb5b-46da-9a43-a578332741f7)
