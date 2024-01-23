@@ -1,8 +1,12 @@
 # [rM Hacks Documentation](rM-Hacks-Documentation-0.0.8) Bookmarks
 
+<section>
+
 ## Bookmarks Configuration
 
 ![Bookmarks Configuration](https://github.com/mb1986/rm-hacks/assets/154367947/e4d942b5-ebaf-4429-993f-3bc81b53bf99)
+
+</section>
 
 ### Bookmarks
 
