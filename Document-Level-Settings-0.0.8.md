@@ -17,3 +17,5 @@ This allows you to toggle these settings without leaving the document.
 - Clock
 - Battery/WiFi Levels
 - Straight Lines
+
+
