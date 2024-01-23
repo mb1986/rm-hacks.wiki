@@ -157,11 +157,11 @@ Long-pressing the tags toolbar button in an open document closes it and jumps to
 
 When this setting is off, the default document share options are available.
 
-![Default share options](https://github.com/mb1986/rm-hacks/assets/154367947/6f27cc16-8ad9-4b26-b978-2a94928953d2)
+![Default share options](https://github.com/mb1986/rm-hacks/assets/154367947/ed51c4d1-a465-4270-9ebb-f6b611980a2f)
 
 When this setting is on, more options are available in this menu, allowing you to change some settings without exiting the document.
 
-![Document level toggle buttons](https://github.com/mb1986/rm-hacks/assets/154367947/70f190f1-4f4d-46ee-a1b2-0aaee6ef3094)
+![Document level toggle buttons](https://github.com/mb1986/rm-hacks/assets/154367947/b1803418-82b4-4d2e-9d76-8812856deba7)
 
 ### Document battery and wifi icons
 
