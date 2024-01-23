@@ -1,3 +1,5 @@
+# rM Hacks Documentation
+
 1. [Installation](#installation)
 1. [Settings / Configuration](#settings--configuration)
 1. [Features Overview](#features-overview)
@@ -8,11 +10,13 @@
    - [Pen Button Actions](#pen-button-actions)
    - [Document-level Settings](#document-level-settings)
 
-# Installation
+## Installation
 
 For installation instructions, see [README](https://github.com/mb1986/rm-hacks/blob/main/README.md).
 
-# Settings / Configuration
+----------------------------------------------
+
+## Settings / Configuration
 
 After installing rM Hacks, tap
   - &#x2630; Menu
@@ -23,13 +27,15 @@ This displays the rM Hacks Configuration page.
 
 See [Settings / Configuration](Settings-Configuration-0.0.8) for more details.
 
-# Features Overview
+----------------------------------------------
+
+## Features Overview
 
 Below is a brief listing of features.
 
 See [Features Overview](Features-Overview-0.0.8) for more details.
 
-## Toolbar additions
+### Toolbar additions
 
 - Clock display
 - Battery and WiFi indicators
@@ -38,7 +44,7 @@ See [Features Overview](Features-Overview-0.0.8) for more details.
 - Table of Contents button
 - Brush / Tool icon (when toolbar is closed)
 
-## Navigation
+### Navigation
 
 - Bookmarks navigation grid
 - Compressed List option for document lists
@@ -46,9 +52,9 @@ See [Features Overview](Features-Overview-0.0.8) for more details.
 - Swipe two fingers up from the bottom of the page to cycle between two recent documents.
 - Tap the current page/page count numbers to open fast page scroll.
 
-## Writing
+### Writing
 
-### Gestures for writing
+#### Gestures for writing
 
 - Swipe one finger down in the body of the page to open/close toolbar.
 - Swipe one finger down in the top left corner (right-handed)/right corner (left-handed) to switch between the last two tools.
@@ -57,12 +63,12 @@ See [Features Overview](Features-Overview-0.0.8) for more details.
 - Swipe one finger up in the top right corner (right-handed)/left corner (left-handed) to swap the last two colors.
 - Five-finger tap triggers screen refresh
 
-### Sleep mode
+#### Sleep mode
 
 - Enable sleep mode by swiping up from the top of the screen (light or deep sleep selectable in Settings/Security).
 - Display `...zzZ` in the top right corner during light sleep mode instead of a big black banner.
 
-### Bookmarks for writing
+#### Bookmarks for writing
 
 - Tap in the top corner opposite the toolbar to toggle a bookmark for the current page.
 - Long press in the top corner opposite the toolbar to create a named bookmark or to change the name of an existing one.
@@ -70,15 +76,15 @@ See [Features Overview](Features-Overview-0.0.8) for more details.
 - Long press the bookmarks toolbar button to toggle a bookmark for the current page.
 - Long press the bookmark grid item from the bookmarks menu to rename the bookmark.
 
-## Settings
+### Settings
 
-### Settings / Configurations menus under
+#### Settings / Configurations menus under
 
 - &#x2630; Menu
 - &#x2699; Settings
 - <sup>&#x2699;</sup><sub>&#x2699;</sub> rM Hacks
 
-### Document-level toggle buttons (accessible through the _Share and Convert_ menu):
+#### Document-level toggle buttons (accessible through the _Share and Convert_ menu):
 
 - Enable/disable WiFi Connection
 - Enable/disable All Gestures
@@ -88,13 +94,15 @@ See [Features Overview](Features-Overview-0.0.8) for more details.
 - Show/hide Battery/WiFi Levels display
 - Enable/disable Straight Lines
 
-### Miscellaneous
+#### Miscellaneous
 
 - New notebook name defaults to the current date and time (format: `yyyy-mm-dd_hhmmss`).
 
-# Features Deep Dive
+----------------------------------------------
 
-## Gestures
+## Features Deep Dive
+
+### Gestures
 
 Gestures include
 - Open / close toolbar
@@ -108,7 +116,7 @@ Gestures include
 
 See [Gestures](Gestures-0.0.8) for more details.
 
-## Strokes
+### Strokes
 
 rM Hacks adds additional stroke sizes (line thicknesses).
 
@@ -117,7 +125,7 @@ rM Hacks adds additional stroke sizes (line thicknesses).
 
 See [Strokes](Strokes-0.0.8) for more details.
 
-## Bookmarks
+### Bookmarks
 
 With Bookmarks enabled, any page can be bookmarked and each bookmark can have short text to describe it.
 
@@ -125,11 +133,11 @@ On any page, tapping the bookmarks toolbar icon will show the bookmarks navigati
 
 See [Bookmarks](Bookmarks-0.0.8) for more details.
 
-## Pen Button Actions
+### Pen Button Actions
 
 See [Pen Button Actions](Pen-Button-Actions-0.0.8) for more details.
 
-## Document-level Settings
+### Document-level Settings
 
 This feature allows you to toggle some settings without leaving a document.
 
@@ -142,3 +150,5 @@ This feature allows you to toggle some settings without leaving a document.
 - Straight Lines
 
 See [Document-level Settings](Document-Level-Settings-0.0.8) for more details.
+
+
