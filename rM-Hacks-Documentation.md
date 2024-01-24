@@ -1,17 +1,5 @@
 # rM Hacks Documentation
 
-- [Installation](#installation)
-- [Settings / Configuration](#settings--configuration)
-- [Features Overview](#features-overview)
-- [Features Deep Dive](#features-deep-dive)
-   - [Gestures](#gestures)
-   - [Strokes](#strokes)
-   - [Bookmarks](#bookmarks)
-   - [Pen Button Actions](#pen-button-actions)
-   - [Document-level Settings](#document-level-settings)
-
---------------------------------------------------
-
 ## Installation
 
 > [!NOTE]  
@@ -19,7 +7,7 @@
 >
 > An alpha release of version 0.0.9 is available by entering this command on the tablet's ssh command line:
 > ```
-> sh -c "$(wget https://raw.githubusercontent.com/mb1986/rm-hacks/main/install.sh -O-)" _ patch 0.0.9-alpha.6
+> sh -c "$(wget https://raw.githubusercontent.com/mb1986/rm-hacks/main/install.sh -O-)" _ patch 0.0.9-alpha.7
 > ```
 >
 > If instead, you want to read the version 0.0.8 documentation, see
@@ -49,6 +37,7 @@ Below is a brief listing of features.
 
 See [Features Overview](Features-Overview) for more details.
 
+
 ### Toolbar additions
 
 - Decrease toolbar width (new in 0.0.9)
@@ -58,10 +47,16 @@ See [Features Overview](Features-Overview) for more details.
 - Current page / Page count display and button
 - Bookmarks button to toggle bookmark and show navigation grid
   - Bookmarks button lower in the toolbar (new in 0.0.9)
+  - Bookmark rename input now in the header at the top of the screen (new in 0.0.9)
 - Table of Contents button
 - Brush / Tool icon (when toolbar is closed)
+  - Add colors abbreviations to the color icon (new in 0.0.9)
+  - Add a setting to hide the document toggle for toolbar (new in 0.0.9)
 - Jump straight to the tags view (new in 0.0.9)
 - Document-level toggle buttons in the export/share popout
+- Quicktools bar to store shortcut to tools (new in 0.0.9)
+- Quicktools button in toolbar (new in 0.0.9)
+- Add a setting to hide the toolbar header (new in 0.0.9)
 
 ### Navigation
 
@@ -98,6 +93,7 @@ See [Features Overview](Features-Overview) for more details.
 
 - Toolbar bookmarks button showing all bookmarks in the currently open document.
   - Bookmarks button lower in the toolbar (new in 0.0.9)
+  - Bookmark rename input now in the header at the top of the screen (new in 0.0.9)
 - Tap in the top corner opposite the toolbar to toggle a bookmark for the current page.
 - Long press in the top corner opposite the toolbar to create a named bookmark or to change the name of an existing one.
 - Long press the bookmarks toolbar button to toggle a bookmark for the current page.
@@ -106,6 +102,7 @@ See [Features Overview](Features-Overview) for more details.
 #### Miscellaneous
 
 - New notebook name defaults to the current date and time (format: `yyyy-mm-dd_hhmmss`).
+- Add configuration options for various click and press behaviors of the stylus button (new in 0.0.9).
 
 ### Settings
 
@@ -133,6 +130,7 @@ See [Features Overview](Features-Overview) for more details.
 
 Gestures include
 - Open / close toolbar
+- Open / close quicktools (new in 0.0.9)
 - Swap the last two tools
 - Swap last tool with eraser
 - Swap the last two pen thicknesses (strokes)
