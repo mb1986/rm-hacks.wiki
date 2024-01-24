@@ -14,9 +14,9 @@ This page has entry points for
   * [Document Configuration](#Document-Configuration)
   * [Toolbar Configuration](#Toolbar-Configuration)
   * [Bookmarks Configuration](#Bookmarks-Configuration)
-  * [QuickTools Configuration](#QuickTools-Configuration)
+  * [QuickTools Configuration](#QuickTools-Configuration-new-in-009)
   * [Gestures Configuration](#Gestures-Configuration)
-  * [Stylus Configuration](#Stylus-Configuration)
+  * [Stylus Configuration](#Stylus-Configuration-new-in-009)
 
 ------------------------------------------------------------
 
