@@ -289,25 +289,25 @@ Swipe one finger down to open or close the toolbar.
 
 Swipe one finger down in the corner closest to the toolbar to switch between the last two tools.
 
-![Gesture to swap last two tools, one finger down upper left](https://github.com/mb1986/rm-hacks/assets/154367947/ad1978fc-126a-4abf-bbc7-2014f7fa9092)
+![Gesture to swap last two tools, one finger down upper corner closest toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/ad1978fc-126a-4abf-bbc7-2014f7fa9092)
 
 ### Gesture to swap last tool with eraser
 
 Swipe one finger up in the corner closest to the toolbar to switch to the eraser and back.
 
-![Gesture to swap tool with eraser, one finger up upper left](https://github.com/mb1986/rm-hacks/assets/154367947/24edf872-0215-4db5-bb79-17471d7f0a11)
+![Gesture to swap tool with eraser, one finger up upper corner closest toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/24edf872-0215-4db5-bb79-17471d7f0a11)
 
 ### Gesture to swap the last two pen strokes
 
 Swipe one finger down in the corner opposite the toolbar to switch between the last two pen strokes.
 
-![Gesture to swap the last two pen strokes, one finger down upper right](https://github.com/mb1986/rm-hacks/assets/154367947/736acd6a-1d68-4c21-a5ad-e6dd07375a23)
+![Gesture to swap the last two pen strokes, one finger down upper corner opposite toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/736acd6a-1d68-4c21-a5ad-e6dd07375a23)
 
 ### Gesture to swap the last two colors
 
 Swipe one finger up in the corner opposite the toolbar to switch between the last two colors.
 
-![Gesture to swap the last two colors, one finger up upper right](https://github.com/mb1986/rm-hacks/assets/154367947/029f13fb-447d-4b18-93a9-564089aa781b)
+![Gesture to swap the last two colors, one finger up upper corner opposite toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/029f13fb-447d-4b18-93a9-564089aa781b)
 
 ### Gesture to open previous document
 
