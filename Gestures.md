@@ -16,6 +16,18 @@ When the toolbar is closed the brush / tool icon will appear in the place of the
 
 <section>
 
+## Open / close QuickTools
+
+Swipe one finger up in the body of the page to open or close the toolbar.
+
+![Gesture to toggle QuickTools, one finger up in center](https://github.com/mb1986/rm-hacks/assets/154367947/4edfe20b-ca4c-4218-bb77-79cb6193816c)
+
+</section>
+
+--------------------------------------------------
+
+<section>
+
 ## Swap the last two tools
 
 Swipe one finger down in the corner closest to the toolbar to switch between the last two tools.
