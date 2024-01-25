@@ -8,6 +8,7 @@
     - [Gestures](Gestures)
     - [Strokes](Strokes)
     - [Bookmarks](Bookmarks)
+    - [QuickTools](QuickTools)
     - [Pen Button Actions](Pen-Button-Actions)
     - [Document Level Settings](Document-Level-Settings)
 
