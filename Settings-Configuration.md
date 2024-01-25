@@ -9,6 +9,8 @@ to open the rM Hacks Configuration page.
 
 ![rM Hacks Configuration page](https://github.com/mb1986/rm-hacks/assets/154367947/641181cf-9a65-4161-8331-ff78f750f356)
 
+<section>
+
 This page has entry points for
   * [General Settings](#General-Settings)
   * [Document Configuration](#Document-Configuration)
@@ -18,15 +20,23 @@ This page has entry points for
   * [Gestures Configuration](#Gestures-Configuration)
   * [Stylus Configuration](#Stylus-Configuration-new-in-009)
 
+</section>
+
 ------------------------------------------------------------
 
 ## General Settings
+
+<section>
 
 ### Compressed files list
 
 When this setting is on, an additional Compressed List menu option is available to display a more compressed files list.
 
 ![Compressed files list](https://github.com/mb1986/rm-hacks/assets/154367947/caeeef50-af97-4729-b453-ef94e02d0348)
+
+</section>
+
+<section>
 
 ### Alphabetize tags filter list
 
@@ -38,17 +48,29 @@ When this setting is on, the tags display in alphabetical order.
 
 ![Alphabetized tags filter list](https://github.com/mb1986/rm-hacks/assets/154367947/586166e1-5fea-47eb-a08e-880a22f63864)
 
+</section>
+
+<section>
+
 ### Screen orientation button (new in 0.0.9)
 
 A new icon button shows above the documents list. Press this button to cycle through all four screen orientation modes (two portrait modes, two landscape modes)
 
 ![Screen orientation button](https://github.com/mb1986/rm-hacks/assets/154367947/94b58dcc-84b6-431b-88f6-e9666f9cad37)
 
+</section>
+
+<section>
+
 ### Persist the tags filter (new in 0.0.9)
 
 Maintains the selection of tags used for filtering in the Menu &#x21D2; Tags view.
 
 ![Persist the tags filter](https://github.com/mb1986/rm-hacks/assets/154367947/1977a48f-5958-4a6b-bf26-7d45b29a3537)
+
+</section>
+
+<section>
 
 ### Replace the sleep-mode black banner with '...zzZ'
 
@@ -60,9 +82,13 @@ When this setting is on, light sleep will display a smaller '...zzZ' symbol.
 
 ![Replaced sleep-mode banner with ...zzZ](https://github.com/mb1986/rm-hacks/assets/154367947/a966c0b7-83b0-48d4-8314-26509a0fe5f6)
 
+</section>
+
 ------------------------------------------------------------
 
 ## Document Configuration
+
+<section>
 
 ### Hide document close button &#x24E7;
 
@@ -72,11 +98,19 @@ When this setting is off and the toolbar is not hidden, the close button will ap
 
 When this setting is on, the close button will not appear, but it is still possible to close the document by swiping one finger down from the top.
 
+</section>
+
+<section>
+
 ### Hide new page button (new in 0.0.9)
 
 Hides the new page button when you swipe to next page and creates new pages automatically.
 
 ![Hide new page button](https://github.com/mb1986/rm-hacks/assets/154367947/8cba9fbb-a01c-46c2-a0f0-0b66d48dd99d)
+
+</section>
+
+<section>
 
 ### Hide page numbers
 
@@ -84,9 +118,17 @@ When this setting is off, the tablet will display page numbers at the bottom as 
 
 ![Hide page numbers](https://github.com/mb1986/rm-hacks/assets/154367947/883777d0-7b94-466d-90a2-11350b6b38a2)
 
+</section>
+
+<section>
+
 ### Remove last empty page (new in 0.0.9)
 
 If a notebook has an empty page at the end, it is removed if you swipe to the previous page.
+
+</section>
+
+<section>
 
 ### Set new notebook name as current date
 
@@ -97,6 +139,10 @@ When this setting is off, new notebooks are assigned default names like "Noteboo
 When this setting is on, new notebooks are named with the current date in the format `yyyy-mm-dd_hhmmss`.
 
 ![New notebook name as current date](https://github.com/mb1986/rm-hacks/assets/154367947/879eb2c6-9e1b-49f6-b748-0060bad70251)
+
+</section>
+
+<section>
 
 ### Show current brush icon
 
@@ -110,15 +156,23 @@ When this setting is on and the toolbar is hidden, a different icon displays.
 
 In the upper left is an indicator of the stroke thickness (where applicable), the upper right shows the color (where applicable), and the bottom center shows the tool selected.
 
+</section>
+
+<section>
+
 ### Hide the toolbar button
 
 Hide the top left toolbar button in the document view.
 
 When this setting is on and the toolbar is hidden, the toolbar button is also hidden. So for a blank document, no icons appear at all.
 
+</section>
+
 ------------------------------------------------------------
 
 ## Toolbar Configuration
+
+<section>
 
 ### Document clock
 
@@ -126,21 +180,31 @@ Enables a clock (_HH_:_MM_) to display at the top of the toolbar.
 
 ![Clock display in toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/5e81c0c3-83f9-4ccf-8a7a-e462c1ceb1ad)
 
+</section>
+
+<section>
+
 ### Hide toolbar header (new in 0.0.9)
 
 Hide the header of the toolbar (the top round toggle in the toolbar).
 
 The image on the left shows the header not hidden.  The image on the right shows it hidden.
 
-![Header of toolbar not hidden](https://github.com/mb1986/rm-hacks/assets/154367947/b5b4c154-2320-4d84-9104-0715efb98a7a)
-![Header of toolbar hidden](https://github.com/mb1986/rm-hacks/assets/154367947/6ab96fda-5225-45f9-9694-864a8c0ea214)
+![Header of toolbar not hidden](https://github.com/mb1986/rm-hacks/assets/154367947/b5b4c154-2320-4d84-9104-0715efb98a7a) ![Header of toolbar hidden](https://github.com/mb1986/rm-hacks/assets/154367947/6ab96fda-5225-45f9-9694-864a8c0ea214)
+
+</section>
+
+<section>
 
 ### Decrease toolbar width (new in 0.0.9)
 
 The toolbar width is decreased to 75% of its original size.
 
-![Default toolbar width](https://github.com/mb1986/rm-hacks/assets/154367947/f8fc97d1-58eb-4a0d-8cab-6adc77a7e285)
-![Decreased toolbar width](https://github.com/mb1986/rm-hacks/assets/154367947/8d398633-19db-4aff-be5c-c7bb463e6d06)
+![Default toolbar width](https://github.com/mb1986/rm-hacks/assets/154367947/f8fc97d1-58eb-4a0d-8cab-6adc77a7e285) ![Decreased toolbar width](https://github.com/mb1986/rm-hacks/assets/154367947/8d398633-19db-4aff-be5c-c7bb463e6d06)
+
+</section>
+
+<section>
 
 ### More stroke sizes
 
@@ -152,11 +216,19 @@ When this setting is on, more stroke sizes are available (Thinner (0.5), Thin (1
 
 ![More stroke sizes](https://github.com/mb1986/rm-hacks/assets/154367947/309c7543-0126-4aeb-b3ac-78b7838cdbb2)
 
+</section>
+
+<section>
+
 ### Page number and total pages count button
 
 When this setting is on, the current page number and total page count is shown in the toolbar.  In addition, tapping these numbers will open the fast page scroll feature (which normally is available by swiping one finger up from the bottom of the page).
 
 ![Page number and total pages count button](https://github.com/mb1986/rm-hacks/assets/154367947/0653ab12-9f68-4171-ac31-c44a6e5f6c8e)
+
+</section>
+
+<section>
 
 ### Table of contents button
 
@@ -164,11 +236,19 @@ When this setting is on, if a document has a table of contents, a table-of-conte
 
 ![Table of contents button](https://github.com/mb1986/rm-hacks/assets/154367947/a0a07aa4-f70f-4a01-b6fe-52a2bef4cd6d)
 
+</section>
+
+<section>
+
 ### Jump straight to the tags view (new in 0.0.9)
 
 Long-pressing the tags toolbar button in an open document closes it and jumps to the Menu/Tags view.
 
 ![Jump straight to the tags view](https://github.com/mb1986/rm-hacks/assets/154367947/76003d27-0958-4ae8-b28e-9b5df467b835)
+
+</section>
+
+<section>
 
 ### Document-level toggle buttons
 
@@ -180,15 +260,23 @@ When this setting is on, more options are available in this menu, allowing you t
 
 ![Document level toggle buttons](https://github.com/mb1986/rm-hacks/assets/154367947/025dd52a-bc16-4f14-9b53-330f8470fc52)
 
+</section>
+
+<section>
+
 ### Document battery and wifi icons
 
 Enables battery level and WiFi signal strength indicators to display at the bottom of the toolbar.
 
 ![Battery / WiFi display in toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/2d1b5600-ea9c-486e-b188-5965bb930c73)
 
+</section>
+
 ------------------------------------------------------------
 
 ## Bookmarks Configuration
+
+<section>
 
 ### Bookmarks
 
@@ -196,11 +284,19 @@ This setting enables bookmarks feature for documents.  Note that in rM Hacks ver
 
 ![Bookmarks tool](https://github.com/mb1986/rm-hacks/assets/154367947/19b42555-36bc-4558-ad04-52bdb9ea8f34)
 
+</section>
+
+<section>
+
 ### Bookmarks corner tap
 
 Bookmark the current page by tapping in the corner opposite the toolbar, just inside the document close button &#x24E7;, if displayed.
 
 ![Bookmark the current page](https://github.com/mb1986/rm-hacks/assets/154367947/c653cacf-6866-4bbe-9d53-df8297ff97c0)
+
+</section>
+
+<section>
 
 ### First page bookmark
 
@@ -208,15 +304,23 @@ This setting adds 'First Page' to the bookmarks grid.
 
 ![First Page bookmark entry](https://github.com/mb1986/rm-hacks/assets/154367947/a2f45102-3dbd-4554-a22f-9d41c5656937)
 
+</section>
+
+<section>
+
 ### Last page bookmark
 
 This setting adds 'Last Page' to the bookmarks grid.
 
 ![Last Page bookmark entry](https://github.com/mb1986/rm-hacks/assets/154367947/0e3b605c-bb90-41af-8f9e-cd35efecf53c)
 
+</section>
+
 ------------------------------------------------------------
 
 ## QuickTools Configuration (new in 0.0.9)
+
+<section>
 
 ### QuickTools bar
 
@@ -224,11 +328,19 @@ Add new tool shortcuts.  Swipe up to show or hide the bar. Double tap to remove 
 
 ![QuickTools bar (horizontal)](https://github.com/mb1986/rm-hacks/assets/154367947/6663501c-36f8-40ab-8688-4075d789f9c6)
 
+</section>
+
+<section>
+
 ### QuickTools button in toolbar
 
 Add a new button for QuickTools after the redo button.
 
 ![QuickTools button in toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/76b5be30-6478-49c4-a4df-7209e9c743fe)
+
+</section>
+
+<section>
 
 ### QuickTools is horizontal on top
 
@@ -237,6 +349,10 @@ If true, QuickTools is horizontal on top, otherwise it will be vertical below or
 The image above shows the horizontal orientation.  Below is the vertical.
 
 ![QuickTools bar (vertical)](https://github.com/mb1986/rm-hacks/assets/154367947/71da8129-92ac-45ad-b764-ab5dd12c2731)
+
+</section>
+
+<section>
 
 ### QuickTools as header (when QuickTools is horizontal)
 
@@ -250,6 +366,10 @@ When this setting is on, the QuickTools bar overlays the toolbar toggle.
 
 ![QuickTools as header on](https://github.com/mb1986/rm-hacks/assets/154367947/688b2b5b-d331-4068-bf4d-d8203d9db7da)
 
+</section>
+
+<section>
+
 ### QuickTools hides behind the toolbar (when QuickTools is vertical)
 
 When the toolbar is toggled on, have QuickTools stay hidden behind it until called.
@@ -260,8 +380,11 @@ When this setting is off, hiding and un-hiding the toolbar will not remove the Q
 
 When this setting is on, the QuickTools will keep showing when you hide the toolbar (first image), but when you un-hide it, the QuickTools will stop showing (second image).
 
-![QuickTools with toolbar hidden](https://github.com/mb1986/rm-hacks/assets/154367947/244d8568-274d-454c-b813-75f8cb24d392)
-![QuickTools hides behind toolbar unselected](https://github.com/mb1986/rm-hacks/assets/154367947/d6f0aaaf-78cd-44a1-a9c1-489eaba49a47)
+![QuickTools with toolbar hidden](https://github.com/mb1986/rm-hacks/assets/154367947/244d8568-274d-454c-b813-75f8cb24d392) ![QuickTools hides behind toolbar unselected](https://github.com/mb1986/rm-hacks/assets/154367947/d6f0aaaf-78cd-44a1-a9c1-489eaba49a47)
+
+</section>
+
+<section>
 
 ### QuickTools details
 
@@ -275,9 +398,13 @@ When this setting is on, the details appear above the icons.
 
 ![quicktools-details-on-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/a4aa3867-ed76-4b1c-b314-2a6b5217a1c8)
 
+</section>
+
 ------------------------------------------------------------
 
 ## Gestures Configuration
+
+<section>
 
 ### Gesture to toggle toolbar
 
@@ -285,11 +412,19 @@ Swipe one finger down to open or close the toolbar.
 
 ![Gesture to toggle toolbar, one finger down in center](https://github.com/mb1986/rm-hacks/assets/154367947/4e94e633-e1b4-49f5-b3e6-d2696291fb1c)
 
+</section>
+
+<section>
+
 ### Gesture to swap last two tools
 
 Swipe one finger down in the corner closest to the toolbar to switch between the last two tools.
 
 ![Gesture to swap last two tools, one finger down upper corner closest toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/ad1978fc-126a-4abf-bbc7-2014f7fa9092)
+
+</section>
+
+<section>
 
 ### Gesture to swap last tool with eraser
 
@@ -297,11 +432,19 @@ Swipe one finger up in the corner closest to the toolbar to switch to the eraser
 
 ![Gesture to swap tool with eraser, one finger up upper corner closest toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/24edf872-0215-4db5-bb79-17471d7f0a11)
 
+</section>
+
+<section>
+
 ### Gesture to swap the last two pen strokes
 
 Swipe one finger down in the corner opposite the toolbar to switch between the last two pen strokes.
 
 ![Gesture to swap the last two pen strokes, one finger down upper corner opposite toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/736acd6a-1d68-4c21-a5ad-e6dd07375a23)
+
+</section>
+
+<section>
 
 ### Gesture to swap the last two colors
 
@@ -309,11 +452,19 @@ Swipe one finger up in the corner opposite the toolbar to switch between the las
 
 ![Gesture to swap the last two colors, one finger up upper corner opposite toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/029f13fb-447d-4b18-93a9-564089aa781b)
 
+</section>
+
+<section>
+
 ### Gesture to open previous document
 
 Swipe two fingers up from the bottom of the page to open previously edited document.
 
 ![Gesture to open previous document, two fingers up from bottom](https://github.com/mb1986/rm-hacks/assets/154367947/3ee51b47-e582-445f-9504-2a920fee092f)
+
+</section>
+
+<section>
 
 ### Gesture to put the device into light sleep mode
 
@@ -323,11 +474,19 @@ Turn on light sleep mode from the Menu &#x21D2; Settings &#x21D2; Security page.
 
 ![Gesture to put the device into sleep mode, one finger up near top](https://github.com/mb1986/rm-hacks/assets/154367947/e2fada08-0ac5-41b9-975f-4c6c26abbedb)
 
+</section>
+
+<section>
+
 ### Gesture to force screen refresh
 
 Tap with all five fingers to trigger a whole screen refresh.
 
 ![Gesture to force screen refresh, five finger tap](https://github.com/mb1986/rm-hacks/assets/154367947/bc5a7a02-8313-4ad5-84bd-e3360ebffc31)
+
+</section>
+
+<section>
 
 ### Add page on edge double tap (new in 0.0.9)
 
@@ -335,11 +494,17 @@ Adds a new page on a double tap on edge (left or right) and go to this page.
 
 ![Add page on edge double tap, left and right](https://github.com/mb1986/rm-hacks/assets/154367947/f5fe6036-ed0d-4459-a718-894cc78dad30)
 
+</section>
+
+<section>
+
 ### Remove on double tap (new in 0.0.9)
 
 Double tap on an empty page removes this empty page
 
 ![Remove empty page on double tap in center](https://github.com/mb1986/rm-hacks/assets/154367947/23c48f49-36b7-4bf8-ab83-200d48785bf9)
+
+</section>
 
 ------------------------------------------------------------
 
@@ -361,6 +526,8 @@ Click, Double click, Triple click:
 
 ![Stylus click, double click, triple click options](https://github.com/mb1986/rm-hacks/assets/154367947/0fe4a569-1dfd-4f17-b1ae-cf646c264ebe)
 
+<section>
+
 Press and Hold:
 
 - Off
@@ -371,3 +538,7 @@ Press and Hold:
 - Color switch
 
 ![Stylus long press options](https://github.com/mb1986/rm-hacks/assets/154367947/c3d93327-b21e-42be-8c7a-0adb8bd706e1)
+
+</section>
+
+
