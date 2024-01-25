@@ -6,7 +6,7 @@ Swipe one finger down in the body of the page to open or close the toolbar.
 
 When the toolbar is closed the brush / tool icon will appear in the place of the default toolbar toggle icon.
 
-![Gesture to toggle toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/d8bf0715-2327-4568-8ff7-2fb65480c219)
+![Gesture to toggle toolbar, one finger down in center](https://github.com/mb1986/rm-hacks/assets/154367947/4e94e633-e1b4-49f5-b3e6-d2696291fb1c)
 
 --------------------------------------------------
 
@@ -16,7 +16,7 @@ Swipe one finger down in the corner closest to the toolbar to switch between the
 
 For example, you could switch between two writing tools, like the Pencil and the Highlighter. Or between a writing tool and the selection tool.
 
-![Gesture to swap last two tools](https://github.com/mb1986/rm-hacks/assets/154367947/f6ad56c8-da6c-4889-8dd9-3aae51ecb542)
+![Gesture to swap last two tools, one finger down upper corner closest toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/ad1978fc-126a-4abf-bbc7-2014f7fa9092)
 
 --------------------------------------------------
 
@@ -24,7 +24,7 @@ For example, you could switch between two writing tools, like the Pencil and the
 
 Swipe one finger up in the corner closest to the toolbar to switch between the writing tool and eraser.
 
-![Gesture to swap tool with eraser](https://github.com/mb1986/rm-hacks/assets/154367947/d75d0f29-ad3f-45fd-a2c9-8ccb44640097)
+![Gesture to swap tool with eraser, one finger up upper corner closest toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/24edf872-0215-4db5-bb79-17471d7f0a11)
 
 --------------------------------------------------
 
@@ -34,7 +34,7 @@ Swipe one finger down in the top corner opposite the toolbar to swap the last tw
 
 For example, you might switch between Thin (1) and Thick (3).
 
-![Gesture to swap the last two pen strokes](https://github.com/mb1986/rm-hacks/assets/154367947/74fc768d-1c2f-4ce6-bc13-96d121c9c6b0)
+![Gesture to swap the last two pen strokes, one finger down upper corner opposite toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/736acd6a-1d68-4c21-a5ad-e6dd07375a23)
 
 --------------------------------------------------
 
@@ -44,7 +44,7 @@ Swipe one finger up in the top corner opposite the toolbar to swap the last two 
 
 For example, you might switch between Black and Gray, or between Yellow and Pink.
 
-![Gesture to swap the last two colors](https://github.com/mb1986/rm-hacks/assets/154367947/8c0d1199-8925-440a-906e-4a8988efd81e)
+![Gesture to swap the last two colors, one finger up upper corner opposite toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/029f13fb-447d-4b18-93a9-564089aa781b)
 
 --------------------------------------------------
 
@@ -52,7 +52,7 @@ For example, you might switch between Black and Gray, or between Yellow and Pink
 
 Swipe two fingers up from the bottom of the page to open previously edited document.
 
-![Gesture to open previous document](https://github.com/mb1986/rm-hacks/assets/154367947/da8dfd70-5c72-479e-b762-279e656be361)
+![Gesture to open previous document, two fingers up from bottom](https://github.com/mb1986/rm-hacks/assets/154367947/3ee51b47-e582-445f-9504-2a920fee092f)
 
 --------------------------------------------------
 
@@ -60,7 +60,7 @@ Swipe two fingers up from the bottom of the page to open previously edited docum
 
 Tap all five fingers to trigger a full screen refresh.
 
-![Gesture to force screen refresh](https://github.com/mb1986/rm-hacks/assets/154367947/ca799093-f561-43e7-8317-f80e744a2aac)
+![Gesture to force screen refresh, five finger tap](https://github.com/mb1986/rm-hacks/assets/154367947/bc5a7a02-8313-4ad5-84bd-e3360ebffc31)
 
 --------------------------------------------------
 
@@ -70,7 +70,7 @@ Swipe one finger up from near the top of the page to trigger sleep mode.
 
 Turn on light sleep mode from the Menu &#x21D2; Settings &#x21D2; Security page.  If light sleep is not turned on, this gesture will put the device into normal sleep mode.
 
-![Gesture to put the device into sleep mode](https://github.com/mb1986/rm-hacks/assets/154367947/de5d0348-d637-41c8-9ed9-d41b01d872ca)
+![Gesture to put the device into sleep mode, one finger up near top](https://github.com/mb1986/rm-hacks/assets/154367947/e2fada08-0ac5-41b9-975f-4c6c26abbedb)
 
 --------------------------------------------------
 
@@ -78,7 +78,7 @@ Turn on light sleep mode from the Menu &#x21D2; Settings &#x21D2; Security page.
 
 Adds a new page on a double tap on edge (left or right) and go to this page.
 
-![Add page on edge double tap](https://github.com/mb1986/rm-hacks/assets/154367947/921a1f34-b8e7-4c5f-81e2-ac3ba99987b9)
+![Add page on edge double tap, left and right](https://github.com/mb1986/rm-hacks/assets/154367947/f5fe6036-ed0d-4459-a718-894cc78dad30)
 
 --------------------------------------------------
 
@@ -86,4 +86,6 @@ Adds a new page on a double tap on edge (left or right) and go to this page.
 
 Double tap on an empty page removes this empty page
 
-![Remove empty page on double tap](https://github.com/mb1986/rm-hacks/assets/154367947/e69ded81-eb5b-46da-9a43-a578332741f7)
+![Remove empty page on double tap in center](https://github.com/mb1986/rm-hacks/assets/154367947/23c48f49-36b7-4bf8-ab83-200d48785bf9)
+
+
