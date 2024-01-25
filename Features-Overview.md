@@ -166,6 +166,14 @@ Swipe one finger down in the body of the page to open/close toolbar.
 
 <section>
 
+Swipe one finger up in the body of the page to open/close QuickTools.
+
+![Gesture to toggle QuickTools, one finger up in center](https://github.com/mb1986/rm-hacks/assets/154367947/4edfe20b-ca4c-4218-bb77-79cb6193816c)
+
+</section>
+
+<section>
+
 Swipe one finger down in the top left corner (right-handed)/right corner (left-handed) to switch between the last two tools.
 
 ![Gesture to swap last two tools, one finger down corner closest toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/ad1978fc-126a-4abf-bbc7-2014f7fa9092)
