@@ -160,6 +160,10 @@ On any page, tapping the bookmarks toolbar icon will show the bookmarks navigati
 
 See [Bookmarks](Bookmarks) for more details.
 
+### QuickTools
+
+See [QuickTools](QuickTools) for more details.
+
 ### Pen Button Actions
 
 See [Pen Button Actions](Pen-Button-Actions) for more details.
@@ -177,3 +181,5 @@ This feature allows you to toggle some settings without leaving a document.
 - Straight Lines
 
 See [Document-level Settings](Document-Level-Settings) for more details.
+
+
