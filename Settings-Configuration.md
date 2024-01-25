@@ -144,7 +144,19 @@ When this setting is on, new notebooks are named with the current date in the fo
 
 <section>
 
+### Hide the toolbar button
+
+Hide the top left toolbar button in the document view.
+
+When this setting is on and the toolbar is hidden, the toolbar button is also hidden. So for a blank document, no icons appear at all.
+
+</section>
+
+<section>
+
 ### Show current brush icon
+
+Note: when the above setting "Hide the toolbar button" is on, this setting will not appear in the settings menu.
 
 When this setting is off and the toolbar is hidden, it will display the usual icon.
 
@@ -155,16 +167,6 @@ When this setting is on and the toolbar is hidden, a different icon displays.
 ![Hidden toolbar current brush icon](https://github.com/mb1986/rm-hacks/assets/154367947/fd3a4296-ebc2-44f1-8c9f-bf9a8044bea2)
 
 In the upper left is an indicator of the stroke thickness (where applicable), the upper right shows the color (where applicable), and the bottom center shows the tool selected.
-
-</section>
-
-<section>
-
-### Hide the toolbar button
-
-Hide the top left toolbar button in the document view.
-
-When this setting is on and the toolbar is hidden, the toolbar button is also hidden. So for a blank document, no icons appear at all.
 
 </section>
 
