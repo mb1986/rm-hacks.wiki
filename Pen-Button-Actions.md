@@ -18,6 +18,8 @@ Click, Double click, Triple click:
 
 ![Stylus click, double click, triple click options](https://github.com/mb1986/rm-hacks/assets/154367947/0fe4a569-1dfd-4f17-b1ae-cf646c264ebe)
 
+<section>
+
 Press and Hold:
 
 - Off
@@ -28,5 +30,7 @@ Press and Hold:
 - Color switch
 
 ![Stylus long press options](https://github.com/mb1986/rm-hacks/assets/154367947/c3d93327-b21e-42be-8c7a-0adb8bd706e1)
+
+</section>
 
 
