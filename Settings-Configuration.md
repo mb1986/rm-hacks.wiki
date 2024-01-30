@@ -170,6 +170,22 @@ In the upper left is an indicator of the stroke thickness (where applicable), th
 
 </section>
 
+<section>
+
+### Show current brush icon BG
+
+Note: this setting displays when "Show current brush icon" is selected.
+
+When this setting is on and the toolbar is hidden, the brush icons with color values will display those colors in a background circle.
+
+![Hidden toolbar current brush icon](https://github.com/mb1986/rm-hacks/assets/154367947/fd3a4296-ebc2-44f1-8c9f-bf9a8044bea2)
+
+When this setting is off, the color values display as text.
+
+![Hidden toolbar current brush icon, text](https://github.com/mb1986/rm-hacks/assets/154367947/19681dea-033a-42fe-9cd8-2c583974d90d)
+
+</section>
+
 ------------------------------------------------------------
 
 ## Toolbar Configuration
@@ -394,14 +410,31 @@ Show the stroke size and color details on each tool button.
 
 When this setting is off, only the tool icon displays.
 
-![quicktools-details-off-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/efab2d5f-582c-42ae-9059-f5f50581fc30)
+![QuickTools details, icon only](https://github.com/mb1986/rm-hacks/assets/154367947/efab2d5f-582c-42ae-9059-f5f50581fc30)
 
 When this setting is on, the details appear above the icons.
 
-![quicktools-details-on-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/a4aa3867-ed76-4b1c-b314-2a6b5217a1c8)
+![QuickTools details, icon with details](https://github.com/mb1986/rm-hacks/assets/154367947/a4aa3867-ed76-4b1c-b314-2a6b5217a1c8)
 
 </section>
 
+<section>
+
+### QuickTools details background
+
+Note: this option is available when the above "QuickTools details" setting is selected.
+
+When this setting is off, the tool detail colors appear as text abbreviations.
+
+![quicktools-colors-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/3099e966-4baa-4d29-b76a-2a1ea1513d7b)
+
+When this setting is on, the colors appear with backgrounds filled in.
+
+![quicktools-colors-bg-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/7910fd63-5ad8-41a3-89eb-92992a635aae)
+
+</section>
+
+Hidden toolbar current brush icon
 ------------------------------------------------------------
 
 ## Gestures Configuration
