@@ -5,9 +5,9 @@
 > [!NOTE]  
 > This page documents rM Hack version 0.0.9, which will be released soon.
 >
-> The alpha.8 release of version 0.0.9 is available by entering this command on the tablet's ssh command line:
+> The alpha.10 release of version 0.0.9 is available by entering this command on the tablet's ssh command line:
 > ```
-> sh -c "$(wget https://raw.githubusercontent.com/mb1986/rm-hacks/main/install.sh -O-)" _ patch 0.0.9-alpha.8
+> sh -c "$(wget https://raw.githubusercontent.com/mb1986/rm-hacks/main/install.sh -O-)" _ patch 0.0.9-alpha.10
 > ```
 >
 > If instead, you want to read the version 0.0.8 documentation, see
