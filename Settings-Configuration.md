@@ -434,7 +434,6 @@ When this setting is on, the colors appear with backgrounds filled in.
 
 </section>
 
-Hidden toolbar current brush icon
 ------------------------------------------------------------
 
 ## Gestures Configuration
