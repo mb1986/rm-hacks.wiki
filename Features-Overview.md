@@ -36,6 +36,14 @@ More stroke sizes, writing tools and eraser
 
 <section>
 
+QuickTools bar tool shortcuts. (new in 0.0.9)  Displays horizontally or vertically. chnSwipe up to show or hide the bar. Double tap to remove a tool.
+
+![QuickTools bar (horizontal)](https://github.com/mb1986/rm-hacks/assets/154367947/6663501c-36f8-40ab-8688-4075d789f9c6)
+
+</section>
+
+<section>
+
 Current page and page count (_n_/_n_) display near the middle of the toolbar. Tapping these numbers opens fast page scroll.
 
 ![Page number and total pages count button](https://github.com/mb1986/rm-hacks/assets/154367947/0653ab12-9f68-4171-ac31-c44a6e5f6c8e)
