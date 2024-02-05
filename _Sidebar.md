@@ -1,6 +1,6 @@
 - [Home](Home)
 
-## Coming soon (0.0.9)
+## Current version 0.0.9
 
 - [rM Hacks Documentation](rM-Hacks-Documentation)
   - [Settings Configuration](Settings-Configuration)
@@ -12,7 +12,7 @@
     - [Pen Button Actions](Pen-Button-Actions)
     - [Document Level Settings](Document-Level-Settings)
 
-## Current 0.0.8
+## Previous version 0.0.8
 
 - [rM Hacks Documentation](rM-Hacks-Documentation-0.0.8)
   - [Settings Configuration](Settings-Configuration-0.0.8)
