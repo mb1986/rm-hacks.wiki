@@ -54,15 +54,24 @@ When this setting is on, the QuickTools bar overlays the toolbar toggle.
 
 ### QuickTools hides behind the toolbar (when QuickTools is vertical)
 
-When the toolbar is toggled on, have QuickTools stay hidden behind it until called.
+This setting affects how the QuickTools bar displays when the toolbar is opened and closed.
 
-When this setting is off, hiding and un-hiding the toolbar will not remove the QuickTools--they will keep showing as below.
+First of all, when the toolbar is open, swiping up will open and close the Quick
+tools next to the toolbar as shown below.  This happens whether or not you selected the "hides behind" option.
 
-![QuickTools hides behind toolbar off](https://github.com/mb1986/rm-hacks/assets/154367947/8f524058-1123-4f5b-9098-7462837e0047)
+![QuickTools next to toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/b74bda87-5254-47c9-b5b0-1b71e9fa2f5e)
 
-When this setting is on, the QuickTools will keep showing when you hide the toolbar (first image), but when you un-hide it, the QuickTools will stop showing (second image).
+Second, when the toolbar is closed, swiping up will open and close the QuickTools in the toolbar location.  Again, this happens whether or not you selected the "hides behind" option.
 
-![QuickTools with toolbar hidden](https://github.com/mb1986/rm-hacks/assets/154367947/244d8568-274d-454c-b813-75f8cb24d392) ![QuickTools hides behind toolbar unselected](https://github.com/mb1986/rm-hacks/assets/154367947/d6f0aaaf-78cd-44a1-a9c1-489eaba49a47)
+![QuickTools, toolbar closed](https://github.com/mb1986/rm-hacks/assets/154367947/8ee20ab7-daa4-4afc-be9d-d02ff5934128)
+
+Finally, when the toolbar and QuickTools bar show side by side, closing the toolbar will move quicktools to the toolbar location.
+
+![QuickTools next to toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/b74bda87-5254-47c9-b5b0-1b71e9fa2f5e) ![QuickTools, toolbar closed](https://github.com/mb1986/rm-hacks/assets/154367947/8ee20ab7-daa4-4afc-be9d-d02ff5934128)
+
+Then opening the toolbar will place the toolbar **over** the QuickTools, _hiding_ them. When the toolbar is closed again, the QuickTools will reappear.
+
+![QuickTools hidden under toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/ad791b8d-9368-4184-b352-346ee01eab50) ![QuickTools, toolbar closed](https://github.com/mb1986/rm-hacks/assets/154367947/8ee20ab7-daa4-4afc-be9d-d02ff5934128)
 
 </section>
 
@@ -79,6 +88,22 @@ When this setting is off, only the tool icon displays.
 When this setting is on, the details appear above the icons.
 
 ![quicktools-details-on-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/a4aa3867-ed76-4b1c-b314-2a6b5217a1c8)
+
+</section>
+
+<section>
+
+### QuickTools details background
+
+Note: this option is available when the above "QuickTools details" setting is selected.
+
+When this setting is off, the tool detail colors appear as text abbreviations.
+
+![quicktools-colors-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/3099e966-4baa-4d29-b76a-2a1ea1513d7b)
+
+When this setting is on, the colors appear with backgrounds filled in.
+
+![quicktools-colors-bg-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/7910fd63-5ad8-41a3-89eb-92992a635aae)
 
 </section>
 
