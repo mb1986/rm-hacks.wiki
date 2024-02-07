@@ -7,7 +7,7 @@
 >
 > See also [SSH Access](https://remarkable.guide/guide/access/ssh.html) (https://remarkable.guide/guide/access/ssh.html) for more information.
 >
-> Also see installation instructions in the [README](https://github.com/mb1986/rm-hacks/blob/main/README.md).
+> Also see installation instructions in the [rM Hacks README](https://github.com/mb1986/rm-hacks/blob/main/README.md).
 
 To install rm-hacks, you have to connect to your reMarkable tablet from a computer. You can use either USB or Wi-Fi to connect, but connect now before proceeding. To connect to Wi-Fi, make sure that you aren't in Flight mode in the Settings, and make sure the Wi-Fi settings shows Connected
 
