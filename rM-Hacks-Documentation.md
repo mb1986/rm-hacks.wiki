@@ -190,9 +190,9 @@ See [Bookmarks](Bookmarks) for more details.
 
 See [QuickTools](QuickTools) for more details.
 
-### Pen Button Actions
+### Stylus Button Actions
 
-See [Pen Button Actions](Pen-Button-Actions) for more details.
+See [Stylus Button Actions](Stylus-Button-Actions) for more details.
 
 ### Document-level Settings
 
