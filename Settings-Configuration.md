@@ -362,7 +362,7 @@ Add a new button for QuickTools after the redo button.
 
 ### QuickTools is horizontal on top
 
-If true, QuickTools is horizontal on top, otherwise it will be vertical below or next to the toolbar.
+If true, QuickTools is horizontal on top, otherwise it will be vertical in place of or next to the toolbar.
 
 The image above shows the horizontal orientation.  Below is the vertical.
 
