@@ -5,6 +5,8 @@
 - [rM Hacks Documentation](rM-Hacks-Documentation)
   - [Settings Configuration](Settings-Configuration)
   - [Features Overview](Features-Overview)
+    - [Installation](Installation)
+    - [Toolbar](Toolbar)
     - [Gestures](Gestures)
     - [Strokes](Strokes)
     - [Bookmarks](Bookmarks)
