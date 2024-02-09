@@ -426,11 +426,11 @@ Note: this option is available when the above "QuickTools details" setting is se
 
 When this setting is off, the tool detail colors appear as text abbreviations.
 
-![quicktools-colors-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/3099e966-4baa-4d29-b76a-2a1ea1513d7b)
+![QuickTools details background off](https://github.com/mb1986/rm-hacks/assets/154367947/3099e966-4baa-4d29-b76a-2a1ea1513d7b)
 
 When this setting is on, the colors appear with backgrounds filled in.
 
-![quicktools-colors-bg-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/7910fd63-5ad8-41a3-89eb-92992a635aae)
+![QuickTools details background on](https://github.com/mb1986/rm-hacks/assets/154367947/7910fd63-5ad8-41a3-89eb-92992a635aae)
 
 </section>
 
