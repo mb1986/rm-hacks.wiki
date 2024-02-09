@@ -20,7 +20,7 @@ In Document Configuration:
 - Hide the toolbar button
 - Show current brush icon
 
-These setting affect how the toolbar toggle appears when the toolbar is hidden.
+These settings affect how the toolbar toggle appears when the toolbar is hidden.
 
 In Toolbar Configuration:
 - Hide toolbar header
@@ -129,4 +129,14 @@ This is a native reMarkable feature, but you can choose to have rM Hacks add mor
 ![document-button-100-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/b206659f-4019-4b5d-bdbc-ed220b9902a7)
 
 This is a native reMarkable feature, and rM Hacks does not have any settings that affect it.
+
+## Decrease toolbar width
+
+A feature of rM Hacks that affects the toolbar as a whole is the option to Decrease toolbar width.
+
+This feature decreases the width to 75% of its original size.  But not only the width.  Each toolbar button is also decreased to 75% of its original height.
+
+This is significant, because in landscape mode all of the above buttons will not fit in the allotted space unless you decrease the toolbar width.  So if landscape mode is important, you may have to decide either to decrease the width or to not show some of the new buttons, e.g., QuickTools toggle, Page numbers, Table of contents, or Bookmarks.
+
+But luckily, the toolbar buttons are perfectly usable at the decreased width.
 
