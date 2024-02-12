@@ -66,6 +66,7 @@ See [Features Overview](Features-Overview) for more details.
 #### Gestures (writing)
 
 - Swipe one finger down in the body of the page to open/close toolbar.
+- Swipe one finger up in the body of the page to open/close QuickTools bar.
 - Swipe one finger down in the top left corner (right-handed)/right corner (left-handed) to switch between the last two tools.
 - Swipe one finger up in the top left corner (right-handed)/right corner (left-handed) to switch between the writing tool and eraser.
 - Swipe one finger down in the top right corner (right-handed)/left corner (left-handed) to swap the last two pen thicknesses (strokes).
