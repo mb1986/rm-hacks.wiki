@@ -1,0 +1,192 @@
+# rM Hacks Documentation
+
+## Installation
+
+> [!NOTE]
+> This page documents rM Hack version 0.0.10.  No release schedule is available yet.
+>
+> The alpha.1 release of version 0.0.10 is available by entering this command on the tablet's ssh command line:
+> ```
+> bash -c "$(wget https://raw.githubusercontent.com/mb1986/rm-hacks/main/install.sh -O-)" _ patch 0.0.10-alpha.1
+> ```
+>
+> If instead, you want to read the version 0.0.9 documentation, see
+>
+> [rM Hacks Documentation](rM-Hacks-Documentation) (0.0.9)
+>
+> Also see installation instructions in the [README](https://github.com/mb1986/rm-hacks/blob/main/README.md).
+
+--------------------------------------------------
+
+## Settings / Configuration
+
+After installing rM Hacks, tap
+  - &#x2630; Menu
+  - &#x2699; Settings
+  - <sup>&#x2699;</sup><sub>&#x2699;</sub> rM Hacks
+
+This displays the rM Hacks Configuration page.
+
+See [Settings / Configuration](Settings-Configuration-0.0.10) for more details.
+
+--------------------------------------------------
+
+## Features Overview
+
+Below is a brief listing of features.
+
+See [Features Overview](Features-Overview-0.0.10) for more details.
+
+
+### Toolbar additions
+
+- Decrease toolbar width
+- Clock display
+- Battery and WiFi indicators
+- More stroke sizes
+- Current page / Page count display and button
+- Bookmarks button to toggle bookmark and show navigation grid
+  - Bookmarks button lower in the toolbar
+  - Bookmark rename input now in the header at the top of the screen
+- Table of Contents button
+- Brush / Tool icon (when toolbar is closed)
+  - Add colors abbreviations to the color icon
+  - Add a setting to hide the document toggle for toolbar
+- Jump straight to the tags view
+- Document-level toggle buttons in the export/share popout
+- Quicktools bar to store shortcut to tools
+- Quicktools button in toolbar
+- Add a setting to hide the toolbar header
+
+### Navigation
+
+- Bookmarks navigation grid
+- Compressed List option for document lists
+- Tags are alphabetized on Menu &#x21D2; Tags display
+- Jump straight to the tags view
+- Persist the tags filter
+- Swipe two fingers up from the bottom of the page to cycle between two recent documents.
+- Tap the current page/page count numbers to open fast page scroll.
+- Screen orientation button
+
+### Writing
+
+#### Gestures (writing)
+
+- Swipe one finger down in the body of the page to open/close toolbar.
+- Swipe one finger up in the body of the page to open/close QuickTools bar.
+- Swipe one finger down in the top left corner (right-handed)/right corner (left-handed) to switch between the last two tools.
+- Swipe one finger up in the top left corner (right-handed)/right corner (left-handed) to switch between the writing tool and eraser.
+- Swipe one finger down in the top right corner (right-handed)/left corner (left-handed) to swap the last two pen thicknesses (strokes).
+- Swipe one finger up in the top right corner (right-handed)/left corner (left-handed) to swap the last two colors.
+- Five-finger tap triggers screen refresh
+- Hide new page button when swiping to new page
+  - Remove last empty page when swiping to the previous page
+- Add page on edge double tap
+- Remove current empty page on double tap
+
+#### Sleep mode
+
+- Enable sleep mode by swiping up from the top of the screen (light or deep sleep selectable in Settings/Security).
+- Display `...zzZ` in the top right corner during light sleep mode instead of a big black banner.
+
+#### Bookmarks (writing)
+
+- Toolbar bookmarks button showing all bookmarks in the currently open document.
+  - Bookmarks button lower in the toolbar
+  - Bookmark rename input now in the header at the top of the screen
+- Tap in the top corner opposite the toolbar to toggle a bookmark for the current page.
+- Long press in the top corner opposite the toolbar to create a named bookmark or to change the name of an existing one.
+- Long press the bookmarks toolbar button to toggle a bookmark for the current page.
+- Long press the bookmark grid item from the bookmarks menu to rename the bookmark.
+
+#### Miscellaneous
+
+- New notebook name defaults to the current date and time (format: `yyyy-mm-dd_hhmmss`).
+- Add configuration options for various click and press behaviors of the stylus button.
+- Screenshots with long press on power button (new in 0.0.10)
+- ScreenShare everywhere, including outside of documents (new in 0.0.10)
+
+### Settings
+
+#### Settings / Configurations menus under
+
+- &#x2630; Menu
+- &#x2699; Settings
+- <sup>&#x2699;</sup><sub>&#x2699;</sub> rM Hacks
+
+#### Document-level toggle buttons (accessible through the _Share and Convert_ menu):
+
+- Enable/disable WiFi Connection
+- Enable/disable All Gestures
+- Enable/disable rM1 Buttons (rM1 only)
+- Enable/disable Automatic Updates
+- Show/hide clock display
+- Show/hide Battery/WiFi Levels display
+- Enable/disable Straight Lines
+
+--------------------------------------------------
+
+## Features Deep Dive
+
+### Toolbar
+
+In addition to the Toolbar additions section above, also see [Toolbar](Toolbar-0.0.10).
+
+### Gestures
+
+Gestures include
+- Open / close toolbar
+- Open / close quicktools
+- Swap the last two tools
+- Swap last tool with eraser
+- Swap the last two pen thicknesses (strokes)
+- Swap the last two colors
+- Open previous document
+- Sleep mode
+- Full screen refresh
+- Add page on edge double tap
+- Remove empty page on double tap
+
+See [Gestures](Gestures-0.0.10) for more details.
+
+### Strokes
+
+rM Hacks adds additional stroke sizes (line thicknesses).
+
+- five additional sizes for writing tools
+- three additional sizes for the eraser
+
+See [Strokes](Strokes-0.0.10) for more details.
+
+### Bookmarks
+
+With Bookmarks enabled, any page can be bookmarked and each bookmark can have short text to describe it.
+
+On any page, tapping the bookmarks toolbar icon will show the bookmarks navigation grid where you can jump to any bookmark.
+
+See [Bookmarks](Bookmarks-0.0.10) for more details.
+
+### QuickTools
+
+See [QuickTools](QuickTools-0.0.10) for more details.
+
+### Stylus Button Actions
+
+See [Stylus Button Actions](Stylus-Button-Actions-0.0.10) for more details.
+
+### Document-level Settings
+
+This feature allows you to toggle some settings without leaving a document.
+
+- WiFi Connection
+- All Gestures
+- rM1 Buttons (rM1 only)
+- Automatic Updates
+- Clock
+- Battery/WiFi Levels
+- Straight Lines
+
+See [Document-level Settings](Document-Level-Settings-0.0.10) for more details.
+
+
