@@ -19,6 +19,13 @@
 
 --------------------------------------------------
 
+## What's new?
+
+- Screenshots with long press on power button (new in 0.0.10)
+- ScreenShare everywhere, including outside of documents (new in 0.0.10)
+
+--------------------------------------------------
+
 ## Settings / Configuration
 
 After installing rM Hacks, tap
