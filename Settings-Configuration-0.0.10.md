@@ -7,7 +7,7 @@ After installing rM Hacks (see [README](https://github.com/mb1986/rm-hacks?tab=r
 
 to open the rM Hacks Configuration page.
 
-![rM Hacks Configuration page](https://github.com/mb1986/rm-hacks/assets/154367947/641181cf-9a65-4161-8331-ff78f750f356)
+![rM Hacks Configuration page](https://github.com/mb1986/rm-hacks/assets/154367947/3c140ef0-4ee6-45a6-9ff4-e1fd7f438705)
 
 <section>
 
@@ -408,15 +408,24 @@ When this setting is on, the QuickTools bar overlays the toolbar toggle.
 
 ### QuickTools hides behind the toolbar (when QuickTools is vertical)
 
-When the toolbar is toggled on, have QuickTools stay hidden behind it until called.
+This setting affects how the QuickTools bar displays when the toolbar is opened and closed.
 
-When this setting is off, hiding and un-hiding the toolbar will not remove the QuickTools--they will keep showing as below.
+First of all, when the toolbar is open, swiping up will open and close the Quick
+tools next to the toolbar as shown below.  This happens whether or not you selected the "hides behind" option.
 
-![QuickTools hides behind toolbar off](https://github.com/mb1986/rm-hacks/assets/154367947/8f524058-1123-4f5b-9098-7462837e0047)
+![QuickTools next to toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/b74bda87-5254-47c9-b5b0-1b71e9fa2f5e)
 
-When this setting is on, the QuickTools will keep showing when you hide the toolbar (first image), but when you un-hide it, the QuickTools will stop showing (second image).
+Second, when the toolbar is closed, swiping up will open and close the QuickTools in the toolbar location.  Again, this happens whether or not you selected the "hides behind" option.
 
-![QuickTools with toolbar hidden](https://github.com/mb1986/rm-hacks/assets/154367947/244d8568-274d-454c-b813-75f8cb24d392) ![QuickTools hides behind toolbar unselected](https://github.com/mb1986/rm-hacks/assets/154367947/d6f0aaaf-78cd-44a1-a9c1-489eaba49a47)
+![QuickTools, toolbar closed](https://github.com/mb1986/rm-hacks/assets/154367947/8ee20ab7-daa4-4afc-be9d-d02ff5934128)
+
+Finally, when the toolbar and QuickTools bar show side by side, closing the toolbar will move quicktools to the toolbar location.
+
+![QuickTools next to toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/b74bda87-5254-47c9-b5b0-1b71e9fa2f5e) ![QuickTools, toolbar closed](https://github.com/mb1986/rm-hacks/assets/154367947/8ee20ab7-daa4-4afc-be9d-d02ff5934128)
+
+Then opening the toolbar will place the toolbar **over** the QuickTools, _hiding_ them. When the toolbar is closed again, the QuickTools will reappear.
+
+![QuickTools hidden under toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/ad791b8d-9368-4184-b352-346ee01eab50) ![QuickTools, toolbar closed](https://github.com/mb1986/rm-hacks/assets/154367947/8ee20ab7-daa4-4afc-be9d-d02ff5934128)
 
 </section>
 
@@ -462,7 +471,7 @@ When this setting is on, the colors appear with backgrounds filled in.
 
 Swipe one finger down to open or close the toolbar.
 
-![Gesture to toggle toolbar, one finger down in center](https://github.com/mb1986/rm-hacks/assets/154367947/4e94e633-e1b4-49f5-b3e6-d2696291fb1c)
+![Gesture to toggle toolbar, one finger down in center](https://github.com/mb1986/rm-hacks/assets/154367947/e036a48e-2edd-405c-8d41-235316079bfa)
 
 </section>
 
@@ -472,7 +481,7 @@ Swipe one finger down to open or close the toolbar.
 
 Swipe one finger up in the body of the page to open or close the QuickTools bar.
 
-![Gesture to toggle QuickTools, one finger up in center](https://github.com/mb1986/rm-hacks/assets/154367947/4edfe20b-ca4c-4218-bb77-79cb6193816c)
+![Gesture to toggle QuickTools, one finger up in center](https://github.com/mb1986/rm-hacks/assets/154367947/3fca919e-17df-4016-89d4-6367a75cc946)
 
 </section>
 
@@ -482,7 +491,7 @@ Swipe one finger up in the body of the page to open or close the QuickTools bar.
 
 Swipe one finger down in the corner closest to the toolbar to switch between the last two tools.
 
-![Gesture to swap last two tools, one finger down upper corner closest toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/ad1978fc-126a-4abf-bbc7-2014f7fa9092)
+![Gesture to swap last two tools, one finger down upper corner closest toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/5e9f9193-7db8-46f1-bd64-33961ff4fa1c)
 
 </section>
 
@@ -492,7 +501,7 @@ Swipe one finger down in the corner closest to the toolbar to switch between the
 
 Swipe one finger up in the corner closest to the toolbar to switch to the eraser and back.
 
-![Gesture to swap tool with eraser, one finger up upper corner closest toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/24edf872-0215-4db5-bb79-17471d7f0a11)
+![Gesture to swap tool with eraser, one finger up upper corner closest toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/a02038f6-a5c6-4f06-9b2e-4c784f4cc806)
 
 </section>
 
@@ -502,7 +511,7 @@ Swipe one finger up in the corner closest to the toolbar to switch to the eraser
 
 Swipe one finger down in the corner opposite the toolbar to switch between the last two pen strokes.
 
-![Gesture to swap the last two pen strokes, one finger down upper corner opposite toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/736acd6a-1d68-4c21-a5ad-e6dd07375a23)
+![Gesture to swap the last two pen strokes, one finger down upper corner opposite toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/20e5ca95-9e6d-4c9f-bb95-6d821d60b231)
 
 </section>
 
@@ -512,7 +521,7 @@ Swipe one finger down in the corner opposite the toolbar to switch between the l
 
 Swipe one finger up in the corner opposite the toolbar to switch between the last two colors.
 
-![Gesture to swap the last two colors, one finger up upper corner opposite toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/029f13fb-447d-4b18-93a9-564089aa781b)
+![Gesture to swap the last two colors, one finger up upper corner opposite toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/d2f186e5-78c2-4b99-97fe-1bdeb1d765a1)
 
 </section>
 
@@ -522,7 +531,37 @@ Swipe one finger up in the corner opposite the toolbar to switch between the las
 
 Swipe two fingers up from the bottom of the page to open previously edited document.
 
-![Gesture to open previous document, two fingers up from bottom](https://github.com/mb1986/rm-hacks/assets/154367947/3ee51b47-e582-445f-9504-2a920fee092f)
+![Gesture to open previous document, two fingers up from bottom](https://github.com/mb1986/rm-hacks/assets/154367947/a3d0a4c8-a249-4c25-ac17-e278986bc1ef)
+
+</section>
+
+<section>
+
+### Gesture to force screen refresh
+
+Tap with all five fingers to trigger a whole screen refresh.
+
+![Gesture to force screen refresh, five finger tap](https://github.com/mb1986/rm-hacks/assets/154367947/7fc9043e-6dcb-4f5d-a526-e51aaeeef6a3)
+
+</section>
+
+<section>
+
+### Add page on edge double tap
+
+Adds a new page on a double tap on edge (left or right) and go to this page.
+
+![Add page on edge double tap, left and right](https://github.com/mb1986/rm-hacks/assets/154367947/cc4476fd-4a6d-4d8c-9a5f-a75cf87f3e30)
+
+</section>
+
+<section>
+
+### Remove on double tap
+
+Double tap on an empty page removes this empty page
+
+![Remove empty page on double tap in center](https://github.com/mb1986/rm-hacks/assets/154367947/48a392a4-d75b-4595-959a-95915cd53ccf)
 
 </section>
 
@@ -534,37 +573,7 @@ Swipe on finger up from the top of the page to enable light sleep mode.
 
 Turn on light sleep mode from the Menu &#x21D2; Settings &#x21D2; Security page.  If light sleep is not turned on, this gesture will put the device into normal sleep mode.
 
-![Gesture to put the device into sleep mode, one finger up near top](https://github.com/mb1986/rm-hacks/assets/154367947/e2fada08-0ac5-41b9-975f-4c6c26abbedb)
-
-</section>
-
-<section>
-
-### Gesture to force screen refresh
-
-Tap with all five fingers to trigger a whole screen refresh.
-
-![Gesture to force screen refresh, five finger tap](https://github.com/mb1986/rm-hacks/assets/154367947/bc5a7a02-8313-4ad5-84bd-e3360ebffc31)
-
-</section>
-
-<section>
-
-### Add page on edge double tap
-
-Adds a new page on a double tap on edge (left or right) and go to this page.
-
-![Add page on edge double tap, left and right](https://github.com/mb1986/rm-hacks/assets/154367947/f5fe6036-ed0d-4459-a718-894cc78dad30)
-
-</section>
-
-<section>
-
-### Remove on double tap
-
-Double tap on an empty page removes this empty page
-
-![Remove empty page on double tap in center](https://github.com/mb1986/rm-hacks/assets/154367947/23c48f49-36b7-4bf8-ab83-200d48785bf9)
+![Gesture to put the device into sleep mode, one finger up near top](https://github.com/mb1986/rm-hacks/assets/154367947/15bde7fb-a04f-4b5c-80c6-dda0014205ff)
 
 </section>
 
