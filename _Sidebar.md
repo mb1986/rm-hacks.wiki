@@ -27,6 +27,7 @@
     - [QuickTools](QuickTools-0.0.10)
     - [Stylus Button Actions](Stylus-Button-Actions-0.0.10)
     - [Document Level Settings](Document-Level-Settings-0.0.10)
+- [rM Hacks Documentation PDF v0.0.10](rM-Hacks-Documentation-PDF-v0.0.10)
 
 ## Previous version 0.0.8
 
