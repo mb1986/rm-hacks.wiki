@@ -1,4 +1,6 @@
-# [rM Hacks Documentation](rM-Hacks-Documentation-0.0.10) Bookmarks
+# Bookmarks
+
+[rM Hacks Documentation](rM-Hacks-Documentation-0.0.10) &#x21D2; [Bookmarks](Bookmarks-0.0.10)
 
 ## Bookmarks
 
@@ -97,10 +99,6 @@ The First Page entry will not appear if the document has only one page.
 If this setting is enabled, a Last Page entry will appear in the bookmarks navigation grid.
 
 ![Last Page entry in bookmarks navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/1cccf0ce-2cd2-48f6-b80e-1e1e9059cae2)
-
-</section>
-
-<section>
 
 If the last page has a bookmark, that bookmark will show instead.
 
