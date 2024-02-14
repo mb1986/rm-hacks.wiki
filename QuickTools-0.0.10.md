@@ -44,6 +44,10 @@ When this setting is off, the QuickTools bar shows to the side of the toolbar to
 
 ![QuickTools as header off](https://github.com/mb1986/rm-hacks/assets/154367947/a0851a68-e8c2-4fbb-8522-be7cb67b267c)
 
+</section>
+
+<section>
+
 When this setting is on, the QuickTools bar overlays the toolbar toggle.
 
 ![QuickTools as header on](https://github.com/mb1986/rm-hacks/assets/154367947/688b2b5b-d331-4068-bf4d-d8203d9db7da)
@@ -61,13 +65,25 @@ tools next to the toolbar as shown below.  This happens whether or not you selec
 
 ![QuickTools next to toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/b74bda87-5254-47c9-b5b0-1b71e9fa2f5e)
 
+</section>
+
+<section>
+
 Second, when the toolbar is closed, swiping up will open and close the QuickTools in the toolbar location.  Again, this happens whether or not you selected the "hides behind" option.
 
 ![QuickTools, toolbar closed](https://github.com/mb1986/rm-hacks/assets/154367947/8ee20ab7-daa4-4afc-be9d-d02ff5934128)
 
+</section>
+
+<section>
+
 Finally, when the toolbar and QuickTools bar show side by side, closing the toolbar will move quicktools to the toolbar location.
 
 ![QuickTools next to toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/b74bda87-5254-47c9-b5b0-1b71e9fa2f5e) ![QuickTools, toolbar closed](https://github.com/mb1986/rm-hacks/assets/154367947/8ee20ab7-daa4-4afc-be9d-d02ff5934128)
+
+</section>
+
+<section>
 
 Then opening the toolbar will place the toolbar **over** the QuickTools, _hiding_ them. When the toolbar is closed again, the QuickTools will reappear.
 
