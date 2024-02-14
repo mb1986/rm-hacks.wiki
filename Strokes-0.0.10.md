@@ -1,4 +1,6 @@
-# [rM Hacks Documentation](rM-Hacks-Documentation-0.0.10) Strokes
+# Strokes
+
+[rM Hacks Documentation](rM-Hacks-Documentation-0.0.10) &#x21D2; [Strokes](Strokes-0.0.10)
 
 <section>
 
