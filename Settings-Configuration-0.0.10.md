@@ -1,4 +1,6 @@
-# [rM Hacks Documentation](rM-Hacks-Documentation-0.0.10) Settings / Configuration
+# Settings / Configuration
+
+[rM Hacks Documentation](rM-Hacks-Documentation-0.0.10) &#x21D2; [Settings Configuration](Settings-Configuration-0.0.10)
 
 After installing rM Hacks (see [README](https://github.com/mb1986/rm-hacks?tab=readme-ov-file#rm-hacks)), tap
   * &#x2630; Menu
