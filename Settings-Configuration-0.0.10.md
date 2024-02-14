@@ -394,9 +394,17 @@ The image above shows the horizontal orientation.  Below is the vertical.
 
 Replace the toolbar toggle with the QuickTools bar (in horizontal mode).
 
+</section>
+
+<section>
+
 When this setting is off, the QuickTools bar shows to the side of the toolbar toggle.
 
 ![QuickTools as header off](https://github.com/mb1986/rm-hacks/assets/154367947/a0851a68-e8c2-4fbb-8522-be7cb67b267c)
+
+</section>
+
+<section>
 
 When this setting is on, the QuickTools bar overlays the toolbar toggle.
 
@@ -410,18 +418,34 @@ When this setting is on, the QuickTools bar overlays the toolbar toggle.
 
 This setting affects how the QuickTools bar displays when the toolbar is opened and closed.
 
+</section>
+
+<section>
+
 First of all, when the toolbar is open, swiping up will open and close the Quick
 tools next to the toolbar as shown below.  This happens whether or not you selected the "hides behind" option.
 
 ![QuickTools next to toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/b74bda87-5254-47c9-b5b0-1b71e9fa2f5e)
 
+</section>
+
+<section>
+
 Second, when the toolbar is closed, swiping up will open and close the QuickTools in the toolbar location.  Again, this happens whether or not you selected the "hides behind" option.
 
 ![QuickTools, toolbar closed](https://github.com/mb1986/rm-hacks/assets/154367947/8ee20ab7-daa4-4afc-be9d-d02ff5934128)
 
+</section>
+
+<section>
+
 Finally, when the toolbar and QuickTools bar show side by side, closing the toolbar will move quicktools to the toolbar location.
 
 ![QuickTools next to toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/b74bda87-5254-47c9-b5b0-1b71e9fa2f5e) ![QuickTools, toolbar closed](https://github.com/mb1986/rm-hacks/assets/154367947/8ee20ab7-daa4-4afc-be9d-d02ff5934128)
+
+</section>
+
+<section>
 
 Then opening the toolbar will place the toolbar **over** the QuickTools, _hiding_ them. When the toolbar is closed again, the QuickTools will reappear.
 
@@ -581,9 +605,17 @@ Turn on light sleep mode from the Menu &#x21D2; Settings &#x21D2; Security page.
 
 ## Stylus Configuration
 
+<section>
+
 ### Enable additional stylus support
 
 Adds support for various click patterns and behaviors for the stylus button and eraser.
+
+![Stylus click, double click, triple click options](https://github.com/mb1986/rm-hacks/assets/154367947/0fe4a569-1dfd-4f17-b1ae-cf646c264ebe)
+
+</section>
+
+<section>
 
 Click, Double click, Triple click:
 
@@ -595,9 +627,11 @@ Click, Double click, Triple click:
 - Tool switch
 - Color switch
 
-![Stylus click, double click, triple click options](https://github.com/mb1986/rm-hacks/assets/154367947/0fe4a569-1dfd-4f17-b1ae-cf646c264ebe)
+</section>
 
 <section>
+
+![Stylus long press options](https://github.com/mb1986/rm-hacks/assets/154367947/c3d93327-b21e-42be-8c7a-0adb8bd706e1)
 
 Press and Hold:
 
@@ -607,8 +641,6 @@ Press and Hold:
 - Selection tool
 - Highlighter tool
 - Color switch
-
-![Stylus long press options](https://github.com/mb1986/rm-hacks/assets/154367947/c3d93327-b21e-42be-8c7a-0adb8bd706e1)
 
 </section>
 
