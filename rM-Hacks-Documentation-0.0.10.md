@@ -1,5 +1,7 @@
 # rM Hacks Documentation
 
+[rM Hacks Documentation](rM-Hacks-Documentation-0.0.10)
+
 ## Installation
 
 > [!NOTE]
