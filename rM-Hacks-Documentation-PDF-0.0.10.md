@@ -1,4 +1,4 @@
-[rM Hacks Documentation](rM-Hacks-Documentation-0.0.10) &#x21D2; [rM Hacks Documentation PDF](rM-Hacks-Documentation-PDF-v0.0.10)
+[rM Hacks Documentation](rM-Hacks-Documentation-0.0.10) &#x21D2; [rM Hacks Documentation PDF](rM-Hacks-Documentation-PDF-0.0.10)
 
 # rM Hacks Documentation PDF
 
