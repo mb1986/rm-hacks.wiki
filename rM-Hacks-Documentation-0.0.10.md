@@ -126,6 +126,8 @@ See [Features Overview](Features-Overview-0.0.10) for more details.
 - Screenshots with long press on power button (new in 0.0.10)
 - ScreenShare everywhere, including outside of documents (new in 0.0.10)
 
+<section>
+
 ### Settings
 
 #### Settings / Configurations menus under
@@ -133,6 +135,8 @@ See [Features Overview](Features-Overview-0.0.10) for more details.
 - &#x2630; Menu
 - &#x2699; Settings
 - <sup>&#x2699;</sup><sub>&#x2699;</sub> rM Hacks
+
+</section>
 
 #### Document-level toggle buttons (accessible through the _Share and Convert_ menu):
 
@@ -148,9 +152,15 @@ See [Features Overview](Features-Overview-0.0.10) for more details.
 
 ## Features Deep Dive
 
+<section>
+
 ### Toolbar
 
 In addition to the Toolbar additions section above, also see [Toolbar](Toolbar-0.0.10).
+
+</section>
+
+<section>
 
 ### Gestures
 
@@ -169,6 +179,10 @@ Gestures include
 
 See [Gestures](Gestures-0.0.10) for more details.
 
+</section>
+
+<section>
+
 ### Strokes
 
 rM Hacks adds additional stroke sizes (line thicknesses).
@@ -178,6 +192,10 @@ rM Hacks adds additional stroke sizes (line thicknesses).
 
 See [Strokes](Strokes-0.0.10) for more details.
 
+</section>
+
+<section>
+
 ### Bookmarks
 
 With Bookmarks enabled, any page can be bookmarked and each bookmark can have short text to describe it.
@@ -186,13 +204,25 @@ On any page, tapping the bookmarks toolbar icon will show the bookmarks navigati
 
 See [Bookmarks](Bookmarks-0.0.10) for more details.
 
+</section>
+
+<section>
+
 ### QuickTools
 
 See [QuickTools](QuickTools-0.0.10) for more details.
 
+</section>
+
+<section>
+
 ### Stylus Button Actions
 
 See [Stylus Button Actions](Stylus-Button-Actions-0.0.10) for more details.
+
+</section>
+
+<section>
 
 ### Document-level Settings
 
@@ -208,4 +238,5 @@ This feature allows you to toggle some settings without leaving a document.
 
 See [Document-level Settings](Document-Level-Settings-0.0.10) for more details.
 
+</section>
 
