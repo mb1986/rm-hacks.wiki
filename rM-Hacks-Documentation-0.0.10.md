@@ -19,12 +19,18 @@
 
 --------------------------------------------------
 
+<section>
+
 ## What's new?
 
 - Screenshots with long press on power button (new in 0.0.10)
 - ScreenShare everywhere, including outside of documents (new in 0.0.10)
 
+</section>
+
 --------------------------------------------------
+
+<section>
 
 ## Settings / Configuration
 
@@ -37,7 +43,11 @@ This displays the rM Hacks Configuration page.
 
 See [Settings / Configuration](Settings-Configuration-0.0.10) for more details.
 
+</section>
+
 --------------------------------------------------
+
+<section>
 
 ## Features Overview
 
@@ -45,6 +55,7 @@ Below is a brief listing of features.
 
 See [Features Overview](Features-Overview-0.0.10) for more details.
 
+</section>
 
 ### Toolbar additions
 
