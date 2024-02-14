@@ -617,7 +617,7 @@ Adds support for various click patterns and behaviors for the stylus button and 
 
 ### Click, Double click, Triple click
 
-![Stylus click, double click, triple click options](https://github.com/mb1986/rm-hacks/assets/154367947/0fe4a569-1dfd-4f17-b1ae-cf646c264ebe)
+![stylus-configuration-click-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/685893c8-943b-4bec-a9fa-12c5aeba19d7)
 
 - Off
 - Undo
@@ -633,7 +633,7 @@ Adds support for various click patterns and behaviors for the stylus button and 
 
 ### Press and Hold
 
-![Stylus long press options](https://github.com/mb1986/rm-hacks/assets/154367947/c3d93327-b21e-42be-8c7a-0adb8bd706e1)
+![stylus-configuration-long-press-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/fcf9701d-4e75-4941-b16c-84b9b212e01e)
 
 - Off
 - Eraser
