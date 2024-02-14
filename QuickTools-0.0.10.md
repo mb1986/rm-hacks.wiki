@@ -1,4 +1,6 @@
-# [rM Hacks Documentation](rM-Hacks-Documentation-0.0.10) QuickTools
+# QuickTools
+
+[rM Hacks Documentation](rM-Hacks-Documentation-0.0.10) &#x21D2; [QuickTools](QuickTools-0.0.10)
 
 ## QuickTools Configuration
 
