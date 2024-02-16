@@ -56,9 +56,17 @@ When this setting is on, the tags display in alphabetical order.
 
 ### Screen orientation button
 
-A new icon button shows above the documents list. Press this button to cycle through all four screen orientation modes (two portrait modes, two landscape modes)
+A new icon button shows above the documents list. Press this button to select from four screen orientation modes (two portrait modes, two landscape modes)
 
 ![Screen orientation button](https://github.com/mb1986/rm-hacks/assets/154367947/94b58dcc-84b6-431b-88f6-e9666f9cad37)
+
+</section>
+
+<section>
+
+### Screen orientation has priority (new in 0.0.10)
+
+The screen orientation defined above has priority over the document setting.
 
 </section>
 
@@ -101,6 +109,14 @@ Access the export menu by long pressing the power button (needs restart to work)
 ### ScreenShare everywhere (new in 0.0.10)
 
 Enable the possibility to use ScreenShare outside of documents as well.
+
+</section>
+
+<section>
+
+### Faster UI (new in 0.0.10)
+
+Less polished, but faster screen drawing and refresh.
 
 </section>
 
@@ -159,6 +175,14 @@ When this setting is off, new notebooks are assigned default names like "Noteboo
 When this setting is on, new notebooks are named with the current date in the format `yyyy-mm-dd_hhmmss`.
 
 ![New notebook name as current date](https://github.com/mb1986/rm-hacks/assets/154367947/879eb2c6-9e1b-49f6-b748-0060bad70251)
+
+</section>
+
+<section>
+
+### Hide books border (new in 0.0.10)
+
+Hide the pdf and epub black border that appears when zoomed out.
 
 </section>
 
@@ -392,30 +416,6 @@ The image above shows the horizontal orientation.  Below is the vertical.
 
 <section>
 
-### QuickTools as header (when QuickTools is horizontal)
-
-Replace the toolbar toggle with the QuickTools bar (in horizontal mode).
-
-</section>
-
-<section>
-
-When this setting is off, the QuickTools bar shows to the side of the toolbar toggle.
-
-![QuickTools as header off](https://github.com/mb1986/rm-hacks/assets/154367947/a0851a68-e8c2-4fbb-8522-be7cb67b267c)
-
-</section>
-
-<section>
-
-When this setting is on, the QuickTools bar overlays the toolbar toggle.
-
-![QuickTools as header on](https://github.com/mb1986/rm-hacks/assets/154367947/688b2b5b-d331-4068-bf4d-d8203d9db7da)
-
-</section>
-
-<section>
-
 ### QuickTools hides behind the toolbar (when QuickTools is vertical)
 
 This setting affects how the QuickTools bar displays when the toolbar is opened and closed.
@@ -452,6 +452,30 @@ Finally, when the toolbar and QuickTools bar show side by side, closing the tool
 Then opening the toolbar will place the toolbar **over** the QuickTools, _hiding_ them. When the toolbar is closed again, the QuickTools will reappear.
 
 ![QuickTools hidden under toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/ad791b8d-9368-4184-b352-346ee01eab50) ![QuickTools, toolbar closed](https://github.com/mb1986/rm-hacks/assets/154367947/8ee20ab7-daa4-4afc-be9d-d02ff5934128)
+
+</section>
+
+<section>
+
+### QuickTools as header
+
+Replace the toolbar toggle with the QuickTools bar (in horizontal mode).
+
+</section>
+
+<section>
+
+When this setting is off, the QuickTools bar shows to the side of the toolbar toggle.
+
+![QuickTools as header off](https://github.com/mb1986/rm-hacks/assets/154367947/a0851a68-e8c2-4fbb-8522-be7cb67b267c)
+
+</section>
+
+<section>
+
+When this setting is on, the QuickTools bar overlays the toolbar toggle.
+
+![QuickTools as header on](https://github.com/mb1986/rm-hacks/assets/154367947/688b2b5b-d331-4068-bf4d-d8203d9db7da)
 
 </section>
 
@@ -563,6 +587,18 @@ Swipe two fingers up from the bottom of the page to open previously edited docum
 
 <section>
 
+### Gesture to put the device into light sleep mode
+
+Swipe on finger up from the top of the page to enable light sleep mode.
+
+Turn on light sleep mode from the Menu &#x21D2; Settings &#x21D2; Security page.  If light sleep is not turned on, this gesture will put the device into normal sleep mode.
+
+![Gesture to put the device into sleep mode, one finger up near top](https://github.com/mb1986/rm-hacks/assets/154367947/15bde7fb-a04f-4b5c-80c6-dda0014205ff)
+
+</section>
+
+<section>
+
 ### Gesture to force screen refresh
 
 Tap with all five fingers to trigger a whole screen refresh.
@@ -593,13 +629,11 @@ Double tap on an empty page removes this empty page
 
 <section>
 
-### Gesture to put the device into light sleep mode
+### Reset viewport & toolbar new gestures (new in 0.0.10)
 
-Swipe on finger up from the top of the page to enable light sleep mode.
+Reset all scrollbars and zoom levels with a 3-finger swipe down.
 
-Turn on light sleep mode from the Menu &#x21D2; Settings &#x21D2; Security page.  If light sleep is not turned on, this gesture will put the device into normal sleep mode.
-
-![Gesture to put the device into sleep mode, one finger up near top](https://github.com/mb1986/rm-hacks/assets/154367947/15bde7fb-a04f-4b5c-80c6-dda0014205ff)
+Swipe from the edge to show the toolbar, and swipe towards the edge to hide it.
 
 </section>
 
