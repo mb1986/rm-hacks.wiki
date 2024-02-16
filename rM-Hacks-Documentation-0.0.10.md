@@ -7,9 +7,9 @@
 > [!NOTE]
 > This page documents rM Hacks version 0.0.10.  No release schedule is available yet.
 >
-> The alpha.1 release of version 0.0.10 is available by entering this command on the tablet's ssh command line:
+> The alpha.2 release of version 0.0.10 is available by entering this command on the tablet's ssh command line:
 > ```
-> bash -c "$(wget https://raw.githubusercontent.com/mb1986/rm-hacks/main/install.sh -O-)" _ patch 0.0.10-alpha.1
+> bash -c "$(wget https://raw.githubusercontent.com/mb1986/rm-hacks/main/install.sh -O-)" _ patch 0.0.10-alpha.2
 > ```
 > **_This version of rM Hacks only works with reMarkable version 3.9.4.2018._**
 >
@@ -27,6 +27,11 @@
 
 - Screenshots with long press on power button (new in 0.0.10)
 - ScreenShare everywhere, including outside of documents (new in 0.0.10)
+- Disable the black border on pdf and epub when zoomed out (new in 0.0.10)
+- General screen orientation setting has priority over the document setting (new in 0.0.10)
+- Fast screen drawing and refresh (new in 0.0.10)
+- Gestures to reset viewport and show/hide toolbar (new in 0.0.10)
+- Dropdown menu to choose screen orientation (new in 0.0.10)
 
 </section>
 
@@ -67,8 +72,6 @@ See [Features Overview](Features-Overview-0.0.10) for more details.
 - More stroke sizes
 - Current page / Page count display and button
 - Bookmarks button to toggle bookmark and show navigation grid
-  - Bookmarks button lower in the toolbar
-  - Bookmark rename input now in the header at the top of the screen
 - Table of Contents button
 - Brush / Tool icon (when toolbar is closed)
   - Add colors abbreviations to the color icon
@@ -89,12 +92,14 @@ See [Features Overview](Features-Overview-0.0.10) for more details.
 - Swipe two fingers up from the bottom of the page to cycle between two recent documents.
 - Tap the current page/page count numbers to open fast page scroll.
 - Screen orientation button
+  - Dropdown menu to choose orientation (new in 0.0.10)
 
 ### Writing
 
 #### Gestures (writing)
 
 - Swipe one finger down in the body of the page to open/close toolbar.
+  - Alternative gesture: swipe from the edge to show the toolbar and swipe towards the edge to hide it (new in 0.0.10)
 - Swipe one finger up in the body of the page to open/close QuickTools bar.
 - Swipe one finger down in the top left corner (right-handed)/right corner (left-handed) to switch between the last two tools.
 - Swipe one finger up in the top left corner (right-handed)/right corner (left-handed) to switch between the writing tool and eraser.
@@ -105,6 +110,7 @@ See [Features Overview](Features-Overview-0.0.10) for more details.
   - Remove last empty page when swiping to the previous page
 - Add page on edge double tap
 - Remove current empty page on double tap
+- Swipe three fingers down to restore zoom level to 100% and move to the top of the document (new in 0.0.10)
 
 #### Sleep mode
 
@@ -127,6 +133,7 @@ See [Features Overview](Features-Overview-0.0.10) for more details.
 - Add configuration options for various click and press behaviors of the stylus button.
 - Screenshots with long press on power button (new in 0.0.10)
 - ScreenShare everywhere, including outside of documents (new in 0.0.10)
+- Don't show black border around pdf and epub pages when zoomed out (new in 0.0.10)
 
 <section>
 
@@ -178,6 +185,7 @@ Gestures include
 - Full screen refresh
 - Add page on edge double tap
 - Remove empty page on double tap
+- Restore zoom level to 100% and move to the top of the document (new in 0.0.10)
 
 See [Gestures](Gestures-0.0.10) for more details.
 
