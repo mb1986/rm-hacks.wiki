@@ -21,12 +21,12 @@
   - [Features Overview](Features-Overview-0.0.10)
     - [Installation](Installation-0.0.10)
     - [Toolbar](Toolbar-0.0.10)
-    - [Gestures](Gestures-0.0.10)
     - [Strokes](Strokes-0.0.10)
+    - [Document Level Settings](Document-Level-Settings-0.0.10)
     - [Bookmarks](Bookmarks-0.0.10)
     - [QuickTools](QuickTools-0.0.10)
+    - [Gestures](Gestures-0.0.10)
     - [Stylus Button Actions](Stylus-Button-Actions-0.0.10)
-    - [Document Level Settings](Document-Level-Settings-0.0.10)
 - [rM Hacks Documentation PDF](rM-Hacks-Documentation-PDF-0.0.10)
 
 ## Previous version 0.0.8
