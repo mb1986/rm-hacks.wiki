@@ -142,4 +142,15 @@ Turn on light sleep mode from the Menu &#x21D2; Settings &#x21D2; Security page.
 
 </section>
 
+<section>
+
+### Reset viewport & toolbar new gestures (new in 0.0.10)
+
+Reset all scrollbars and zoom levels with a 3-finger swipe down.
+
+Swipe from the edge to show the toolbar, and swipe towards the edge to hide it.
+
+</section>
+
+
 
