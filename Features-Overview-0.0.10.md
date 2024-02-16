@@ -114,6 +114,14 @@ Battery level and WiFi signal strength indicators display at the bottom of the t
 
 <section>
 
+A new icon button shows above the documents list. Press this button to select from four screen orientation modes (two portrait modes, two landscape modes)
+
+![Screen orientation button](https://github.com/mb1986/rm-hacks/assets/154367947/94b58dcc-84b6-431b-88f6-e9666f9cad37)
+
+</section>
+
+<section>
+
 Short tap on the bookmarks button opens/closes the bookmarks navigation grid.
 
 ![Bookmarks navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/a2f45102-3dbd-4554-a22f-9d41c5656937)
@@ -254,9 +262,19 @@ Display `...zzZ` in the top right corner during light sleep mode instead of a bi
 
 ![Replaced sleep-mode banner with ...zzZ](https://github.com/mb1986/rm-hacks/assets/154367947/a966c0b7-83b0-48d4-8314-26509a0fe5f6)
 
-### Bookmarks
+</section>
+
+<section>
+
+### Reset viewport & toolbar new gestures (new in 0.0.10)
+
+Reset all scrollbars and zoom levels with a 3-finger swipe down.
+
+Swipe from the edge to show the toolbar, and swipe towards the edge to hide it.
 
 </section>
+
+### Bookmarks
 
 <section>
 
