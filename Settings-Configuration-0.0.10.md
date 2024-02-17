@@ -58,7 +58,7 @@ When this setting is on, the tags display in alphabetical order.
 
 A new icon button shows above the documents list. Press this button to select from four screen orientation modes (two portrait modes, two landscape modes)
 
-![Screen orientation button](https://github.com/mb1986/rm-hacks/assets/154367947/94b58dcc-84b6-431b-88f6-e9666f9cad37)
+![Screen orientation button](https://github.com/mb1986/rm-hacks/assets/154367947/2c8eade7-a3b3-4c6f-b72d-e425306ee982)
 
 </section>
 
@@ -67,6 +67,8 @@ A new icon button shows above the documents list. Press this button to select fr
 ### Screen orientation has priority (new in 0.0.10)
 
 The screen orientation defined above has priority over the document setting.
+
+![screen-orientation-document-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/3d565520-2cb7-4ef4-9d30-a24929bf538a)
 
 </section>
 
@@ -183,6 +185,9 @@ When this setting is on, new notebooks are named with the current date in the fo
 ### Hide books border (new in 0.0.10)
 
 Hide the pdf and epub black border that appears when zoomed out.
+
+![pdf-border-on-30-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/4378af83-5572-48b4-9e11-320421aeffc6) ![pdf-border-off-30-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/67b4facd-8eab-49c6-809a-34e36d25115b)
+
 
 </section>
 
@@ -633,7 +638,11 @@ Double tap on an empty page removes this empty page
 
 Reset all scrollbars and zoom levels with a 3-finger swipe down.
 
+![Three finger swipe down to reset viewport](https://github.com/mb1986/rm-hacks/assets/154367947/7778592d-825e-407f-b09b-7a8e5fb82919)
+
 Swipe from the edge to show the toolbar, and swipe towards the edge to hide it.
+
+![One finger swipe from edge to show toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/52e74e0d-2926-4012-93c9-7543b5193ed6) ![One finger swipe to edge to hide toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/8cd2a65b-3b12-4cb2-bb09-8fc22a2b693f)
 
 </section>
 
