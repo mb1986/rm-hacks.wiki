@@ -186,8 +186,7 @@ When this setting is on, new notebooks are named with the current date in the fo
 
 Hide the pdf and epub black border that appears when zoomed out.
 
-![pdf-border-on-30-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/4378af83-5572-48b4-9e11-320421aeffc6) ![pdf-border-off-30-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/67b4facd-8eab-49c6-809a-34e36d25115b)
-
+![PDF border shows](https://github.com/mb1986/rm-hacks/assets/154367947/82ba661c-5b79-405f-aa92-9d0893a9a48c) ![PDF border hidden](https://github.com/mb1986/rm-hacks/assets/154367947/b04bce6c-5ec7-4ebc-bc74-6b06abc1254b)
 
 </section>
 
