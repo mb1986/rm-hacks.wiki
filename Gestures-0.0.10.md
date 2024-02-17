@@ -148,9 +148,12 @@ Turn on light sleep mode from the Menu &#x21D2; Settings &#x21D2; Security page.
 
 Reset all scrollbars and zoom levels with a 3-finger swipe down.
 
+![Three finger swipe down to reset viewport](https://github.com/mb1986/rm-hacks/assets/154367947/7778592d-825e-407f-b09b-7a8e5fb82919)
+
 Swipe from the edge to show the toolbar, and swipe towards the edge to hide it.
 
-</section>
+![One finger swipe from edge to show toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/52e74e0d-2926-4012-93c9-7543b5193ed6) ![One finger swipe to edge to hide toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/8cd2a65b-3b12-4cb2-bb09-8fc22a2b693f)
 
+</section>
 
 
