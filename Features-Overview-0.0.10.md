@@ -4,6 +4,8 @@
 
 ## Toolbar additions
 
+See also [Toolbar](Toolbar-0.0.10).
+
 <section>
 
 Clock (_HH_:_MM_) displays at the top of the toolbar
@@ -38,7 +40,7 @@ More stroke sizes, writing tools and eraser
 
 <section>
 
-QuickTools bar tool shortcuts.  Displays horizontally or vertically. chnSwipe up to show or hide the bar. Double tap to remove a tool.
+QuickTools bar tool shortcuts.  Displays horizontally or vertically. Swipe up to show or hide the bar. Double tap to remove or move a tool.
 
 ![QuickTools bar (horizontal)](https://github.com/mb1986/rm-hacks/assets/154367947/6663501c-36f8-40ab-8688-4075d789f9c6)
 
@@ -62,7 +64,7 @@ When a document has a table of contents, a button for it appears in the toolbar 
 
 <section>
 
-Jump straight to the tags view
+Long press the tags button to jump straight to the tags view.
 
 ![Jump straight to the tags view](https://github.com/mb1986/rm-hacks/assets/154367947/76003d27-0958-4ae8-b28e-9b5df467b835)
 
@@ -162,7 +164,7 @@ Tap the current page/page count numbers to open fast page scroll.
 
 <section>
 
-Jump straight to the tags view
+Long press the tags button to jump straight to the tags view.
 
 ![Jump straight to the tags view](https://github.com/mb1986/rm-hacks/assets/154367947/76003d27-0958-4ae8-b28e-9b5df467b835)
 
@@ -173,6 +175,8 @@ Jump straight to the tags view
 ## Writing
 
 ### Gestures
+
+See also [Gestures](Gestures-0.0.10).
 
 <section>
 
@@ -192,7 +196,7 @@ Swipe one finger up in the body of the page to open/close QuickTools.
 
 <section>
 
-Swipe one finger down in the top left corner (right-handed)/right corner (left-handed) to switch between the last two tools.
+Swipe one finger down in the top corner closest to the toolbar to switch between the last two tools.
 
 ![Gesture to swap last two tools, one finger down upper corner closest toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/5e9f9193-7db8-46f1-bd64-33961ff4fa1c)
 
@@ -200,7 +204,7 @@ Swipe one finger down in the top left corner (right-handed)/right corner (left-h
 
 <section>
 
-Swipe one finger up in the top left corner (right-handed)/right corner (left-handed) to switch between the writing tool and eraser.
+Swipe one finger up in the top corner closest to the toolbar to switch between the writing tool and eraser.
 
 ![Gesture to swap tool with eraser, one finger up upper corner closest toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/a02038f6-a5c6-4f06-9b2e-4c784f4cc806)
 
@@ -208,7 +212,7 @@ Swipe one finger up in the top left corner (right-handed)/right corner (left-han
 
 <section>
 
-Swipe one finger down in the top right corner (right-handed)/left corner (left-handed) to swap the last two pen thicknesses (strokes).
+Swipe one finger down in the top corner opposite the toolbar to swap the last two pen thicknesses (strokes).
 
 ![Gesture to swap the last two pen strokes, one finger down upper corner opposite toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/20e5ca95-9e6d-4c9f-bb95-6d821d60b231)
 
@@ -216,7 +220,7 @@ Swipe one finger down in the top right corner (right-handed)/left corner (left-h
 
 <section>
 
-Swipe one finger up in the top right corner (right-handed)/left corner (left-handed) to swap the last two colors.
+Swipe one finger up in the top corner opposite the toolbar to swap the last two colors.
 
 ![Gesture to swap the last two colors, one finger up upper corner opposite toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/d2f186e5-78c2-4b99-97fe-1bdeb1d765a1)
 
@@ -224,7 +228,7 @@ Swipe one finger up in the top right corner (right-handed)/left corner (left-han
 
 <section>
 
-Five-finger tap triggers screen refresh
+Five-finger tap triggers screen refresh.
 
 ![Gesture to force screen refresh, five finger tap](https://github.com/mb1986/rm-hacks/assets/154367947/7fc9043e-6dcb-4f5d-a526-e51aaeeef6a3)
 
@@ -232,7 +236,7 @@ Five-finger tap triggers screen refresh
 
 <section>
 
-Add page on edge double tap
+Add page on edge double tap.
 
 ![Add page on edge double tap, left and right](https://github.com/mb1986/rm-hacks/assets/154367947/cc4476fd-4a6d-4d8c-9a5f-a75cf87f3e30)
 
@@ -240,7 +244,7 @@ Add page on edge double tap
 
 <section>
 
-Remove current empty page on double tap
+Remove current empty page on double tap.
 
 ![Remove empty page on double tap in center](https://github.com/mb1986/rm-hacks/assets/154367947/48a392a4-d75b-4595-959a-95915cd53ccf)
 
@@ -279,6 +283,8 @@ Swipe from the edge to show the toolbar, and swipe towards the edge to hide it.
 </section>
 
 ### Bookmarks
+
+See also [Bookmarks](Bookmarks-0.0.10).
 
 <section>
 
