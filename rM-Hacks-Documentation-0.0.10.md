@@ -101,10 +101,10 @@ See [Features Overview](Features-Overview-0.0.10) for more details.
 - Swipe one finger down in the body of the page to open/close toolbar.
   - Alternative gesture: swipe from the edge to show the toolbar and swipe towards the edge to hide it (new in 0.0.10)
 - Swipe one finger up in the body of the page to open/close QuickTools bar.
-- Swipe one finger down in the top left corner (right-handed)/right corner (left-handed) to switch between the last two tools.
-- Swipe one finger up in the top left corner (right-handed)/right corner (left-handed) to switch between the writing tool and eraser.
-- Swipe one finger down in the top right corner (right-handed)/left corner (left-handed) to swap the last two pen thicknesses (strokes).
-- Swipe one finger up in the top right corner (right-handed)/left corner (left-handed) to swap the last two colors.
+- Swipe one finger down in the top corner closest to the toolbar to switch between the last two tools.
+- Swipe one finger up in the top corner closest to the toolbar to switch between the writing tool and eraser.
+- Swipe one finger down in the top corner opposite the toolbar to swap the last two pen thicknesses (strokes).
+- Swipe one finger up in the top corner opposite the toolbar to swap the last two colors.
 - Five-finger tap triggers screen refresh
 - Hide new page button when swiping to new page
   - Remove last empty page when swiping to the previous page
@@ -119,18 +119,16 @@ See [Features Overview](Features-Overview-0.0.10) for more details.
 
 #### Bookmarks (writing)
 
-- Toolbar bookmarks button showing all bookmarks in the currently open document.
-  - Bookmarks button lower in the toolbar
-  - Bookmark rename input now in the header at the top of the screen
+- Toolbar bookmarks button shows all bookmarks in the currently open document.
 - Tap in the top corner opposite the toolbar to toggle a bookmark for the current page.
 - Long press in the top corner opposite the toolbar to create a named bookmark or to change the name of an existing one.
 - Long press the bookmarks toolbar button to toggle a bookmark for the current page.
-- Long press the bookmark grid item from the bookmarks menu to rename the bookmark.
+- Long press a grid item in the bookmarks navigation grid to rename the bookmark.
 
 #### Miscellaneous
 
-- New notebook name defaults to the current date and time (format: `yyyy-mm-dd_hhmmss`).
-- Add configuration options for various click and press behaviors of the stylus button.
+- New notebook name defaults to the current date and time (format: `yyyy-mm-dd_hhmmss`)
+- Add configuration options for various click and press behaviors of the stylus button
 - Screenshots with long press on power button (new in 0.0.10)
 - ScreenShare everywhere, including outside of documents (new in 0.0.10)
 - Don't show black border around pdf and epub pages when zoomed out (new in 0.0.10)
@@ -174,8 +172,8 @@ In addition to the Toolbar additions section above, also see [Toolbar](Toolbar-0
 ### Gestures
 
 Gestures include
-- Open / close toolbar
-- Open / close quicktools
+- Open / close toolbar (swipe down)
+- Open / close quicktools (swipe up)
 - Swap the last two tools
 - Swap last tool with eraser
 - Swap the last two pen thicknesses (strokes)
@@ -185,7 +183,8 @@ Gestures include
 - Full screen refresh
 - Add page on edge double tap
 - Remove empty page on double tap
-- Restore zoom level to 100% and move to the top of the document (new in 0.0.10)
+- Restore viewport level to 100% (new in 0.0.10)
+- Open / close toolbar (swipe from / to edge) (new in 0.0.10)
 
 See [Gestures](Gestures-0.0.10) for more details.
 
