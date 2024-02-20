@@ -118,7 +118,7 @@ Enable the possibility to use ScreenShare outside of documents as well.
 
 ### Faster UI (new in 0.0.10)
 
-Less polished, but faster screen drawing and refresh.
+Less polished -- but faster -- screen drawing and refresh.
 
 </section>
 
@@ -196,7 +196,7 @@ Hide the pdf and epub black border that appears when zoomed out.
 
 Hide the top left toolbar button in the document view.
 
-When this setting is on and the toolbar is hidden, the toolbar button is also hidden. So for a blank document, no icons appear at all.
+When this setting is on and the toolbar is hidden, the toolbar button is also hidden. So for a blank document, no icon appears at all.
 
 </section>
 
@@ -237,6 +237,8 @@ When this setting is off, the color values display as text.
 ------------------------------------------------------------
 
 ## Toolbar Configuration
+
+See also [Toolbar](Toolbar-0.0.10).
 
 <section>
 
@@ -342,6 +344,8 @@ Enables battery level and WiFi signal strength indicators to display at the bott
 
 ## Bookmarks Configuration
 
+See also [Bookmarks](Bookmarks-0.0.10).
+
 <section>
 
 ### Bookmarks
@@ -386,11 +390,13 @@ This setting adds 'Last Page' to the bookmarks grid.
 
 ## QuickTools Configuration
 
+See also [QuickTools](QuickTools-0.0.10).
+
 <section>
 
 ### QuickTools bar
 
-Add new tool shortcuts.  Swipe up to show or hide the bar. Double tap to remove a tool.
+Add new tool shortcuts.  Swipe up to show or hide the bar. Double tap to remove or move a tool.
 
 ![QuickTools bar (horizontal)](https://github.com/mb1986/rm-hacks/assets/154367947/6663501c-36f8-40ab-8688-4075d789f9c6)
 
@@ -400,7 +406,7 @@ Add new tool shortcuts.  Swipe up to show or hide the bar. Double tap to remove 
 
 ### QuickTools button in toolbar
 
-Add a new button for QuickTools after the redo button.
+Add a new button for QuickTools in the toolbar.
 
 ![QuickTools button in toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/76b5be30-6478-49c4-a4df-7209e9c743fe)
 
@@ -412,7 +418,11 @@ Add a new button for QuickTools after the redo button.
 
 If true, QuickTools is horizontal on top, otherwise it will be vertical in place of or next to the toolbar.
 
-The image above shows the horizontal orientation.  Below is the vertical.
+Horizontal:
+
+![QuickTools bar (horizontal)](https://github.com/mb1986/rm-hacks/assets/154367947/6663501c-36f8-40ab-8688-4075d789f9c6)
+
+Vertical:
 
 ![QuickTools bar (vertical)](https://github.com/mb1986/rm-hacks/assets/154367947/71da8129-92ac-45ad-b764-ab5dd12c2731)
 
@@ -428,8 +438,7 @@ This setting affects how the QuickTools bar displays when the toolbar is opened 
 
 <section>
 
-First of all, when the toolbar is open, swiping up will open and close the Quick
-tools next to the toolbar as shown below.  This happens whether or not you selected the "hides behind" option.
+First of all, when the toolbar is open, swiping up will open and close the Quicktools next to the toolbar as shown below.  This happens whether or not you selected the "hides behind" option.
 
 ![QuickTools next to toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/b74bda87-5254-47c9-b5b0-1b71e9fa2f5e)
 
@@ -463,13 +472,13 @@ Then opening the toolbar will place the toolbar **over** the QuickTools, _hiding
 
 ### QuickTools as header
 
-Replace the toolbar toggle with the QuickTools bar (in horizontal mode).
+Replace the toolbar toggle with the QuickTools bar.
 
 </section>
 
 <section>
 
-When this setting is off, the QuickTools bar shows to the side of the toolbar toggle.
+In horizontal mode, when this setting is off, the QuickTools bar shows to the side of the toolbar toggle.
 
 ![QuickTools as header off](https://github.com/mb1986/rm-hacks/assets/154367947/a0851a68-e8c2-4fbb-8522-be7cb67b267c)
 
@@ -482,6 +491,22 @@ When this setting is on, the QuickTools bar overlays the toolbar toggle.
 ![QuickTools as header on](https://github.com/mb1986/rm-hacks/assets/154367947/688b2b5b-d331-4068-bf4d-d8203d9db7da)
 
 </section>
+
+<section>
+
+In vertical mode (toolbar hidden), when this setting is off, the QuickTools bar shows below the toolbar toggle.
+
+![quicktools-vertical-as-header-off-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/bc8a517c-8144-4160-898b-b20d5a265167)
+
+</section
+
+<section>
+
+When this setting is on, the QuickTools bar again overlays the toolbar toggle.
+
+![quicktools-vertical-as-header-on-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/45bed406-2be5-4e6f-88d1-73996c4af102)
+
+</section
 
 <section>
 
@@ -519,11 +544,13 @@ When this setting is on, the colors appear with backgrounds filled in.
 
 ## Gestures Configuration
 
+See also [Gestures](Gestures-0.0.10).
+
 <section>
 
 ### Gesture to toggle toolbar
 
-Swipe one finger down to open or close the toolbar.
+Swipe one finger down in the body of the page to open or close the toolbar.
 
 ![Gesture to toggle toolbar, one finger down in center](https://github.com/mb1986/rm-hacks/assets/154367947/e036a48e-2edd-405c-8d41-235316079bfa)
 
