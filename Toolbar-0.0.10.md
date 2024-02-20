@@ -106,7 +106,7 @@ This is a native reMarkable feature, and rM Hacks does not have any settings tha
 
 ![Tags indicator/button](https://github.com/mb1986/rm-hacks/assets/154367947/e894268e-760d-43da-b608-6b7c8386b282)
 
-This symbol indicates whether there is a tag assigned to this page.  It is also a button that opens/closes the tag menu.  This is a native reMarkable feature, but rM Hacks adds the ability to long-press the button to jump straight to the Tags browse page.  This page is otherwise available by exiting the document and tapping Menu => Tags.
+This symbol indicates whether there is a tag assigned to this page.  It is also a button that opens/closes the tag menu.  This is a native reMarkable feature, but rM Hacks adds the ability to long-press the button to jump straight to the Tags browse page.  This page is otherwise available by exiting the document and tapping Menu &#x21D2; Tags.
 
 ## Bookmarks indicator/button (rM Hacks)
 
