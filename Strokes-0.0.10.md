@@ -21,7 +21,7 @@ For all the writing tools except highlighter, the sizes are
 - Even Thicker (8)
 - Thickest (13)
 
-![More stroke sizes, writing tools](https://github.com/mb1986/rm-hacks/assets/154367947/309c7543-0126-4aeb-b3ac-78b7838cdbb2)
+![More stroke sizes, writing tools](https://github.com/mb1986/rm-hacks/assets/154367947/2fd88c9b-7b79-45dc-a69c-2ab3423378be)
 
 </section>
 
@@ -40,7 +40,7 @@ For the eraser, the sizes are
 - Thick (3)
 - Thicker (5)
 
-![More stroke sizes, eraser](https://github.com/mb1986/rm-hacks/assets/154367947/c32469fa-fc91-4af6-88c2-4610bb4c365c)
+![More stroke sizes, eraser](https://github.com/mb1986/rm-hacks/assets/154367947/984f6646-03c6-4b88-b179-2243ce9915d7)
 
 </section>
 
