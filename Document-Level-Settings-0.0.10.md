@@ -8,6 +8,10 @@ When you enable Document-level toggle buttons, more entries appear in the Export
 
 ![Document level toggle buttons](https://github.com/mb1986/rm-hacks/assets/154367947/5129e816-1b9f-4f05-a2d9-767565fc4caa)
 
+</section>
+
+<section>
+
 This allows you to toggle these settings without leaving the document.
 
 - WiFi Connection
