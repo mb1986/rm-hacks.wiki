@@ -118,7 +118,25 @@ Enable the possibility to use ScreenShare outside of documents as well.
 
 ### Faster UI (new in 0.0.10)
 
-Less polished -- but faster -- screen drawing and refresh.
+Less polished, but faster screen drawing and refresh.
+
+</section>
+
+<section>
+
+### Selection tool shortcut (new in 0.0.10)
+
+Using Type Folio, press 'Alt opt' to toggle the selection tool.
+
+</section>
+
+<section>
+
+### Zoom shortcuts
+
+Using Type Folio, use 'Ctrl + Plus' and 'Ctrl + Minus' to zoom in or out.
+
+This feature is available without rM Hacks, but with rM Hacks you can disable it.
 
 </section>
 
@@ -326,7 +344,7 @@ When this setting is off, the default document share options are available.
 
 When this setting is on, more options are available in this menu, allowing you to change some settings without exiting the document.
 
-![Document level toggle buttons](https://github.com/mb1986/rm-hacks/assets/154367947/025dd52a-bc16-4f14-9b53-330f8470fc52)
+![Document level toggle buttons](https://github.com/mb1986/rm-hacks/assets/154367947/5129e816-1b9f-4f05-a2d9-767565fc4caa)
 
 </section>
 
@@ -669,6 +687,18 @@ Reset all scrollbars and zoom levels with a 3-finger swipe down.
 Swipe from the edge to show the toolbar, and swipe towards the edge to hide it.
 
 ![One finger swipe from edge to show toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/52e74e0d-2926-4012-93c9-7543b5193ed6) ![One finger swipe to edge to hide toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/8cd2a65b-3b12-4cb2-bb09-8fc22a2b693f)
+
+</section>
+
+<section>
+
+### Screenshot gesture
+
+Long-press with all five fingers to take a screenshot.
+
+Choose from two screenshot options:
+- Save as PNG in '/home/root'
+- Import as PDF (to My files)
 
 </section>
 
