@@ -34,7 +34,7 @@ When the toolbar is closed a brush/tool icon displays instead of the default ope
 
 More stroke sizes, writing tools and eraser
 
-![More stroke sizes](https://github.com/mb1986/rm-hacks/assets/154367947/309c7543-0126-4aeb-b3ac-78b7838cdbb2) ![More stroke sizes, eraser](https://github.com/mb1986/rm-hacks/assets/154367947/c32469fa-fc91-4af6-88c2-4610bb4c365c)
+![More stroke sizes, writing tools](https://github.com/mb1986/rm-hacks/assets/154367947/2fd88c9b-7b79-45dc-a69c-2ab3423378be) ![More stroke sizes, eraser](https://github.com/mb1986/rm-hacks/assets/154367947/984f6646-03c6-4b88-b179-2243ce9915d7)
 
 </section>
 
@@ -98,7 +98,7 @@ Long press toggles a bookmark for the current page.
 
 Document-level toggle buttons
 
-![Document level toggle buttons](https://github.com/mb1986/rm-hacks/assets/154367947/025dd52a-bc16-4f14-9b53-330f8470fc52)
+![Document level toggle buttons](https://github.com/mb1986/rm-hacks/assets/154367947/5129e816-1b9f-4f05-a2d9-767565fc4caa)
 
 </section>
 
