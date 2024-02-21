@@ -154,4 +154,18 @@ Swipe from the edge to show the toolbar, and swipe towards the edge to hide it.
 
 </section>
 
+<section>
+
+### Screenshot gesture
+
+Long-press with all five fingers to take a screenshot.
+
+Choose from two screenshot options:
+- Save as PNG in '/home/root'
+- Import as PDF (to My files)
+
+![Gesture to force screen refresh, five finger long press](https://github.com/mb1986/rm-hacks/assets/154367947/7fc9043e-6dcb-4f5d-a526-e51aaeeef6a3)
+
+</section>
+
 
