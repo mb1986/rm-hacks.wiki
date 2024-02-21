@@ -7,9 +7,9 @@
 > [!NOTE]
 > This page documents rM Hacks version 0.0.10.  No release schedule is available yet.
 >
-> The alpha.2 release of version 0.0.10 is available by entering this command on the tablet's ssh command line:
+> The alpha.3 release of version 0.0.10 is available by entering this command on the tablet's ssh command line:
 > ```
-> bash -c "$(wget https://raw.githubusercontent.com/mb1986/rm-hacks/main/install.sh -O-)" _ patch 0.0.10-alpha.2
+> bash -c "$(wget https://raw.githubusercontent.com/mb1986/rm-hacks/main/install.sh -O-)" _ patch 0.0.10-alpha.3
 > ```
 > **_This version of rM Hacks only works with reMarkable version 3.9.4.2018._**
 >
@@ -25,13 +25,15 @@
 
 ## What's new?
 
-- Screenshots with long press on power button (new in 0.0.10)
+- Screenshots with long press on power button or 5-finger long press (new in 0.0.10)
 - ScreenShare everywhere, including outside of documents (new in 0.0.10)
 - Disable the black border on pdf and epub when zoomed out (new in 0.0.10)
-- General screen orientation setting has priority over the document setting (new in 0.0.10)
+- Toggle for rM Hacks general screen orientation vs. native document orientation (new in 0.0.10)
 - Fast screen drawing and refresh (new in 0.0.10)
 - Gestures to reset viewport and show/hide toolbar (new in 0.0.10)
 - Dropdown menu to choose screen orientation (new in 0.0.10)
+- Zoom and selection tool shortcuts (new in 0.0.10)
+- Document-level toggle which enables and disables rotation snapping (new in 0.0.10)
 
 </section>
 
@@ -93,6 +95,7 @@ See [Features Overview](Features-Overview-0.0.10) for more details.
 - Tap the current page/page count numbers to open fast page scroll.
 - Screen orientation button
   - Dropdown menu to choose orientation (new in 0.0.10)
+  - Toggle for rM Hacks general screen orientation vs. native document orientation (new in 0.0.10)
 
 ### Writing
 
@@ -110,7 +113,7 @@ See [Features Overview](Features-Overview-0.0.10) for more details.
   - Remove last empty page when swiping to the previous page
 - Add page on edge double tap
 - Remove current empty page on double tap
-- Swipe three fingers down to restore zoom level to 100% and move to the top of the document (new in 0.0.10)
+- Swipe three fingers down to restore zoom level to 100% (new in 0.0.10)
 
 #### Sleep mode
 
@@ -129,9 +132,10 @@ See [Features Overview](Features-Overview-0.0.10) for more details.
 
 - New notebook name defaults to the current date and time (format: `yyyy-mm-dd_hhmmss`)
 - Add configuration options for various click and press behaviors of the stylus button
-- Screenshots with long press on power button (new in 0.0.10)
+- Screenshots with long press on power button or 5-finger long press (new in 0.0.10)
 - ScreenShare everywhere, including outside of documents (new in 0.0.10)
 - Don't show black border around pdf and epub pages when zoomed out (new in 0.0.10)
+- Document-level toggle which enables and disables rotation snapping (new in 0.0.10)
 
 <section>
 
