@@ -7,9 +7,9 @@
 > [!NOTE]
 > This page documents rM Hacks version 0.0.10.  No release schedule is available yet.
 >
-> The alpha.3 release of version 0.0.10 is available by entering this command on the tablet's ssh command line:
+> The alpha.4 release of version 0.0.10 is available by entering this command on the tablet's ssh command line:
 > ```
-> bash -c "$(wget https://raw.githubusercontent.com/mb1986/rm-hacks/main/install.sh -O-)" _ patch 0.0.10-alpha.3
+> bash -c "$(wget https://raw.githubusercontent.com/mb1986/rm-hacks/main/install.sh -O-)" _ patch 0.0.10-alpha.4
 > ```
 > **_This version of rM Hacks only works with reMarkable version 3.9.4.2018._**
 >
@@ -33,7 +33,8 @@
 - Gestures to reset viewport and show/hide toolbar (new in 0.0.10)
 - Dropdown menu to choose screen orientation (new in 0.0.10)
 - Zoom and selection tool shortcuts (new in 0.0.10)
-- Document-level toggle which enables and disables rotation snapping (new in 0.0.10)
+- Document-level toggle to enable and disable rotation snapping (new in 0.0.10)
+- Document-level toggle to enable and disable screen refresh (new in 0.0.10)
 
 </section>
 
@@ -135,7 +136,8 @@ See [Features Overview](Features-Overview-0.0.10) for more details.
 - Screenshots with long press on power button or 5-finger long press (new in 0.0.10)
 - ScreenShare everywhere, including outside of documents (new in 0.0.10)
 - Don't show black border around pdf and epub pages when zoomed out (new in 0.0.10)
-- Document-level toggle which enables and disables rotation snapping (new in 0.0.10)
+- Document-level toggle to enable and disable rotation snapping (new in 0.0.10)
+- Document-level toggle to enable and disable screen refresh (new in 0.0.10)
 
 <section>
 
