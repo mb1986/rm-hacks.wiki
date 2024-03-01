@@ -26,14 +26,16 @@ Retrieved from https://github.com/ddvk/remarkable-hacks/blob/master/README.md
 ## ✅ Bookmarks
 * tap upper right (or left for lefthanders) corner to bookmark a page
 * long press on bookmark to edit its description (also works in bookmark list in side-menu)
-## 🟥 Zen Mode
+
+## ❓ Zen Mode
 * Enter/Exit: left & right buttons simultaneously or long press on the "toggle menu" (uppermost)
 ### Gestures (swipe gestures work in a small area under the "toggle menu" icon)
 * left button (or right button for lefthanders) or swipe up toggles eraser
 * right button (or left button for lefthanders) or swipe down toggles last tool
 * long press left button (or right button for lefthanders) or swipe left to undo
 * swipe right to redo
-## 🟥 Reading Mode
+
+## ❓ Reading Mode
 * Enter: home & right buttons simultaneously or tap M in the side-menu "Document Menu" (bottommost)
 * Exit: left & right buttons simultaneously or open side-menu and long press on the "toggle menu" (uppermost)
 Gestures:
