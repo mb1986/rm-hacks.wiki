@@ -16,6 +16,8 @@
 
 [rM Hacks Documentation](rM-Hacks-Documentation-0.0.8) (0.0.8)
 
+--------------------------------------------------
+
 ## Comparison Chart with ddvk hacks
 
 [Comparison Chart with ddvk hacks](Comparison-Chart-with-ddvk-hacks)
