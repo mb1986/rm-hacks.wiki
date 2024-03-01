@@ -19,8 +19,8 @@ Retrieved from https://github.com/ddvk/remarkable-hacks/blob/master/README.md
 * swipe up, top menu corner: switch between eraser/pen
 * swipe down, top menu corner: switch between last 2 pens
 * swipe up, top bookmark corner: cycle pen colors
-* swipe left, top middle: undo
-* swipe right, top middle: redo
+☑️ [two fingers tap] swipe left, top middle: undo
+☑️ [three fingers tap] swipe right, top middle: redo
 ## Bookmarks
 * tap upper right (or left for lefthanders) corner to bookmark a page
 * long press on bookmark to edit its description (also works in bookmark list in side-menu)
