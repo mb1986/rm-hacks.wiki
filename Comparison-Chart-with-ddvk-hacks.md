@@ -6,19 +6,20 @@ Here is the list of initial rm-hacks. This let compare the feature set with RM 3
 ✅ Added by mb1986
 ☑️ Added by built-in 3.X
 🟥 Not added yet
+❓ TBD
 
 Retrieved from https://github.com/ddvk/remarkable-hacks/blob/master/README.md
 
 ## Gestures
 * ☑️ pinch to zoom in/out (has to be enabled first in the Share menu)
-* swipe down in the middle of the screen, to toggle side-menu
-* swipe down from the top edge to close document (existing rM gesture, not a hack)
-* two finger swipe down to switch to previous document
-* two finger swipe up or long press home button for recent files
-* long press on a recent file that was deleted but not synced to restore it
-* swipe up, top menu corner: switch between eraser/pen
-* swipe down, top menu corner: switch between last 2 pens
-* swipe up, top bookmark corner: cycle pen colors
+* ❓ swipe down in the middle of the screen, to toggle side-menu
+* ❓ swipe down from the top edge to close document (existing rM gesture, not a hack)
+* ✅ [From bottom of the screen two fingers swap up] two finger swipe down to switch to previous document
+* ❓ two finger swipe up or long press home button for recent files
+* ❓ long press on a recent file that was deleted but not synced to restore it
+* ❓ swipe up, top menu corner: switch between eraser/pen
+* ❓ swipe down, top menu corner: switch between last 2 pens
+* ❓ swipe up, top bookmark corner: cycle pen colors
 * ☑️ [two fingers tap] swipe left, top middle: undo
 * ☑️ [three fingers tap] swipe right, top middle: redo
 
