@@ -14,7 +14,6 @@ Add new tool shortcuts.  Swipe up to show or hide the bar.
 
 Double tap to remove or move a tool.
 
-![Quick_Tool_move](https://github.com/mb1986/rm-hacks/assets/151871226/cfb5d724-8c56-4f8a-89f1-92fde1aa5b35)
 
 </section>
 
