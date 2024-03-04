@@ -20,4 +20,4 @@
 
 ## Comparison Chart with ddvk hacks
 
-[Comparison Chart with ddvk hacks](Comparison-Chart-with-ddvk-hacks)
+[Comparison Chart with ddvk hacks](Comparison-Chart-with-ddvk-hacks-and-2.X)
