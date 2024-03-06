@@ -58,6 +58,8 @@ When this setting is on, the tags display in alphabetical order.
 
 A new icon button shows above the documents list. Press this button to select from four screen orientation modes (two portrait modes, two landscape modes)
 
+New in version 0.0.10: the orientation button now opens a drop down menu to select from.
+
 ![Screen orientation button](https://github.com/mb1986/rm-hacks/assets/154367947/2c8eade7-a3b3-4c6f-b72d-e425306ee982)
 
 </section>
@@ -102,6 +104,8 @@ When this setting is on, light sleep will display a smaller '...zzZ' symbol.
 
 Access the export menu by long pressing the power button (needs restart to work).
 
+Note also there is a new gesture for screenshot: long-press with five fingers.  See [Gestures Configuration](#Gestures-Configuration) below.
+
 ![screenshot-export-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/d00a50b4-2ead-4026-974d-0dac7d20c70f)
 
 </section>
@@ -132,7 +136,7 @@ Using Type Folio, press 'Alt opt' to toggle the selection tool.
 
 <section>
 
-### Zoom shortcuts
+### Zoom shortcuts (new in 0.0.10)
 
 Using Type Folio, use 'Ctrl + Plus' and 'Ctrl + Minus' to zoom in or out.
 
@@ -214,7 +218,7 @@ Hide the pdf and epub black border that appears when zoomed out.
 
 Hide the top left toolbar button in the document view.
 
-When this setting is on and the toolbar is hidden, the toolbar button is also hidden. So for a blank document, no icon appears at all.
+When this setting is on and the toolbar is hidden, the toolbar button is also hidden. So no icon appears at all.
 
 </section>
 
@@ -249,6 +253,30 @@ When this setting is on and the toolbar is hidden, the brush icons with color va
 When this setting is off, the color values display as text.
 
 ![Hidden toolbar current brush icon, text](https://github.com/mb1986/rm-hacks/assets/154367947/19681dea-033a-42fe-9cd8-2c583974d90d)
+
+</section>
+
+<section>
+
+### Buttons to open files in Layers menu (new in 0.0.10)
+
+When selected, buttons will appear in the Layers menu to open recent files (and favorites) or a new quicksheets as the current document.
+
+</section>
+
+<section>
+
+### Split Document (new in 0.0.10)
+
+When selected, options appear in the Layers menu to split or overlay the current document with a second document. [Yay!]
+
+</section>
+
+<section>
+
+### Hide grayed-out features (new in 0.0.10)
+
+Features that are grayed out in the Share Tool menu will not show to users who are not subscribed.
 
 </section>
 
@@ -344,7 +372,19 @@ When this setting is off, the default document share options are available.
 
 When this setting is on, more options are available in this menu, allowing you to change some settings without exiting the document.
 
+New entries in version 0.0.10:
+- Enable/disable Rotation Snap
+- Enable/disable Screen Refresh
+
 ![Document level toggle buttons](https://github.com/mb1986/rm-hacks/assets/154367947/5129e816-1b9f-4f05-a2d9-767565fc4caa)
+
+</section>
+
+<section>
+
+### Hacks configuration button (new in 0.0.10)
+
+Button located in the Share Tool menu for navigating to the rM Hacks configuration view.
 
 </section>
 
@@ -355,6 +395,14 @@ When this setting is on, more options are available in this menu, allowing you t
 Enables battery level and WiFi signal strength indicators to display at the bottom of the toolbar.
 
 ![Battery / WiFi display in toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/2d1b5600-ea9c-486e-b188-5965bb930c73)
+
+</section>
+
+<section>
+
+### Hide text tool (new in 0.0.10)
+
+The Text Tool will be hidden and will not interfere with your workflow.
 
 </section>
 
@@ -524,7 +572,7 @@ When this setting is on, the QuickTools bar again overlays the toolbar toggle.
 
 ![quicktools-vertical-as-header-on-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/45bed406-2be5-4e6f-88d1-73996c4af102)
 
-</section
+</section>
 
 <section>
 
@@ -648,16 +696,6 @@ Turn on light sleep mode from the Menu &#x21D2; Settings &#x21D2; Security page.
 
 <section>
 
-### Gesture to force screen refresh
-
-Tap with all five fingers to trigger a whole screen refresh.
-
-![Gesture to force screen refresh, five finger tap](https://github.com/mb1986/rm-hacks/assets/154367947/7fc9043e-6dcb-4f5d-a526-e51aaeeef6a3)
-
-</section>
-
-<section>
-
 ### Add page on edge double tap
 
 Adds a new page on a double tap on edge (left or right) and go to this page.
@@ -692,7 +730,17 @@ Swipe from the edge to show the toolbar, and swipe towards the edge to hide it.
 
 <section>
 
-### Screenshot gesture
+### Gesture to force screen refresh
+
+Tap with all five fingers to trigger a whole screen refresh.
+
+![Gesture to force screen refresh, five finger tap](https://github.com/mb1986/rm-hacks/assets/154367947/7fc9043e-6dcb-4f5d-a526-e51aaeeef6a3)
+
+</section>
+
+<section>
+
+### Screenshot gesture (new in 0.0.10)
 
 Long-press with all five fingers to take a screenshot.
 
