@@ -7,11 +7,11 @@
 > [!NOTE]
 > This page documents rM Hacks version 0.0.10.  No release schedule is available yet.
 >
-> The alpha.4 release of version 0.0.10 is available by entering this command on the tablet's ssh command line:
+> The alpha.6 release of version 0.0.10 is available by entering this command on the tablet's ssh command line:
 > ```
-> bash -c "$(wget https://raw.githubusercontent.com/mb1986/rm-hacks/main/install.sh -O-)" _ patch 0.0.10-alpha.4
+> bash -c "$(wget https://raw.githubusercontent.com/mb1986/rm-hacks/main/install.sh -O-)" _ patch 0.0.10-alpha.6
 > ```
-> **_This version of rM Hacks works with reMarkable versions 3.9.4.2018 and 3.9.5.2026._**
+> **_This version of rM Hacks only works with reMarkable version 3.9.5.2026._**
 >
 > If instead, you want to read the version 0.0.9 documentation, see
 >
@@ -32,9 +32,14 @@
 - Fast screen drawing and refresh (new in 0.0.10)
 - Gestures to reset viewport and show/hide toolbar (new in 0.0.10)
 - Dropdown menu to choose screen orientation (new in 0.0.10)
-- Zoom and selection tool shortcuts (new in 0.0.10)
+- Zoom and selection tool shortcuts with Type Folio (new in 0.0.10)
 - Document-level toggle to enable and disable rotation snapping (new in 0.0.10)
 - Document-level toggle to enable and disable screen refresh (new in 0.0.10)
+- Button to open files in Layers menu (new in 0.0.10)
+- Split Document, view two documents side by side (new in 0.0.10)
+- Hide grayed-out features for connect non-subscribers (new in 0.0.10)
+- rm Hacks settings/configuration button in share menu (new in 0.0.10)
+- Hide the Text tool button in the toolbar (new in 0.0.10)
 
 </section>
 
@@ -84,6 +89,7 @@ See [Features Overview](Features-Overview-0.0.10) for more details.
 - Quicktools bar to store shortcut to tools
 - Quicktools button in toolbar
 - Add a setting to hide the toolbar header
+- Hide text tool (new in 0.0.10)
 
 ### Navigation
 
@@ -97,6 +103,8 @@ See [Features Overview](Features-Overview-0.0.10) for more details.
 - Screen orientation button
   - Dropdown menu to choose orientation (new in 0.0.10)
   - Toggle for rM Hacks general screen orientation vs. native document orientation (new in 0.0.10)
+- Fast screen drawing and refresh (new in 0.0.10)
+- Hacks configuration button in share menu (new in 0.0.10)
 
 ### Writing
 
@@ -115,6 +123,7 @@ See [Features Overview](Features-Overview-0.0.10) for more details.
 - Add page on edge double tap
 - Remove current empty page on double tap
 - Swipe three fingers down to restore zoom level to 100% (new in 0.0.10)
+- Gestures to reset viewport and show/hide toolbar (new in 0.0.10)
 
 #### Sleep mode
 
@@ -138,6 +147,7 @@ See [Features Overview](Features-Overview-0.0.10) for more details.
 - Don't show black border around pdf and epub pages when zoomed out (new in 0.0.10)
 - Document-level toggle to enable and disable rotation snapping (new in 0.0.10)
 - Document-level toggle to enable and disable screen refresh (new in 0.0.10)
+- Zoom and selection tool shortcuts with Type Folio (new in 0.0.10)
 
 <section>
 
@@ -160,6 +170,9 @@ See [Features Overview](Features-Overview-0.0.10) for more details.
 - Show/hide clock display
 - Show/hide Battery/WiFi Levels display
 - Enable/disable Straight Lines
+- Enable/disable Rotation Snap (new in 0.0.10)
+- Enable/disable Screen Refresh (new in 0.0.10)
+- Hacks configuration button (new in 0.0.10)
 
 --------------------------------------------------
 
@@ -250,6 +263,9 @@ This feature allows you to toggle some settings without leaving a document.
 - Clock
 - Battery/WiFi Levels
 - Straight Lines
+- Rotation Snap
+- Screen Refresh
+- rM Hacks Settings (navigation button)
 
 See [Document-level Settings](Document-Level-Settings-0.0.10) for more details.
 
