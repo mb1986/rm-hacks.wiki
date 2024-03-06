@@ -8,15 +8,9 @@
 
 ### QuickTools bar
 
-Add new tool shortcuts.  Swipe up to show or hide the bar. 
+Add new tool shortcuts.  Swipe up to show or hide the bar. Double tap to remove or move a tool.
 
 ![QuickTools bar (horizontal)](https://github.com/mb1986/rm-hacks/assets/154367947/6663501c-36f8-40ab-8688-4075d789f9c6)
-
-Double tap to remove or move a tool.
-
-![Quick_Tool_move](https://github.com/mb1986/rm-hacks/assets/151871226/7758adbd-5270-4871-9592-e58334a500be)
-
-
 
 </section>
 
