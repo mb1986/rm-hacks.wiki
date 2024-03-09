@@ -3,10 +3,10 @@
 Here is the list of initial rm-hacks. This let compare the feature set with RM 3.X and current mb1986/rm-hacks in order to evaluate if one is wanting to migrate from the 2.X version. 
 
 ## Legend 
-✅ Added by mb1986
+✅ Added by mb1986/rm-hacks
 ☑️ Added by built-in 3.X
 🟥 Not added yet
-❓ TBD / Please update if you know
+❓ TBD, Please update if you know
 
 Retrieved from https://github.com/ddvk/remarkable-hacks/blob/master/README.md
 
