@@ -6,7 +6,7 @@ Here is the list of initial rm-hacks. This let compare the feature set with RM 3
 ✅ Added by mb1986
 ☑️ Added by built-in 3.X
 🟥 Not added yet
-❓ TBD
+❓ TBD / Please update if you know
 
 Retrieved from https://github.com/ddvk/remarkable-hacks/blob/master/README.md
 
