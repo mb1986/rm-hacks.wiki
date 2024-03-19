@@ -10,6 +10,16 @@ In addition, see the installation instructions in the [rM Hacks README](https://
 
 --------------------------------------------------
 
+<section>
+
+## What's new?
+
+See [Releases](https://github.com/mb1986/rm-hacks/releases).
+
+</section>
+
+--------------------------------------------------
+
 ## Settings / Configuration
 
 After installing rM Hacks, tap
