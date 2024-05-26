@@ -18,7 +18,7 @@ The shortcut is used to easily install rm-hacks on reMarkable devices.
 
 (cs) Zkratka se používá ke snadné instalaci rm-hacku na zařízení reMarkable.
 * testováno - iPhone 12 mini
-* testováno - přeznačitelné 2
+* testováno - reMarkable 2
 * testováno - fw 3.xx
 * netestováno - reMarkable 1 (ale mělo by fungovat)
 
