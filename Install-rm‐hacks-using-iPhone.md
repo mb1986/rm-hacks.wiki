@@ -38,7 +38,7 @@ Just open the link on your iPhone.
 (cs) Stačí otevřít odkaz ve vašem iPhone.
 
 ### Usage
-[![YouTube](https://img.shields.io/badge/video-YouTube-red)](https://youtu.be/xKUqHVddjFM)
+[![YouTube](https://img.shields.io/badge/video-YouTube-red)](https://youtu.be/)
 
 
 ## Help
