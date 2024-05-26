@@ -44,7 +44,7 @@ Just open the link on your iPhone.
 ## Help
 Create issues if you find a problem.
 
-(cs) Pokud najdete problém, vytvořte problémy.
+(cs) Pokud najdete chybu, vytvořte problémy.
 
 ## Version history
 1.1
