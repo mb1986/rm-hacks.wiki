@@ -326,4 +326,13 @@ Long press the bookmark grid item from the bookmarks menu to rename the bookmark
 
 </section>
 
+### Split Document
+
+See also [Split Document](Split-Document-0.0.10).
+
+The Split Document feature allows you to open and edit two documents at once, or to edit two places in the same document.
+
+![Split doc menu](https://github.com/mb1986/rm-hacks/assets/154367947/bdf613a8-bc23-4242-9699-b53717cadb66)
+
+
 
