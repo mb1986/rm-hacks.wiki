@@ -27,6 +27,7 @@
     - [QuickTools](QuickTools-0.0.10)
     - [Gestures](Gestures-0.0.10)
     - [Stylus Button Actions](Stylus-Button-Actions-0.0.10)
+    - [Split Document](Split-Document-0.0.10)
 - [rM Hacks Documentation PDF](rM-Hacks-Documentation-PDF-0.0.10)
 
 ## Previous version 0.0.8
