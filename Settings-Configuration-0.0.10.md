@@ -144,6 +144,14 @@ This feature is available without rM Hacks, but with rM Hacks you can disable it
 
 </section>
 
+<section>
+
+### Transparent Sleepscreen (new in 0.0.10)
+
+Allow transparent png for suspended png (located in /usr/share/remarkable).
+
+</section>
+
 ------------------------------------------------------------
 
 ## Document Configuration
