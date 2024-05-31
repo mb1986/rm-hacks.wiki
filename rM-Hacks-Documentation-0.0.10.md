@@ -286,3 +286,10 @@ See [Document-level Settings](Document-Level-Settings-0.0.10) for more details.
 
 </section>
 
+### Split Document
+
+The Split Document feature allows you to open and edit two documents at once, or to edit two places in the same document.
+
+See [Split Document](Split-Document-0.0.10) for more details.
+
+
