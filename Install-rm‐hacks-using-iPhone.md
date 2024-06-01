@@ -30,7 +30,7 @@ The shortcut is used to easily install rm-hacks on reMarkable devices.
 
 
 ### Downloads
-[![download](https://img.shields.io/badge/download-latest_release-slategray)](https://www.icloud.com/shortcuts/05bbdcaf46ec475ebc993b590336be8d)
+[![download](https://img.shields.io/badge/download-latest_release-slategray)](https://www.icloud.com/shortcuts/dd51292c493c4265b95c2bd021b5ce82)
 
 ### Installation
 Just open the link on your iPhone.
