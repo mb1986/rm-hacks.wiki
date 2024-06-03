@@ -4,29 +4,11 @@
 
 ## Installation
 
-> [!NOTE]
-> This page documents rM Hacks version 0.0.10.  No release schedule is available yet.
->
-> Currently there are two alpha releases for version 0.0.10, alpha.7 and alpha.10.
-> One release works with reMarkable version 3.10 and the other with version 3.11.
->
-> The alpha.7 release of version 0.0.10 is available by entering this command on the tablet's ssh command line:
-> ```
-> bash -c "$(wget https://raw.githubusercontent.com/mb1986/rm-hacks/main/install.sh -O-)" _ patch 0.0.10-alpha.7
-> ```
-> **_The above version of rM Hacks only works with reMarkable version 3.10.2.2063._**
->
-> The alpha.10 release of version 0.0.10 is available by entering this command on the tablet's ssh command line:
-> ```
-> bash -c "$(wget https://raw.githubusercontent.com/mb1986/rm-hacks/main/install.sh -O-)" _ patch 0.0.10-alpha.10
-> ```
-> **_The above version of rM Hacks only works with reMarkable version 3.11.2.5._**
->
-> If instead, you want to read the version 0.0.9 documentation, see
->
-> [rM Hacks Documentation](rM-Hacks-Documentation) (0.0.9)
->
-> Also see installation instructions in the [README](https://github.com/mb1986/rm-hacks/blob/main/README.md).
+See [Installation](Installation) for steps connecting to the tablet via ssh and running the rM Hacks installation command.
+
+Also see [SSH Access](https://remarkable.guide/guide/access/ssh.html) (https://remarkable.guide/guide/access/ssh.html) for more information about ssh access.
+
+In addition, see the installation instructions in the [rM Hacks README](https://github.com/mb1986/rm-hacks/blob/main/README.md).
 
 --------------------------------------------------
 
@@ -34,22 +16,7 @@
 
 ## What's new?
 
-- Screenshots with long press on power button or 5-finger long press (new in 0.0.10)
-- ScreenShare everywhere, including outside of documents (new in 0.0.10)
-- Disable the black border on pdf and epub when zoomed out (new in 0.0.10)
-- Toggle for rM Hacks general screen orientation vs. native document orientation (new in 0.0.10)
-- Fast screen drawing and refresh (new in 0.0.10)
-- Gestures to reset viewport and show/hide toolbar (new in 0.0.10)
-- Dropdown menu to choose screen orientation (new in 0.0.10)
-- Zoom and selection tool shortcuts with Type Folio (new in 0.0.10)
-- Document-level toggle to enable and disable rotation snapping (new in 0.0.10)
-- Document-level toggle to enable and disable screen refresh (new in 0.0.10)
-- Button to open files in Layers menu (new in 0.0.10)
-- Split Document, view two documents side by side (new in 0.0.10)
-- Hide grayed-out features for connect non-subscribers (new in 0.0.10)
-- rm Hacks settings/configuration button in share menu (new in 0.0.10)
-- Hide the Text tool button in the toolbar (new in 0.0.10)
-- Support for transparent (deep) sleep screen (new in 0.0.10)
+See [Releases](https://github.com/mb1986/rm-hacks/releases).
 
 </section>
 
