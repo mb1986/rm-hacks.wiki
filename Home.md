@@ -1,14 +1,14 @@
 # Welcome to the rm-hacks wiki!
 
-## Current version 0.0.9
+## Current version 0.0.10
 
-[rM Hacks Documentation](rM-Hacks-Documentation)
+[rM Hacks Documentation](rM-Hacks-Documentation-0.0.10) (0.0.10)
 
 --------------------------------------------------
 
-## Upcoming version 0.0.10
+## Previous version 0.0.9
 
-[rM Hacks Documentation](rM-Hacks-Documentation-0.0.10) (0.0.10)
+[rM Hacks Documentation](rM-Hacks-Documentation)
 
 --------------------------------------------------
 
