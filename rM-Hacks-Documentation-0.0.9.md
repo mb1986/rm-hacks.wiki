@@ -4,7 +4,7 @@
 
 ## Installation
 
-See [Installation](Installation-0.0.9) for steps connecting to the tablet via ssh and running the rM Hacks installation command.
+See [Installation](Installation) for steps connecting to the tablet via ssh and running the rM Hacks installation command.
 
 Also see [SSH Access](https://remarkable.guide/guide/access/ssh.html) (https://remarkable.guide/guide/access/ssh.html) for more information about ssh access.
 
