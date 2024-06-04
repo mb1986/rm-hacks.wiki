@@ -1,4 +1,4 @@
-# [rM Hacks Documentation](rM-Hacks-Documentation) Installation
+# Installation
 
 > [!NOTE]
 > The instructions below walk through steps to connect to the tablet via ssh (to run the installation command).
@@ -44,4 +44,5 @@ Find the one closest to you and type it in as you see it in the list and hit Ent
 ## Connecting to reMarkable from a Mac
 
 (Coming soon)
+
 
