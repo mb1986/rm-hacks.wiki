@@ -16,7 +16,25 @@ In addition, see the installation instructions in the [rM Hacks README](https://
 
 ## What's new?
 
-See [Releases](https://github.com/mb1986/rm-hacks/releases).
+See also [Releases](https://github.com/mb1986/rm-hacks/releases).
+
+- Screenshots with long press on power button or 5-finger long press (new in 0.0.10)
+- ScreenShare everywhere, including outside of documents (new in 0.0.10)
+- Disable the black border on pdf and epub when zoomed out (new in 0.0.10)
+- Toggle for rM Hacks general screen orientation vs. native document orientation (new in 0.0.10)
+- Fast screen drawing and refresh (new in 0.0.10)
+- Gestures to reset viewport and show/hide toolbar (new in 0.0.10)
+- Dropdown menu to choose screen orientation (new in 0.0.10)
+- Zoom and selection tool shortcuts with Type Folio (new in 0.0.10)
+- Document-level toggle to enable and disable rotation snapping (new in 0.0.10)
+- Document-level toggle to enable and disable screen refresh (new in 0.0.10)
+- Button to open files in Layers menu (new in 0.0.10)
+- Split Document, view two documents side by side (new in 0.0.10)
+- Hide grayed-out features for connect non-subscribers (new in 0.0.10)
+- rm Hacks settings/configuration button in share menu (new in 0.0.10)
+- Hide the Text tool button in the toolbar (new in 0.0.10)
+- Allow for transparent sleepscreen (new in 0.0.10)
+- Archived indicator in the compressed list (new in 0.0.10)
 
 </section>
 
