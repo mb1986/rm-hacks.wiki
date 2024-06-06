@@ -72,7 +72,9 @@ New in version 0.0.10: the orientation button now opens a drop down menu to sele
 
 <section>
 
-### Screen orientation has priority (new in 0.0.10)
+### Screen orientation has priority
+
+New in 0.0.10.
 
 The screen orientation defined above has priority over the document setting.
 
@@ -106,7 +108,9 @@ When this setting is on, light sleep will display a smaller '...zzZ' symbol.
 
 <section>
 
-### Screenshot (new in 0.0.10)
+### Screenshot
+
+New in 0.0.10.
 
 Access the export menu by long pressing the power button (needs restart to work).
 
@@ -118,7 +122,9 @@ Note also there is a new gesture for screenshot: long-press with five fingers.  
 
 <section>
 
-### ScreenShare everywhere (new in 0.0.10)
+### ScreenShare everywhere
+
+New in 0.0.10.
 
 Enable the possibility to use ScreenShare outside of documents as well.
 
@@ -126,7 +132,9 @@ Enable the possibility to use ScreenShare outside of documents as well.
 
 <section>
 
-### Faster UI (new in 0.0.10)
+### Faster UI
+
+New in 0.0.10.
 
 Less polished, but faster screen drawing and refresh.
 
@@ -134,7 +142,9 @@ Less polished, but faster screen drawing and refresh.
 
 <section>
 
-### Selection tool shortcut (new in 0.0.10)
+### Selection tool shortcut
+
+New in 0.0.10.
 
 Using Type Folio, press 'Alt opt' to toggle the selection tool.
 
@@ -142,7 +152,9 @@ Using Type Folio, press 'Alt opt' to toggle the selection tool.
 
 <section>
 
-### Zoom shortcuts (new in 0.0.10)
+### Zoom shortcuts
+
+New in 0.0.10.
 
 Using Type Folio, use 'Ctrl + Plus' and 'Ctrl + Minus' to zoom in or out.
 
@@ -152,7 +164,9 @@ This feature is available without rM Hacks, but with rM Hacks you can disable it
 
 <section>
 
-### Transparent Sleepscreen (new in 0.0.10)
+### Transparent Sleepscreen
+
+New in 0.0.10.
 
 Allow transparent png for suspended png (located in /usr/share/remarkable).
 
@@ -218,7 +232,9 @@ When this setting is on, new notebooks are named with the current date in the fo
 
 <section>
 
-### Hide books border (new in 0.0.10)
+### Hide books border
+
+New in 0.0.10.
 
 Hide the pdf and epub black border that appears when zoomed out.
 
@@ -272,7 +288,9 @@ When this setting is off, the color values display as text.
 
 <section>
 
-### Buttons to open files in Layers menu (new in 0.0.10)
+### Buttons to open files in Layers menu
+
+New in 0.0.10.
 
 When selected, buttons will appear in the Layers menu to open recent files (and favorites) or a new quicksheets as the current document.
 
@@ -280,7 +298,9 @@ When selected, buttons will appear in the Layers menu to open recent files (and 
 
 <section>
 
-### Split Document (new in 0.0.10)
+### Split Document
+
+New in 0.0.10.
 
 When selected, options appear in the Layers menu to split or overlay the current document with a second document. [Yay!]
 
@@ -288,7 +308,9 @@ When selected, options appear in the Layers menu to split or overlay the current
 
 <section>
 
-### Hide grayed-out features (new in 0.0.10)
+### Hide grayed-out features
+
+New in 0.0.10.
 
 Features that are grayed out in the Share Tool menu will not show to users who are not subscribed.
 
@@ -397,7 +419,9 @@ New entries in version 0.0.10:
 
 <section>
 
-### Hacks configuration button (new in 0.0.10)
+### Hacks configuration button
+
+New in 0.0.10.
 
 Button located in the Share Tool menu for navigating to the rM Hacks configuration view.
 
@@ -415,7 +439,9 @@ Enables battery level and WiFi signal strength indicators to display at the bott
 
 <section>
 
-### Hide text tool (new in 0.0.10)
+### Hide text tool
+
+New in 0.0.10.
 
 The Text Tool will be hidden and will not interfere with your workflow.
 
@@ -731,7 +757,9 @@ Double tap on an empty page removes this empty page
 
 <section>
 
-### Reset viewport & toolbar new gestures (new in 0.0.10)
+### Reset viewport & toolbar new gesture
+
+New in 0.0.10.
 
 Reset all scrollbars and zoom levels with a 3-finger swipe down.
 
@@ -755,7 +783,9 @@ Tap with all five fingers to trigger a whole screen refresh.
 
 <section>
 
-### Screenshot gesture (new in 0.0.10)
+### Screenshot gesture
+
+New in 0.0.10.
 
 Long-press with all five fingers to take a screenshot.
 
