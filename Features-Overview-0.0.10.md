@@ -278,7 +278,9 @@ Display `...zzZ` in the top right corner during light sleep mode instead of a bi
 
 <section>
 
-### Reset viewport & toolbar new gestures (new in 0.0.10)
+### Reset viewport & toolbar new gestures
+
+New in 0.0.10.
 
 Reset all scrollbars and zoom levels with a 3-finger swipe down.
 
