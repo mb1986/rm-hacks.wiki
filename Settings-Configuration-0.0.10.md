@@ -34,6 +34,19 @@ to open the rM Hacks Configuration page.
 
 ## General Settings
 
+  * [Compressed files list](#compressed-files-list)
+  * [Alphabetize tags filter list](#alphabetize-tags-filter-list)
+  * [Screen orientation button](#screen-orientation-button)
+  * [Screen orientation has priority](#screen-orientation-has-priority)
+  * [Persist the tags filter](#persist-the-tags-filter)
+  * [Replace the sleep-mode black banner with '...zzZ'](#replace-the-sleep-mode-black-banner-with-zzz)
+  * [Screenshot](#screenshot)
+  * [ScreenShare everywhere](#screenshare-everywhere)
+  * [Faster UI](#faster-ui)
+  * [Selection tool shortcut](#selection-tool-shortcut)
+  * [Zoom shortcuts](#zoom-shortcuts)
+  * [Transparent Sleepscreen](#transparent-sleepscreen)
+
 <section>
 
 ### Compressed files list
@@ -176,6 +189,19 @@ Allow transparent png for suspended png (located in /usr/share/remarkable).
 
 ## Document Configuration
 
+  * [Hide document close button &#x24E7;](#hide-document-close-button-ⓧ)
+  * [Hide new page button](#hide-new-page-button)
+  * [Hide page numbers](#hide-page-numbers)
+  * [Remove last empty page](#remove-last-empty-page)
+  * [Set new notebook name as current date](#set-new-notebook-name-as-current-date)
+  * [Hide books border](#hide-books-border)
+  * [Hide the toolbar button](#hide-the-toolbar-button)
+  * [Show current brush icon](#show-current-brush-icon)
+  * [Show current brush icon BG](#show-current-brush-icon-bg)
+  * [Button to open files in Layers menu](#button-to-open-files-in-layers-menu)
+  * [Split Document](#split-document)
+  * [Hide grayed-out features](#hide-grayed-out-features)
+
 <section>
 
 ### Hide document close button &#x24E7;
@@ -288,7 +314,7 @@ When this setting is off, the color values display as text.
 
 <section>
 
-### Buttons to open files in Layers menu
+### Button to open files in Layers menu
 
 New in 0.0.10.
 
@@ -321,6 +347,18 @@ Features that are grayed out in the Share Tool menu will not show to users who a
 ## Toolbar Configuration
 
 See also [Toolbar](Toolbar-0.0.10).
+
+  * [Document clock](#document-clock)
+  * [Hide toolbar header](#hide-toolbar-header)
+  * [Decrease toolbar width](#decrease-toolbar-width)
+  * [More stroke sizes](#more-stroke-sizes)
+  * [Page number and total pages count button](#page-number-and-total-pages-count-button)
+  * [Table of contents button](#table-of-contents-button)
+  * [Jump straight to the tags view](#jump-straight-to-the-tags-view)
+  * [Document-level toggle buttons](#document-level-toggle-buttons)
+  * [Hacks configuration button](#hacks-configuration-button)
+  * [Document battery and wifi icons](#document-battery-and-wifi-icons)
+  * [Hide text tool](#hide-text-tool)
 
 <section>
 
@@ -453,6 +491,11 @@ The Text Tool will be hidden and will not interfere with your workflow.
 
 See also [Bookmarks](Bookmarks-0.0.10).
 
+  * [Bookmarks](#bookmarks)
+  * [Bookmarks corner tap](#bookmarks-corner-tap)
+  * [First page bookmark](#first-page-bookmark)
+  * [Last page bookmark](#last-page-bookmark)
+
 <section>
 
 ### Bookmarks
@@ -498,6 +541,14 @@ This setting adds 'Last Page' to the bookmarks grid.
 ## QuickTools Configuration
 
 See also [QuickTools](QuickTools-0.0.10).
+
+  * [QuickTools bar](#quicktools-bar)
+  * [QuickTools button in toolbar](#quicktools-button-in-toolbar)
+  * [QuickTools is horizontal on top](#quicktools-is-horizontal-on-top)
+  * [QuickTools hides behind the toolbar (when QuickTools is vertical)](#quicktools-hides-behind-the-toolbar-when-quicktools-is-vertical)
+  * [QuickTools as header](#quicktools-as-header)
+  * [QuickTools details](#quicktools-details)
+  * [QuickTools details background](#quicktools-details-background)
 
 <section>
 
@@ -653,6 +704,20 @@ When this setting is on, the colors appear with backgrounds filled in.
 
 See also [Gestures](Gestures-0.0.10).
 
+  * [Gesture to toggle toolbar](#gesture-to-toggle-toolbar)
+  * [Gesture to toggle QuickTools](#gesture-to-toggle-quicktools)
+  * [Gesture to swap last two tools](#gesture-to-swap-last-two-tools)
+  * [Gesture to swap last tool with eraser](#gesture-to-swap-last-tool-with-eraser)
+  * [Gesture to swap the last two pen strokes](#gesture-to-swap-the-last-two-pen-strokes)
+  * [Gesture to swap the last two colors](#gesture-to-swap-the-last-two-colors)
+  * [Gesture to open previous document](#gesture-to-open-previous-document)
+  * [Gesture to put the device into light sleep mode](#gesture-to-put-the-device-into-light-sleep-mode)
+  * [Add page on edge double tap](#add-page-on-edge-double-tap)
+  * [Remove on double tap](#remove-on-double-tap)
+  * [Reset viewport & toolbar new gesture](#reset-viewport--toolbar-new-gesture)
+  * [Gesture to force screen refresh](#gesture-to-force-screen-refresh)
+  * [Screenshot gesture](#screenshot-gesture)
+
 <section>
 
 ### Gesture to toggle toolbar
@@ -798,6 +863,8 @@ Choose from two screenshot options:
 ------------------------------------------------------------
 
 ## Stylus Configuration
+
+  * [Enable additional stylus support](#enable-additional-stylus-support)
 
 <section>
 
