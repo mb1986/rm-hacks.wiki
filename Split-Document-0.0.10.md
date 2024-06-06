@@ -2,15 +2,30 @@
 
 [rM Hacks Documentation](rM-Hacks-Documentation-0.0.10) &#x21D2; [Split Document](Split-Document-0.0.10)
 
+The Split Document, or "Split doc", feature allows you to open and edit two documents at once, or to edit two places in the same document.
+
+  * [Split document menu](#split-document-menu)
+  * [Main doc](#main-doc)
+  * [Split doc](#split-doc)
+  * [Orientations](#orientations)
+  * [Overlay](#overlay)
+  * [Horizontal](#horizontal)
+  * [Vertical](#vertical)
+  * [No Split](#no-split)
+
+---
+
 <section>
 
-The Split Document--"Split doc"--feature allows you to open and edit two documents at once, or to edit two places in the same document.
+## Split document menu
+
+To open a Split doc, tap the layers icon in the toolbar.  Below the layers menu is the Split document menu.
+
+This menu also allows you to change the Main doc if needed.
 
 The "Main doc" is the document you start from, and the toolbar pertains to it.  The Split doc is the document you open from within the Main doc.
 
-To open a Split doc, tap the layers icon in the toolbar.  Below the layers menu is the Split doc menu.  This menu allows you to change the Main doc if needed.
-
-![Split doc menu](https://github.com/mb1986/rm-hacks/assets/154367947/bdf613a8-bc23-4242-9699-b53717cadb66)
+![Split doc menu](https://github.com/mb1986/rm-hacks/assets/154367947/22cad5db-3e34-4f83-89ef-2bc4977334df)
 
 </section>
 
@@ -22,7 +37,7 @@ To open a Split doc, tap the layers icon in the toolbar.  Below the layers menu 
 
 The Main doc picker icon will open the recent and favorites document tray.  The Main doc new page icon will open a Quick sheets page. Keep in mind that the toolbar will pertain to the Main doc that you select.
 
-![Split doc main doc options](https://github.com/mb1986/rm-hacks/assets/154367947/99c7a1fd-d55b-4a19-ac7d-ab146bb683b9)
+![Split doc main doc options](https://github.com/knox-dawson/rm-hacks/assets/154367947/ced1869e-a32c-436a-9f04-42140c511e17)
 
 </section>
 
@@ -34,7 +49,7 @@ The Main doc picker icon will open the recent and favorites document tray.  The 
 
 The Split doc menu allows you to open a secondary document.  The Split doc picker icon will open the recent and favorites document tray.  The Split doc new page icon will open a Quick sheets page. The Split doc "this page" icon will open the current document page in a secondary split window.  This last feature allows you to edit two places in the same document.
 
-![Split doc options](https://github.com/mb1986/rm-hacks/assets/154367947/5d5a9e5e-b8c5-4947-9219-650acc475562)
+![Split doc options](https://github.com/knox-dawson/rm-hacks/assets/154367947/f427ef3f-a80b-4d36-b0cb-69f8a10cc604)
 
 </section>
 
@@ -54,7 +69,7 @@ There is also a fourth "orientation":
 
 * No Split
 
-![Split doc orientations](https://github.com/mb1986/rm-hacks/assets/154367947/6eb9dacb-16e8-4abe-9ebd-7a6949c4805d)
+![Split doc orientations](https://github.com/mb1986/rm-hacks/assets/154367947/c938b39a-1d1f-4bae-ad21-de9619f8452f)
 
 </section>
 
@@ -66,7 +81,7 @@ There is also a fourth "orientation":
 
 If you choose to overlay the Split doc, you can choose four positions: upper left, lower left, lower right, or upper right.
 
-![Split doc overlay positions](https://github.com/mb1986/rm-hacks/assets/154367947/20f3820e-dcc8-435d-80d1-297236a21e08)
+![Split doc overlay positions](https://github.com/mb1986/rm-hacks/assets/154367947/d729ad60-9c2f-4fa6-b2bf-1144a035ed06)
 
 </section>
 
@@ -85,7 +100,7 @@ If you select the horizontal orientation, you can choose how much space to give 
 
 You can also move the Split doc to the top or the bottom of the display.
 
-![Split doc horizontal options](https://github.com/mb1986/rm-hacks/assets/154367947/efc60e7d-1433-4479-af82-15aff41e7e58)
+![Split doc horizontal options](https://github.com/mb1986/rm-hacks/assets/154367947/2c4be9ac-d72e-4953-b925-1d2dec64d4c1)
 
 </section>
 
@@ -104,7 +119,7 @@ If you select the vertical orientation, you can again choose how much space to g
 
 And you can move the Split doc to the left or to the right.
 
-![Split doc vertical options](https://github.com/mb1986/rm-hacks/assets/154367947/f1816fc7-0c8f-48f2-9095-c8524ed1834c)
+![Split doc vertical options](https://github.com/mb1986/rm-hacks/assets/154367947/1c2d80d1-58db-406d-a62d-2c9e388a34ca)
 
 </section>
 
@@ -118,7 +133,7 @@ The "no split" option hides the Split doc and displays only the Main doc.  But t
 
 This is especially powerful, because if you exit the Main doc and select a different file (as the Main doc), the Split doc you selected before is still selected.
 
-![Split doc no split](https://github.com/mb1986/rm-hacks/assets/154367947/6eb9dacb-16e8-4abe-9ebd-7a6949c4805d)
+![Split doc orientations](https://github.com/mb1986/rm-hacks/assets/154367947/c938b39a-1d1f-4bae-ad21-de9619f8452f)
 
 </section>
 
