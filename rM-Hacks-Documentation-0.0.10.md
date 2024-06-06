@@ -2,6 +2,18 @@
 
 [rM Hacks Documentation](rM-Hacks-Documentation-0.0.10)
 
+The rM Hacks Documentation can be found at
+
+https://github.com/mb1986/rm-hacks/wiki
+
+  * [Installation](#installation)
+  * [What's new?](#whats-new)
+  * [Settings / Configuration](#settings--configuration)
+  * [Features Overview](#features-overview)
+  * [Features Deep Dive](#features-deep-dive)
+
+---
+
 ## Installation
 
 See [Installation](Installation) for steps connecting to the tablet via ssh and running the rM Hacks installation command.
@@ -276,5 +288,4 @@ See [Document-level Settings](Document-Level-Settings-0.0.10) for more details.
 The Split Document feature allows you to open and edit two documents at once, or to edit two places in the same document.
 
 See [Split Document](Split-Document-0.0.10) for more details.
-
 
