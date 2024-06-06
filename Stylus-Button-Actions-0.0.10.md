@@ -2,21 +2,18 @@
 
 [rM Hacks Documentation](rM-Hacks-Documentation-0.0.10) &#x21D2; [Stylus Button Actions](Stylus-Button-Actions-0.0.10)
 
-## Stylus Configuration
+Stylus configuration adds support for various click patterns and behaviors for the stylus button.
+
+  * [Click, Double click, Triple click](#click-double-click-triple-click)
+  * [Press and Hold](#press-and-hold)
+
+---
 
 <section>
 
-### Enable additional stylus support
+## Click, Double click, Triple click
 
-Adds support for various click patterns and behaviors for the stylus button.
-
-</section>
-
-<section>
-
-### Click, Double click, Triple click
-
-![stylus-configuration-click-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/685893c8-943b-4bec-a9fa-12c5aeba19d7)
+![Stylus click double click triple click](https://github.com/mb1986/rm-hacks/assets/154367947/40c8e7df-86c5-4313-a19f-4bd343a76979)
 
 - Off
 - Undo
@@ -28,11 +25,13 @@ Adds support for various click patterns and behaviors for the stylus button.
 
 </section>
 
+---
+
 <section>
 
-### Press and Hold
+## Press and Hold
 
-![stylus-configuration-long-press-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/fcf9701d-4e75-4941-b16c-84b9b212e01e)
+![Stylus press and hold](https://github.com/knox-dawson/rm-hacks/assets/154367947/9a86430f-39fd-47c0-90c8-0c749f074de7)
 
 - Off
 - Eraser
@@ -42,5 +41,4 @@ Adds support for various click patterns and behaviors for the stylus button.
 - Color switch
 
 </section>
-
 
