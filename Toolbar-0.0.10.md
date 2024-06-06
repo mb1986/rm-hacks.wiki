@@ -2,9 +2,31 @@
 
 [rM Hacks Documentation](rM-Hacks-Documentation-0.0.10) &#x21D2; [Toolbar](Toolbar-0.0.10)
 
-![reMarkable toolbar with descriptive labels](https://github.com/mb1986/rm-hacks/assets/154367947/bc2d4c63-514d-440c-8e71-b05e4a02f11a)
-
 The toolbar buttons are described below.  If a button does not say "rM Hacks" then it is a native reMarkarble feature.  However, some of these native features may be augmented by rM Hacks additions.
+
+  *  [Toolbar toggle button](#toolbar-toggle-button)
+  *  [Writing tools indicator/button](#writing-tools-indicatorbutton)
+  *  [Text button](#text-button)
+  *  [Eraser indicator/button](#eraser-indicatorbutton)
+  *  [Selection tool button](#selection-tool-button)
+  *  [QuickTools toggle button (rM Hacks)](#quicktools-toggle-button-rm-hacks)
+  *  [Undo indicator/button](#undo-indicatorbutton)
+  *  [Redo indicator/button](#redo-indicatorbutton)
+  *  [Page number indicator/button (rM Hacks)](#page-number-indicatorbutton-rm-hacks)
+  *  [Table of contents indicator/button (rM Hacks)](#table-of-contents-indicatorbutton-rm-hacks)
+  *  [Page overview button](#page-overview-button)
+  *  [Tags indicator/button](#tags-indicatorbutton)
+  *  [Bookmarks indicator/button (rM Hacks)](#bookmarks-indicatorbutton-rm-hacks)
+  *  [Layers button](#layers-button)
+  *  [Share button](#share-button)
+  *  [Document settings button](#document-settings-button)
+  *  [Decrease toolbar width](#decrease-toolbar-width)
+
+---
+
+![reMarkable toolbar with descriptive labels](https://github.com/mb1986/rm-hacks/assets/154367947/a1c0d374-4794-46f7-8863-4ada7bea1a93)
+
+---
 
 ## Toolbar toggle button
 
