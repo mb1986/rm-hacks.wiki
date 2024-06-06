@@ -2,6 +2,14 @@
 
 [rM Hacks Documentation](rM-Hacks-Documentation-0.0.10) &#x21D2; [Features Overview](Features-Overview-0.0.10)
 
+Below are descriptions of rM Hacks features grouped in a few broad areas.
+
+  * [Toolbar additions](#toolbar-additions)
+  * [Navigation](#navigation)
+  * [Writing](#writing)
+
+---
+
 ## Toolbar additions
 
 See also [Toolbar](Toolbar-0.0.10).
@@ -98,7 +106,7 @@ Long press toggles a bookmark for the current page.
 
 Document-level toggle buttons
 
-![Document level toggle buttons](https://github.com/mb1986/rm-hacks/assets/154367947/5129e816-1b9f-4f05-a2d9-767565fc4caa)
+![Document level toggle buttons](https://github.com/mb1986/rm-hacks/assets/154367947/566a607b-92a4-439b-8449-fb340e498a0e)
 
 </section>
 
@@ -116,7 +124,7 @@ Battery level and WiFi signal strength indicators display at the bottom of the t
 
 <section>
 
-A new icon button shows above the documents list. Tap this button to select from four screen orientation modes (two portrait modes, two landscape modes)
+Above the My files documents list is a screen orientation button. Tap this button to select from four screen orientation modes--two portrait modes and two landscape modes (new in 0.0.10).
 
 ![Screen orientation button](https://github.com/mb1986/rm-hacks/assets/154367947/2c8eade7-a3b3-4c6f-b72d-e425306ee982)
 
@@ -330,12 +338,13 @@ Long press the bookmark grid item from the bookmarks menu to rename the bookmark
 
 ### Split Document
 
+New in 0.0.10.
+
 See also [Split Document](Split-Document-0.0.10).
 
 The Split Document feature allows you to open and edit two documents at once, or to edit two places in the same document.
 
-![Split doc menu](https://github.com/mb1986/rm-hacks/assets/154367947/bdf613a8-bc23-4242-9699-b53717cadb66)
+![Split doc menu](https://github.com/mb1986/rm-hacks/assets/154367947/22cad5db-3e34-4f83-89ef-2bc4977334df)
 
 </section>
-
 
