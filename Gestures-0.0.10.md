@@ -2,6 +2,25 @@
 
 [rM Hacks Documentation](rM-Hacks-Documentation-0.0.10) &#x21D2; [Gestures](Gestures-0.0.10)
 
+Many new gestures can be enabled (or disabled) with rM Hacks.
+
+  * [Open / close toolbar](#open--close-toolbar)
+  * [Open / close QuickTools](#open--close-quicktools)
+  * [Swap the last two tools](#swap-the-last-two-tools)
+  * [Swap last tool with eraser](#swap-last-tool-with-eraser)
+  * [Swap the last two pen thicknesses (strokes)](#swap-the-last-two-pen-thicknesses-strokes)
+  * [Swap the last two colors](#swap-the-last-two-colors)
+  * [Open previous document](#open-previous-document)
+  * [Full screen refresh](#full-screen-refresh)
+  * [Add page on edge double tap](#add-page-on-edge-double-tap)
+  * [Remove on double tap](#remove-on-double-tap)
+  * [Sleep mode](#sleep-mode)
+  * [Reset viewport](#reset-viewport)
+  * [Show / hide toolbar](#show--hide-toolbar)
+  * [Screenshot gesture](#screenshot-gesture)
+
+---
+
 <section>
 
 ## Open / close toolbar
@@ -140,13 +159,27 @@ Turn on light sleep mode from the Menu &#x21D2; Settings &#x21D2; Security page.
 
 </section>
 
+--------------------------------------------------
+
 <section>
 
-### Reset viewport & toolbar new gestures (new in 0.0.10)
+## Reset viewport
+
+New in 0.0.10.
 
 Reset all scrollbars and zoom levels with a 3-finger swipe down.
 
 ![Three finger swipe down to reset viewport](https://github.com/mb1986/rm-hacks/assets/154367947/7778592d-825e-407f-b09b-7a8e5fb82919)
+
+</section>
+
+--------------------------------------------------
+
+<section>
+
+## Show / hide toolbar
+
+New in 0.0.10.
 
 Swipe from the edge to show the toolbar, and swipe towards the edge to hide it.
 
@@ -154,9 +187,13 @@ Swipe from the edge to show the toolbar, and swipe towards the edge to hide it.
 
 </section>
 
+--------------------------------------------------
+
 <section>
 
-### Screenshot gesture
+## Screenshot gesture
+
+New in 0.0.10.
 
 Long-press with all five fingers to take a screenshot.
 
@@ -167,5 +204,4 @@ Choose from two screenshot options:
 ![Gesture to force screen refresh, five finger long press](https://github.com/mb1986/rm-hacks/assets/154367947/7fc9043e-6dcb-4f5d-a526-e51aaeeef6a3)
 
 </section>
-
 
