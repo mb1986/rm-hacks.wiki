@@ -4,6 +4,10 @@
 
 The Split Document, or "Split doc", feature allows you to open and edit two documents at once, or to edit two places in the same document.
 
+Enable Split Document in the Document Configuration menu.
+
+Enable the "Main doc" feature by toggling on the "Button to open files in Layers menu" option (in Document Configuration).
+
   * [Split document menu](#split-document-menu)
   * [Main doc](#main-doc)
   * [Split doc](#split-doc)
