@@ -2,18 +2,9 @@
 
 [rM Hacks Documentation](rM-Hacks-Documentation-0.0.10) &#x21D2; [Settings Configuration](Settings-Configuration-0.0.10)
 
-After installing rM Hacks (see [README](https://github.com/mb1986/rm-hacks?tab=readme-ov-file#rm-hacks)), tap
-  * &#x2630; Menu
-  * &#x2699; Settings
-  * <sup>&#x2699;</sup><sub>&#x2699;</sub> rM Hacks
+The rM Hacks Configuraion menus contain settings to enable and disable the many available features.
 
-to open the rM Hacks Configuration page.
-
-![rM Hacks Configuration page](https://github.com/mb1986/rm-hacks/assets/154367947/3c140ef0-4ee6-45a6-9ff4-e1fd7f438705)
-
-<section>
-
-This page has entry points for
+  * [rM Hacks Configuration page](#rm-hacks-configuration-page)
   * [General Settings](#General-Settings)
   * [Document Configuration](#Document-Configuration)
   * [Toolbar Configuration](#Toolbar-Configuration)
@@ -21,6 +12,21 @@ This page has entry points for
   * [QuickTools Configuration](#QuickTools-Configuration)
   * [Gestures Configuration](#Gestures-Configuration)
   * [Stylus Configuration](#Stylus-Configuration)
+
+---
+
+<section>
+
+## rM Hacks Configuration page
+
+After installing rM Hacks (see [README](https://github.com/mb1986/rm-hacks?tab=readme-ov-file#rm-hacks)), tap
+  * &#x2630; Menu
+  * &#x2699; Settings
+  * <sup>&#x2699;</sup><sub>&#x2699;</sub> rM Hacks
+
+to open the rM Hacks Configuration page.
+
+![rM Hacks Configuration page](https://github.com/mb1986/rm-hacks/assets/154367947/7b89b5ba-7e36-4592-856b-f7e5cccac352)
 
 </section>
 
@@ -383,8 +389,9 @@ When this setting is on, more options are available in this menu, allowing you t
 New entries in version 0.0.10:
 - Enable/disable Rotation Snap
 - Enable/disable Screen Refresh
+- Jump directly to rM Hacks Settings
 
-![Document level toggle buttons](https://github.com/mb1986/rm-hacks/assets/154367947/5129e816-1b9f-4f05-a2d9-767565fc4caa)
+![Document level toggle buttons](https://github.com/mb1986/rm-hacks/assets/154367947/566a607b-92a4-439b-8449-fb340e498a0e)
 
 </section>
 
@@ -800,5 +807,4 @@ Adds support for various click patterns and behaviors for the stylus button and 
 - Color switch
 
 </section>
-
 
