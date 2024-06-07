@@ -53,7 +53,7 @@ to open the rM Hacks Configuration page.
 
 When this setting is on, an additional Compressed List menu option is available to display a more compressed files list.
 
-![Compressed files list](https://github.com/mb1986/rm-hacks/assets/154367947/caeeef50-af97-4729-b453-ef94e02d0348)
+![Compressed files list](https://github.com/mb1986/rm-hacks/assets/154367947/18916e1a-a18f-4ace-9b62-a6160a3ff378)
 
 </section>
 
@@ -63,11 +63,11 @@ When this setting is on, an additional Compressed List menu option is available 
 
 When this setting is off, the default tag order (newest first?) displays in the Menu &#x21D2; Tags filter list.
 
-![Default tags filter list](https://github.com/mb1986/rm-hacks/assets/154367947/1ce89d75-47a7-4254-8339-49aa7b4994bb)
+![Default tags filter list](https://github.com/mb1986/rm-hacks/assets/154367947/d84de8dc-00e8-4d4a-8a7b-c9ef74dfc78f)
 
 When this setting is on, the tags display in alphabetical order.
 
-![Alphabetized tags filter list](https://github.com/mb1986/rm-hacks/assets/154367947/586166e1-5fea-47eb-a08e-880a22f63864)
+![Alphabetized tags filter list](https://github.com/mb1986/rm-hacks/assets/154367947/86f91e9e-28f4-4c0d-b262-a6f2f960ab9a)
 
 </section>
 
@@ -79,7 +79,7 @@ A new icon button shows above the documents list. Press this button to select fr
 
 New in version 0.0.10: the orientation button now opens a drop down menu to select from.
 
-![Screen orientation button](https://github.com/mb1986/rm-hacks/assets/154367947/2c8eade7-a3b3-4c6f-b72d-e425306ee982)
+![Screen orientation button](https://github.com/mb1986/rm-hacks/assets/154367947/a95422f0-729b-4238-a419-e4ad89e16309)
 
 </section>
 
@@ -89,9 +89,9 @@ New in version 0.0.10: the orientation button now opens a drop down menu to sele
 
 New in 0.0.10.
 
-The screen orientation defined above has priority over the document setting.
+When toggled on, the screen orientation defined above has priority over the document setting, and the document setting does not display.
 
-![screen-orientation-document-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/3d565520-2cb7-4ef4-9d30-a24929bf538a)
+![Screen orientation has priority off](https://github.com/mb1986/rm-hacks/assets/154367947/2bcdcd99-bcfc-41d9-95e5-68744fcc5c92) ![Screen orientation has priority off](https://github.com/mb1986/rm-hacks/assets/154367947/099b617b-6376-4b08-937f-92e391170019)
 
 </section>
 
@@ -101,7 +101,7 @@ The screen orientation defined above has priority over the document setting.
 
 Maintains the selection of tags used for filtering in the Menu &#x21D2; Tags view.
 
-![Persist the tags filter](https://github.com/mb1986/rm-hacks/assets/154367947/1977a48f-5958-4a6b-bf26-7d45b29a3537)
+![Persist the tags filter](https://github.com/mb1986/rm-hacks/assets/154367947/560232b9-1bf0-4574-904a-a1e1fca325a6)
 
 </section>
 
@@ -111,11 +111,11 @@ Maintains the selection of tags used for filtering in the Menu &#x21D2; Tags vie
 
 When this setting is off, the default black sleep-mode banner displays during light sleep.
 
-![Default sleep mode banner](https://github.com/mb1986/rm-hacks/assets/154367947/d074ec12-33c4-4354-9c17-3b52dd93cf8b)
+![Default sleep mode banner](https://github.com/mb1986/rm-hacks/assets/154367947/bb8f99f1-3966-4c10-a375-f2f09678c021)
 
 When this setting is on, light sleep will display a smaller '...zzZ' symbol.
 
-![Replaced sleep-mode banner with ...zzZ](https://github.com/mb1986/rm-hacks/assets/154367947/a966c0b7-83b0-48d4-8314-26509a0fe5f6)
+![Replaced sleep-mode banner with ...zzZ](https://github.com/mb1986/rm-hacks/assets/154367947/1b939d20-e81a-4fda-828c-04ea68588037)
 
 </section>
 
@@ -129,7 +129,7 @@ Access the export menu by long pressing the power button (needs restart to work)
 
 Note also there is a new gesture for screenshot: long-press with five fingers.  See [Gestures Configuration](#Gestures-Configuration) below.
 
-![screenshot-export-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/d00a50b4-2ead-4026-974d-0dac7d20c70f)
+![Screenshot via power button lon press](https://github.com/knox-dawson/rm-hacks/assets/154367947/acf27b91-f28a-4c50-9e05-de8829d76f00)
 
 </section>
 
@@ -230,7 +230,7 @@ Hides the new page button when you swipe to next page and creates new pages auto
 
 When this setting is off, the tablet will display page numbers at the bottom as you swipe from page to page.  When this setting is on, those numbers will not display.
 
-![Hide page numbers](https://github.com/mb1986/rm-hacks/assets/154367947/883777d0-7b94-466d-90a2-11350b6b38a2)
+![Hide page numbers (not hidden)](https://github.com/mb1986/rm-hacks/assets/154367947/0502aa6b-c6ae-49f4-b2c7-f5f7ec27850b)
 
 </section>
 
@@ -248,11 +248,11 @@ If a notebook has an empty page at the end, it is removed if you swipe to the pr
 
 When this setting is off, new notebooks are assigned default names like "Notebook", "Notebook 1", etc.
 
-![New notebook default name](https://github.com/mb1986/rm-hacks/assets/154367947/566af8ab-b34d-4d2b-b2e6-3b07ab8e1db1)
+![New notebook default name](https://github.com/mb1986/rm-hacks/assets/154367947/12bfffa2-5e14-4833-950a-22ae8b872281)
 
 When this setting is on, new notebooks are named with the current date in the format `yyyy-mm-dd_hhmmss`.
 
-![New notebook name as current date](https://github.com/mb1986/rm-hacks/assets/154367947/879eb2c6-9e1b-49f6-b748-0060bad70251)
+![New notebook name as current date](https://github.com/mb1986/rm-hacks/assets/154367947/91319092-8814-487f-ab0d-4d8db413aacb)
 
 </section>
 
@@ -262,9 +262,10 @@ When this setting is on, new notebooks are named with the current date in the fo
 
 New in 0.0.10.
 
-Hide the pdf and epub black border that appears when zoomed out.
+Hide the pdf and epub black border that appears when view is adjusted.
 
-![PDF border shows](https://github.com/mb1986/rm-hacks/assets/154367947/82ba661c-5b79-405f-aa92-9d0893a9a48c) ![PDF border hidden](https://github.com/mb1986/rm-hacks/assets/154367947/b04bce6c-5ec7-4ebc-bc74-6b06abc1254b)
+![PDF border shows](https://github.com/mb1986/rm-hacks/assets/154367947/8569714a-ff5b-423e-a028-fa328ff7bb0c)
+![PDF border hidden](https://github.com/mb1986/rm-hacks/assets/154367947/d5c4e61d-a2ed-491f-9753-40dfe5ea2cd8)
 
 </section>
 
@@ -318,7 +319,9 @@ When this setting is off, the color values display as text.
 
 New in 0.0.10.
 
-When selected, buttons will appear in the Layers menu to open recent files (and favorites) or a new quicksheets as the current document.
+When selected, buttons will appear in the Layers menu to open recent files (and favorites) or a new quicksheets as the current document ("Main doc").
+
+![Open files buttons in layers menu](https://github.com/mb1986/rm-hacks/assets/154367947/da000b7e-f1ab-4bb2-bab6-22794b4a21be)
 
 </section>
 
@@ -328,7 +331,9 @@ When selected, buttons will appear in the Layers menu to open recent files (and 
 
 New in 0.0.10.
 
-When selected, options appear in the Layers menu to split or overlay the current document with a second document. [Yay!]
+When selected, options appear in the Layers menu to split or overlay the current document with a second document ("Split doc"). [Yay!]
+
+![Split document buttons in layers menu](https://github.com/mb1986/rm-hacks/assets/154367947/a840b093-f319-49dc-97bd-73de2388e14a)
 
 </section>
 
@@ -378,7 +383,7 @@ Hide the header of the toolbar (the top round toggle in the toolbar).
 
 The image on the left shows the header not hidden.  The image on the right shows it hidden.
 
-![Header of toolbar not hidden](https://github.com/mb1986/rm-hacks/assets/154367947/b5b4c154-2320-4d84-9104-0715efb98a7a) ![Header of toolbar hidden](https://github.com/mb1986/rm-hacks/assets/154367947/6ab96fda-5225-45f9-9694-864a8c0ea214)
+![Header of toolbar not hidden](https://github.com/mb1986/rm-hacks/assets/154367947/641b36c0-b522-4265-867b-705bcd2511cc) ![Header of toolbar hidden](https://github.com/mb1986/rm-hacks/assets/154367947/3933372f-82ce-4431-96ef-126d7c716ae0)
 
 </section>
 
@@ -388,7 +393,7 @@ The image on the left shows the header not hidden.  The image on the right shows
 
 The toolbar width is decreased to 75% of its original size.
 
-![Default toolbar width](https://github.com/mb1986/rm-hacks/assets/154367947/f8fc97d1-58eb-4a0d-8cab-6adc77a7e285) ![Decreased toolbar width](https://github.com/mb1986/rm-hacks/assets/154367947/8d398633-19db-4aff-be5c-c7bb463e6d06)
+![Default toolbar width](https://github.com/mb1986/rm-hacks/assets/154367947/8012bdfd-1105-45ab-bf3a-27722cc2d378) ![Decreased toolbar width](https://github.com/mb1986/rm-hacks/assets/154367947/bf93e3d5-142c-4b71-a560-d83dec01dd69)
 
 </section>
 
@@ -398,11 +403,11 @@ The toolbar width is decreased to 75% of its original size.
 
 When this setting is off, the default writing tool stroke sizes are available (Thin, Medium, Thick).
 
-![Default stroke sizes](https://github.com/mb1986/rm-hacks/assets/154367947/2419f0c3-cddb-4b74-a685-ac8b7673c70e)
+![Default stroke sizes](https://github.com/mb1986/rm-hacks/assets/154367947/2f19aeb3-f57a-485c-9ae0-415a024ae2e1)
 
 When this setting is on, more stroke sizes are available (Thinner (0.5), Thin (1), Medium Thin (1.5), Medium (2), Thick (3), Thicker (5), Even Thicker (8), Thickest (13)).
 
-![More stroke sizes](https://github.com/mb1986/rm-hacks/assets/154367947/309c7543-0126-4aeb-b3ac-78b7838cdbb2)
+![More stroke sizes, writing tools](https://github.com/mb1986/rm-hacks/assets/154367947/49a24169-cdcb-4a9a-b5bb-f9f1aaff1df9)
 
 </section>
 
@@ -442,7 +447,7 @@ Long-pressing the tags toolbar button in an open document closes it and jumps to
 
 When this setting is off, the default document share options are available.
 
-![Default share options](https://github.com/mb1986/rm-hacks/assets/154367947/b9ff2d0d-8111-4c9a-ad38-6df4118478fc)
+![Default share options](https://github.com/mb1986/rm-hacks/assets/154367947/e7d35106-e5a1-48dd-9ec0-2aa813c997ba)
 
 When this setting is on, more options are available in this menu, allowing you to change some settings without exiting the document.
 
@@ -462,6 +467,10 @@ New entries in version 0.0.10:
 New in 0.0.10.
 
 Button located in the Share Tool menu for navigating to the rM Hacks configuration view.
+
+When this option is selected along with the Document-level toggle buttons, they appear together as shown above.  Without the Document-level toggle buttons, the hacks configuration button can appear alone as shown below.
+
+![rM Hack configuration button](https://github.com/knox-dawson/rm-hacks/assets/154367947/5bc2427f-8be4-4141-953a-0f95a06cf32d)
 
 </section>
 
@@ -522,7 +531,7 @@ Bookmark the current page by tapping in the corner opposite the toolbar, just in
 
 This setting adds 'First Page' to the bookmarks grid.
 
-![First Page bookmark entry](https://github.com/mb1986/rm-hacks/assets/154367947/a2f45102-3dbd-4554-a22f-9d41c5656937)
+![First Page entry in bookmarks navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/ce265d7b-d569-44df-a663-410f49afc54d)
 
 </section>
 
@@ -532,7 +541,7 @@ This setting adds 'First Page' to the bookmarks grid.
 
 This setting adds 'Last Page' to the bookmarks grid.
 
-![Last Page bookmark entry](https://github.com/mb1986/rm-hacks/assets/154367947/0e3b605c-bb90-41af-8f9e-cd35efecf53c)
+![Last Page entry in bookmarks navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/635da3c7-38ac-4e26-9d94-27d189a87835)
 
 </section>
 
@@ -556,7 +565,7 @@ See also [QuickTools](QuickTools-0.0.10).
 
 Add new tool shortcuts.  Swipe up to show or hide the bar. Double tap to remove or move a tool.
 
-![QuickTools bar (horizontal)](https://github.com/mb1986/rm-hacks/assets/154367947/6663501c-36f8-40ab-8688-4075d789f9c6)
+![QuickTools bar (horizontal)](https://github.com/mb1986/rm-hacks/assets/154367947/f4d9816d-c575-424a-88d6-87ef6d1328ba)
 
 </section>
 
@@ -578,11 +587,11 @@ If true, QuickTools is horizontal on top, otherwise it will be vertical in place
 
 Horizontal:
 
-![QuickTools bar (horizontal)](https://github.com/mb1986/rm-hacks/assets/154367947/6663501c-36f8-40ab-8688-4075d789f9c6)
+![QuickTools bar (horizontal)](https://github.com/mb1986/rm-hacks/assets/154367947/f4d9816d-c575-424a-88d6-87ef6d1328ba)
 
 Vertical:
 
-![QuickTools bar (vertical)](https://github.com/mb1986/rm-hacks/assets/154367947/71da8129-92ac-45ad-b764-ab5dd12c2731)
+![QuickTools bar (vertical)](https://github.com/mb1986/rm-hacks/assets/154367947/e4310bb4-9e8e-4c12-a31c-e9b5c5b2079c)
 
 </section>
 
@@ -598,7 +607,7 @@ This setting affects how the QuickTools bar displays when the toolbar is opened 
 
 First of all, when the toolbar is open, swiping up will open and close the Quicktools next to the toolbar as shown below.  This happens whether or not you selected the "hides behind" option.
 
-![QuickTools next to toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/b74bda87-5254-47c9-b5b0-1b71e9fa2f5e)
+![QuickTools next to toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/57af0c68-3f8b-4278-9cb9-cdb0f16dd5fb)
 
 </section>
 
@@ -606,7 +615,7 @@ First of all, when the toolbar is open, swiping up will open and close the Quick
 
 Second, when the toolbar is closed, swiping up will open and close the QuickTools in the toolbar location.  Again, this happens whether or not you selected the "hides behind" option.
 
-![QuickTools, toolbar closed](https://github.com/mb1986/rm-hacks/assets/154367947/8ee20ab7-daa4-4afc-be9d-d02ff5934128)
+![QuickTools, toolbar closed](https://github.com/mb1986/rm-hacks/assets/154367947/8c2d61e6-aeb7-4777-b126-6a71875e70e5)
 
 </section>
 
@@ -614,7 +623,7 @@ Second, when the toolbar is closed, swiping up will open and close the QuickTool
 
 Finally, when the toolbar and QuickTools bar show side by side, closing the toolbar will move quicktools to the toolbar location.
 
-![QuickTools next to toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/b74bda87-5254-47c9-b5b0-1b71e9fa2f5e) ![QuickTools, toolbar closed](https://github.com/mb1986/rm-hacks/assets/154367947/8ee20ab7-daa4-4afc-be9d-d02ff5934128)
+![QuickTools next to toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/57af0c68-3f8b-4278-9cb9-cdb0f16dd5fb) ![QuickTools, toolbar closed](https://github.com/mb1986/rm-hacks/assets/154367947/8c2d61e6-aeb7-4777-b126-6a71875e70e5)
 
 </section>
 
@@ -622,7 +631,7 @@ Finally, when the toolbar and QuickTools bar show side by side, closing the tool
 
 Then opening the toolbar will place the toolbar **over** the QuickTools, _hiding_ them. When the toolbar is closed again, the QuickTools will reappear.
 
-![QuickTools hidden under toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/ad791b8d-9368-4184-b352-346ee01eab50) ![QuickTools, toolbar closed](https://github.com/mb1986/rm-hacks/assets/154367947/8ee20ab7-daa4-4afc-be9d-d02ff5934128)
+![QuickTools hidden under toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/68f14c5e-9a5b-4679-9ed8-b735fe05fbcb) ![QuickTools, toolbar closed](https://github.com/mb1986/rm-hacks/assets/154367947/8c2d61e6-aeb7-4777-b126-6a71875e70e5)
 
 </section>
 
@@ -638,7 +647,7 @@ Replace the toolbar toggle with the QuickTools bar.
 
 In horizontal mode, when this setting is off, the QuickTools bar shows to the side of the toolbar toggle.
 
-![QuickTools as header off](https://github.com/mb1986/rm-hacks/assets/154367947/a0851a68-e8c2-4fbb-8522-be7cb67b267c)
+![QuickTools as header off](https://github.com/mb1986/rm-hacks/assets/154367947/8c0457bd-a4e0-46a8-948e-e57224416dde)
 
 </section>
 
@@ -646,7 +655,7 @@ In horizontal mode, when this setting is off, the QuickTools bar shows to the si
 
 When this setting is on, the QuickTools bar overlays the toolbar toggle.
 
-![QuickTools as header on](https://github.com/mb1986/rm-hacks/assets/154367947/688b2b5b-d331-4068-bf4d-d8203d9db7da)
+![QuickTools as header on](https://github.com/mb1986/rm-hacks/assets/154367947/3481cf32-01af-4073-b94f-3417e32a41dc)
 
 </section>
 
@@ -654,7 +663,7 @@ When this setting is on, the QuickTools bar overlays the toolbar toggle.
 
 In vertical mode (toolbar hidden), when this setting is off, the QuickTools bar shows below the toolbar toggle.
 
-![quicktools-vertical-as-header-off-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/bc8a517c-8144-4160-898b-b20d5a265167)
+![QuickTools vertical as header off](https://github.com/mb1986/rm-hacks/assets/154367947/69044618-fd38-404f-89cb-31e9bb357fd6)
 
 </section
 
@@ -662,7 +671,7 @@ In vertical mode (toolbar hidden), when this setting is off, the QuickTools bar 
 
 When this setting is on, the QuickTools bar again overlays the toolbar toggle.
 
-![quicktools-vertical-as-header-on-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/45bed406-2be5-4e6f-88d1-73996c4af102)
+![QuickTools vertical as header on](https://github.com/mb1986/rm-hacks/assets/154367947/a3cdf2ea-6658-47d0-9aae-8f66cd792230)
 
 </section>
 
@@ -674,11 +683,11 @@ Show the stroke size and color details on each tool button.
 
 When this setting is off, only the tool icon displays.
 
-![QuickTools details, icon only](https://github.com/mb1986/rm-hacks/assets/154367947/efab2d5f-582c-42ae-9059-f5f50581fc30)
+![QuickTools details off](https://github.com/mb1986/rm-hacks/assets/154367947/97ca60ee-c652-43e4-a4b5-cadbbbd1a60e)
 
 When this setting is on, the details appear above the icons.
 
-![QuickTools details, icon with details](https://github.com/mb1986/rm-hacks/assets/154367947/a4aa3867-ed76-4b1c-b314-2a6b5217a1c8)
+![QuickTools details on](https://github.com/mb1986/rm-hacks/assets/154367947/f4d9816d-c575-424a-88d6-87ef6d1328ba)
 
 </section>
 
@@ -690,11 +699,11 @@ Note: this option is available when the above "QuickTools details" setting is se
 
 When this setting is off, the tool detail colors appear as text abbreviations.
 
-![QuickTools details background off](https://github.com/mb1986/rm-hacks/assets/154367947/3099e966-4baa-4d29-b76a-2a1ea1513d7b)
+![QuickTools details background off](https://github.com/mb1986/rm-hacks/assets/154367947/a3089ed6-a5e2-4826-a35a-f30765e55072)
 
 When this setting is on, the colors appear with backgrounds filled in.
 
-![QuickTools details background on](https://github.com/mb1986/rm-hacks/assets/154367947/7910fd63-5ad8-41a3-89eb-92992a635aae)
+![QuickTools details background on](https://github.com/mb1986/rm-hacks/assets/154367947/a4d97d1c-32ff-4b73-abc7-0834b1f16883)
 
 </section>
 
@@ -858,6 +867,8 @@ Choose from two screenshot options:
 - Save as PNG in '/home/root'
 - Import as PDF (to My files)
 
+![Screenshot gesture, five finger long press](https://github.com/mb1986/rm-hacks/assets/154367947/7fc9043e-6dcb-4f5d-a526-e51aaeeef6a3)
+
 </section>
 
 ------------------------------------------------------------
@@ -878,7 +889,7 @@ Adds support for various click patterns and behaviors for the stylus button and 
 
 ### Click, Double click, Triple click
 
-![stylus-configuration-click-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/685893c8-943b-4bec-a9fa-12c5aeba19d7)
+![Stylus click double click triple click](https://github.com/mb1986/rm-hacks/assets/154367947/40c8e7df-86c5-4313-a19f-4bd343a76979)
 
 - Off
 - Undo
@@ -894,7 +905,7 @@ Adds support for various click patterns and behaviors for the stylus button and 
 
 ### Press and Hold
 
-![stylus-configuration-long-press-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/fcf9701d-4e75-4941-b16c-84b9b212e01e)
+![Stylus press and hold](https://github.com/knox-dawson/rm-hacks/assets/154367947/9a86430f-39fd-47c0-90c8-0c749f074de7)
 
 - Off
 - Eraser
