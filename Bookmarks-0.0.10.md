@@ -41,7 +41,7 @@ Long press this icon to toggle a bookmark for the current page.
 
 When the bookmarks navigation grid is visible, long press any bookmark entry to open the Rename Bookmark dialog to add, change or remove a bookmark's name.
 
-![Rename bookmark](https://github.com/mb1986/rm-hacks/assets/154367947/081b6b31-5152-49cb-93fc-6b5619b552f5)
+![Rename bookmark](https://github.com/mb1986/rm-hacks/assets/154367947/aa6d4b05-7b82-44e2-8434-cd5ecea803d0)
 
 </section>
 
@@ -65,7 +65,7 @@ If the current page has a bookmark, a bookmark icon will appear in this upper co
 
 Whether the icon appears or not, a long press in this area will open the Rename Bookmark dialog to give the (new or existing) bookmark a name.
 
-![Rename bookmark](https://github.com/mb1986/rm-hacks/assets/154367947/081b6b31-5152-49cb-93fc-6b5619b552f5)
+![Rename bookmark](https://github.com/mb1986/rm-hacks/assets/154367947/aa6d4b05-7b82-44e2-8434-cd5ecea803d0)
 
 </section>
 
