@@ -26,7 +26,7 @@ Clock (_HH_:_MM_) displays at the top of the toolbar
 
 Decreased toolbar width
 
-![Default toolbar width](https://github.com/mb1986/rm-hacks/assets/154367947/f8fc97d1-58eb-4a0d-8cab-6adc77a7e285) ![Decreased toolbar width](https://github.com/mb1986/rm-hacks/assets/154367947/8d398633-19db-4aff-be5c-c7bb463e6d06)
+![Default toolbar width](https://github.com/mb1986/rm-hacks/assets/154367947/8012bdfd-1105-45ab-bf3a-27722cc2d378) ![Decreased toolbar width](https://github.com/mb1986/rm-hacks/assets/154367947/bf93e3d5-142c-4b71-a560-d83dec01dd69)
 
 </section>
 
@@ -42,7 +42,7 @@ When the toolbar is closed a brush/tool icon displays instead of the default ope
 
 More stroke sizes, writing tools and eraser
 
-![More stroke sizes, writing tools](https://github.com/mb1986/rm-hacks/assets/154367947/2fd88c9b-7b79-45dc-a69c-2ab3423378be) ![More stroke sizes, eraser](https://github.com/mb1986/rm-hacks/assets/154367947/984f6646-03c6-4b88-b179-2243ce9915d7)
+![More stroke sizes, writing tools](https://github.com/mb1986/rm-hacks/assets/154367947/49a24169-cdcb-4a9a-b5bb-f9f1aaff1df9) ![More stroke sizes, eraser](https://github.com/mb1986/rm-hacks/assets/154367947/a75b2708-b124-42ee-a01b-a9a1202a5a54)
 
 </section>
 
@@ -50,7 +50,7 @@ More stroke sizes, writing tools and eraser
 
 QuickTools bar tool shortcuts.  Displays horizontally or vertically. Swipe up to show or hide the bar. Double tap to remove or move a tool.
 
-![QuickTools bar (horizontal)](https://github.com/mb1986/rm-hacks/assets/154367947/6663501c-36f8-40ab-8688-4075d789f9c6)
+![QuickTools bar (horizontal)](https://github.com/mb1986/rm-hacks/assets/154367947/f4d9816d-c575-424a-88d6-87ef6d1328ba)
 
 </section>
 
@@ -90,7 +90,7 @@ Bookmarks button to toggle bookmark and show navigation grid displays between th
 
 Short tap on this button opens/closes the bookmarks navigation grid.
 
-![Bookmarks navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/a2f45102-3dbd-4554-a22f-9d41c5656937)
+![First Page entry in bookmarks navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/ce265d7b-d569-44df-a663-410f49afc54d)
 
 </section>
 
@@ -126,7 +126,7 @@ Battery level and WiFi signal strength indicators display at the bottom of the t
 
 Above the My files documents list is a screen orientation button. Tap this button to select from four screen orientation modes--two portrait modes and two landscape modes (new in 0.0.10).
 
-![Screen orientation button](https://github.com/mb1986/rm-hacks/assets/154367947/2c8eade7-a3b3-4c6f-b72d-e425306ee982)
+![Screen orientation button](https://github.com/mb1986/rm-hacks/assets/154367947/a95422f0-729b-4238-a419-e4ad89e16309)
 
 </section>
 
@@ -134,7 +134,7 @@ Above the My files documents list is a screen orientation button. Tap this butto
 
 Short tap on the bookmarks button opens/closes the bookmarks navigation grid.
 
-![Bookmarks navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/a2f45102-3dbd-4554-a22f-9d41c5656937)
+![First Page entry in bookmarks navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/ce265d7b-d569-44df-a663-410f49afc54d)
 
 </section>
 
@@ -142,7 +142,7 @@ Short tap on the bookmarks button opens/closes the bookmarks navigation grid.
 
 Compressed List option for document lists
 
-![Compressed List option for document lists](https://github.com/mb1986/rm-hacks/assets/154367947/caeeef50-af97-4729-b453-ef94e02d0348)
+![Compressed files list](https://github.com/mb1986/rm-hacks/assets/154367947/18916e1a-a18f-4ace-9b62-a6160a3ff378)
 
 </section>
 
@@ -150,7 +150,7 @@ Compressed List option for document lists
 
 Tags are alphabetized on Menu &#x21D2; Tags display
 
-![Alphabetized tags filter list](https://github.com/mb1986/rm-hacks/assets/154367947/586166e1-5fea-47eb-a08e-880a22f63864)
+![Alphabetized tags filter list](https://github.com/mb1986/rm-hacks/assets/154367947/86f91e9e-28f4-4c0d-b262-a6f2f960ab9a)
 
 </section>
 
@@ -166,7 +166,7 @@ Swipe two fingers up from the bottom of the page to cycle between two recent doc
 
 Tap the current page/page count numbers to open fast page scroll.
 
-![Tap current page/page count for fast page scroll](https://github.com/mb1986/rm-hacks/assets/154367947/4db89c6d-aa51-4ca0-8977-340624c73a06)
+![Tap current page/page count for fast page scroll](https://github.com/mb1986/rm-hacks/assets/154367947/c1aca8b3-38f9-40b2-ba94-b354b410fd59)
 
 </section>
 
@@ -272,7 +272,7 @@ Enable sleep mode by swiping up from the top of the screen (light or deep sleep 
 
 Display `...zzZ` in the top right corner during light sleep mode instead of a big black banner.
 
-![Replaced sleep-mode banner with ...zzZ](https://github.com/mb1986/rm-hacks/assets/154367947/a966c0b7-83b0-48d4-8314-26509a0fe5f6)
+![Replaced sleep-mode banner with ...zzZ](https://github.com/mb1986/rm-hacks/assets/154367947/1b939d20-e81a-4fda-828c-04ea68588037)
 
 </section>
 
@@ -308,7 +308,7 @@ Tap in the top corner opposite the toolbar to toggle a bookmark for the current 
 
 Long press in the top corner opposite the toolbar to create a named bookmark or to change the name of an existing one.
 
-![Rename bookmark](https://github.com/mb1986/rm-hacks/assets/154367947/081b6b31-5152-49cb-93fc-6b5619b552f5)
+![Rename bookmark](https://github.com/mb1986/rm-hacks/assets/154367947/aa6d4b05-7b82-44e2-8434-cd5ecea803d0)
 
 </section>
 
@@ -316,7 +316,7 @@ Long press in the top corner opposite the toolbar to create a named bookmark or 
 
 Toolbar bookmarks button shows all bookmarks in the currently open document.
 
-![Bookmarks navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/a2f45102-3dbd-4554-a22f-9d41c5656937)
+![First Page entry in bookmarks navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/ce265d7b-d569-44df-a663-410f49afc54d)
 
 </section>
 
@@ -332,7 +332,7 @@ Long press the bookmarks toolbar button to toggle a bookmark for the current pag
 
 Long press the bookmark grid item from the bookmarks menu to rename the bookmark.
 
-![Rename bookmark](https://github.com/mb1986/rm-hacks/assets/154367947/081b6b31-5152-49cb-93fc-6b5619b552f5)
+![Rename bookmark](https://github.com/mb1986/rm-hacks/assets/154367947/aa6d4b05-7b82-44e2-8434-cd5ecea803d0)
 
 </section>
 
