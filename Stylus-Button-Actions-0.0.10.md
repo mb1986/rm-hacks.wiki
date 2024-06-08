@@ -1,11 +1,15 @@
 # Stylus Button Actions
 
+<section>
+
 [rM Hacks Documentation](rM-Hacks-Documentation-0.0.10) &#x21D2; [Stylus Button Actions](Stylus-Button-Actions-0.0.10)
 
 Stylus configuration adds support for various click patterns and behaviors for the stylus button.
 
   * [Click, Double click, Triple click](#click-double-click-triple-click)
   * [Press and Hold](#press-and-hold)
+
+</section>
 
 ---
 
