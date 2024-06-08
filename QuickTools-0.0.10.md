@@ -1,5 +1,7 @@
 # QuickTools
 
+<section>
+
 [rM Hacks Documentation](rM-Hacks-Documentation-0.0.10) &#x21D2; [QuickTools](QuickTools-0.0.10)
 
 The QuickTools feature allows you to define a custom set of preconfigured tools (writing tools, eraser(s), and/or selection tool).
@@ -13,6 +15,8 @@ QuickTools Configuration options control how this set of tools displays (horizon
   * [QuickTools hides behind the toolbar (when QuickTools is vertical)](#quicktools-hides-behind-the-toolbar-when-quicktools-is-vertical)
   * [QuickTools details](#quicktools-details)
   * [QuickTools details background](#quicktools-details-background)
+
+</section>
 
 ---
 
