@@ -1,5 +1,7 @@
 # Settings / Configuration
 
+<section>
+
 [rM Hacks Documentation](rM-Hacks-Documentation-0.0.10) &#x21D2; [Settings Configuration](Settings-Configuration-0.0.10)
 
 The rM Hacks Configuraion menus contain settings to enable and disable the many available features.
@@ -12,6 +14,8 @@ The rM Hacks Configuraion menus contain settings to enable and disable the many 
   * [QuickTools Configuration](#QuickTools-Configuration)
   * [Gestures Configuration](#Gestures-Configuration)
   * [Stylus Configuration](#Stylus-Configuration)
+
+</section>
 
 ---
 
@@ -32,6 +36,8 @@ to open the rM Hacks Configuration page.
 
 ------------------------------------------------------------
 
+<section>
+
 ## General Settings
 
   * [Compressed files list](#compressed-files-list)
@@ -46,6 +52,8 @@ to open the rM Hacks Configuration page.
   * [Selection tool shortcut](#selection-tool-shortcut)
   * [Zoom shortcuts](#zoom-shortcuts)
   * [Transparent Sleepscreen](#transparent-sleepscreen)
+
+</section>
 
 <section>
 
@@ -187,6 +195,8 @@ Allow transparent png for suspended png (located in /usr/share/remarkable).
 
 ------------------------------------------------------------
 
+<section>
+
 ## Document Configuration
 
   * [Hide document close button &#x24E7;](#hide-document-close-button-ⓧ)
@@ -201,6 +211,8 @@ Allow transparent png for suspended png (located in /usr/share/remarkable).
   * [Button to open files in Layers menu](#button-to-open-files-in-layers-menu)
   * [Split Document](#split-document)
   * [Hide grayed-out features](#hide-grayed-out-features)
+
+</section>
 
 <section>
 
@@ -264,8 +276,8 @@ New in 0.0.10.
 
 Hide the pdf and epub black border that appears when view is adjusted.
 
-![PDF border shows](https://github.com/mb1986/rm-hacks/assets/154367947/8569714a-ff5b-423e-a028-fa328ff7bb0c)
-![PDF border hidden](https://github.com/mb1986/rm-hacks/assets/154367947/d5c4e61d-a2ed-491f-9753-40dfe5ea2cd8)
+![PDF border shows](https://github.com/mb1986/rm-hacks/assets/154367947/09799f4c-6ab6-4abd-9a10-65012b0af35e)
+![PDF border hidden](https://github.com/mb1986/rm-hacks/assets/154367947/cf6e933e-5864-4f18-ae8d-3504917bdc13)
 
 </section>
 
@@ -349,6 +361,8 @@ Features that are grayed out in the Share Tool menu will not show to users who a
 
 ------------------------------------------------------------
 
+<section>
+
 ## Toolbar Configuration
 
 See also [Toolbar](Toolbar-0.0.10).
@@ -364,6 +378,8 @@ See also [Toolbar](Toolbar-0.0.10).
   * [Hacks configuration button](#hacks-configuration-button)
   * [Document battery and wifi icons](#document-battery-and-wifi-icons)
   * [Hide text tool](#hide-text-tool)
+
+</section>
 
 <section>
 
@@ -496,6 +512,8 @@ The Text Tool will be hidden and will not interfere with your workflow.
 
 ------------------------------------------------------------
 
+<section>
+
 ## Bookmarks Configuration
 
 See also [Bookmarks](Bookmarks-0.0.10).
@@ -504,6 +522,8 @@ See also [Bookmarks](Bookmarks-0.0.10).
   * [Bookmarks corner tap](#bookmarks-corner-tap)
   * [First page bookmark](#first-page-bookmark)
   * [Last page bookmark](#last-page-bookmark)
+
+</section>
 
 <section>
 
@@ -547,6 +567,8 @@ This setting adds 'Last Page' to the bookmarks grid.
 
 ------------------------------------------------------------
 
+<section>
+
 ## QuickTools Configuration
 
 See also [QuickTools](QuickTools-0.0.10).
@@ -558,6 +580,8 @@ See also [QuickTools](QuickTools-0.0.10).
   * [QuickTools as header](#quicktools-as-header)
   * [QuickTools details](#quicktools-details)
   * [QuickTools details background](#quicktools-details-background)
+
+</section>
 
 <section>
 
@@ -641,10 +665,6 @@ Then opening the toolbar will place the toolbar **over** the QuickTools, _hiding
 
 Replace the toolbar toggle with the QuickTools bar.
 
-</section>
-
-<section>
-
 In horizontal mode, when this setting is off, the QuickTools bar shows to the side of the toolbar toggle.
 
 ![QuickTools as header off](https://github.com/mb1986/rm-hacks/assets/154367947/8c0457bd-a4e0-46a8-948e-e57224416dde)
@@ -709,6 +729,8 @@ When this setting is on, the colors appear with backgrounds filled in.
 
 ------------------------------------------------------------
 
+<section>
+
 ## Gestures Configuration
 
 See also [Gestures](Gestures-0.0.10).
@@ -726,6 +748,8 @@ See also [Gestures](Gestures-0.0.10).
   * [Reset viewport & toolbar new gesture](#reset-viewport--toolbar-new-gesture)
   * [Gesture to force screen refresh](#gesture-to-force-screen-refresh)
   * [Screenshot gesture](#screenshot-gesture)
+
+</section>
 
 <section>
 
