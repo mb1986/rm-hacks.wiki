@@ -1,5 +1,7 @@
 # Strokes
 
+<section>
+
 [rM Hacks Documentation](rM-Hacks-Documentation-0.0.10) &#x21D2; [Strokes](Strokes-0.0.10)
 
 There are normally three stroke sizes (line thicknesses) for all the writing tools except highlighter and for the eraser tool.  The sizes are Thin, Medium, and Thick.
@@ -8,6 +10,8 @@ rM Hacks adds additional stroke sizes, five additional for the writing tools and
 
   * [Writing tools](#writing-tools)
   * [Eraser](#eraser)
+
+</section>
 
 ---
 
