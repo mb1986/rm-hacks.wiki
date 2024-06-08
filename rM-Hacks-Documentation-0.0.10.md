@@ -1,5 +1,7 @@
 # rM Hacks Documentation
 
+<section>
+
 [rM Hacks Documentation](rM-Hacks-Documentation-0.0.10)
 
 The rM Hacks Documentation can be found at
@@ -12,7 +14,11 @@ https://github.com/mb1986/rm-hacks/wiki
   * [Features Overview](#features-overview)
   * [Features Deep Dive](#features-deep-dive)
 
+</section>
+
 ---
+
+<section>
 
 ## Installation
 
@@ -21,6 +27,8 @@ See [Installation](Installation) for steps connecting to the tablet via ssh and 
 Also see [SSH Access](https://remarkable.guide/guide/access/ssh.html) (https://remarkable.guide/guide/access/ssh.html) for more information about ssh access.
 
 In addition, see the installation instructions in the [rM Hacks README](https://github.com/mb1986/rm-hacks/blob/main/README.md).
+
+</section>
 
 --------------------------------------------------
 
@@ -195,10 +203,6 @@ See [Features Overview](Features-Overview-0.0.10) for more details.
 ### Toolbar
 
 In addition to the Toolbar additions section above, also see [Toolbar](Toolbar-0.0.10).
-
-</section>
-
-<section>
 
 ### Gestures
 
