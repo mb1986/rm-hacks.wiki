@@ -4,6 +4,7 @@
 
 This PDF file can be uploaded to the tablet for referencing there.
 
-[rm-hacks-documentation-0.0.10.pdf](https://github.com/knox-dawson/rm-hacks/files/14365472/rm-hacks-documentation-0.0.10.pdf)
+[rm-hacks-documentation-0.0.10.pdf](https://github.com/user-attachments/files/15746011/rm-hacks-documentation-0.0.10.pdf)
+
 
 
