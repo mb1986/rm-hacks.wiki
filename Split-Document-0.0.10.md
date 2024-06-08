@@ -1,5 +1,7 @@
 # Split Document
 
+<section>
+
 [rM Hacks Documentation](rM-Hacks-Documentation-0.0.10) &#x21D2; [Split Document](Split-Document-0.0.10)
 
 The Split Document, or "Split doc", feature allows you to open and edit two documents at once, or to edit two places in the same document.
@@ -16,6 +18,8 @@ Enable the "Main doc" feature by toggling on the "Button to open files in Layers
   * [Horizontal](#horizontal)
   * [Vertical](#vertical)
   * [No Split](#no-split)
+
+</section>
 
 ---
 
