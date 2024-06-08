@@ -1,5 +1,7 @@
 # Bookmarks
 
+<section>
+
 [rM Hacks Documentation](rM-Hacks-Documentation-0.0.10) &#x21D2; [Bookmarks](Bookmarks-0.0.10)
 
 rM Hacks provides a bookmarks feature for all documents --  Notebooks, PDFs, and Ebooks.
@@ -9,11 +11,13 @@ rM Hacks provides a bookmarks feature for all documents --  Notebooks, PDFs, and
   * [First page bookmark](#first-page-bookmark)
   * [Last page bookmark](#last-page-bookmark)
 
+</section>
+
 ---
 
-## Bookmarks feature
-
 <section>
+
+## Bookmarks feature
 
 Enable this setting to use bookmarks.  A bookmarks icon will appear in the toolbar.
 
@@ -47,9 +51,9 @@ When the bookmarks navigation grid is visible, long press any bookmark entry to 
 
 --------------------------------------------------
 
-## Bookmarks corner tap
-
 <section>
+
+## Bookmarks corner tap
 
 If this setting is enabled, then in addition to the bookmarks icon in the toolbar, an area in the top corner opposite the toolbar will become active.
 
@@ -79,9 +83,9 @@ That name will appear in the bookmarks navigation grid along with the page numbe
 
 --------------------------------------------------
 
-## First page bookmark
-
 <section>
+
+## First page bookmark
 
 If this setting is enabled, a First Page entry will appear in the bookmarks navigation grid.
 
@@ -101,9 +105,9 @@ The First Page (and Last Page) entry will not appear if the document has only on
 
 --------------------------------------------------
 
-## Last page bookmark
-
 <section>
+
+## Last page bookmark
 
 If this setting is enabled, a Last Page entry will appear in the bookmarks navigation grid.
 
