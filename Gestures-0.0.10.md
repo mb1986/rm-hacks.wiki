@@ -1,5 +1,7 @@
 # Gestures
 
+<section>
+
 [rM Hacks Documentation](rM-Hacks-Documentation-0.0.10) &#x21D2; [Gestures](Gestures-0.0.10)
 
 Many new gestures can be enabled (or disabled) with rM Hacks.
@@ -18,6 +20,8 @@ Many new gestures can be enabled (or disabled) with rM Hacks.
   * [Reset viewport](#reset-viewport)
   * [Show / hide toolbar](#show--hide-toolbar)
   * [Screenshot gesture](#screenshot-gesture)
+
+</section>
 
 ---
 
