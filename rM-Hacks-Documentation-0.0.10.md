@@ -36,7 +36,7 @@ In addition, see the installation instructions in the [rM Hacks README](https://
 
 ## What's new?
 
-See also [Releases](https://github.com/mb1986/rm-hacks/releases).
+See also [Releases](https://github.com/mb1986/rm-hacks/releases) and [CHANGELOG.md](https://github.com/mb1986/rm-hacks/blob/main/CHANGELOG.md).
 
 - Screenshots with long press on power button or 5-finger long press (new in 0.0.10)
 - ScreenShare everywhere, including outside of documents (new in 0.0.10)
