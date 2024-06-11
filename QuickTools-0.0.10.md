@@ -90,7 +90,7 @@ When this setting is on, the QuickTools bar again overlays the toolbar toggle.
 
 ![QuickTools vertical as header on](https://github.com/mb1986/rm-hacks/assets/154367947/a3cdf2ea-6658-47d0-9aae-8f66cd792230)
 
-</section
+</section>
 
 <section>
 
