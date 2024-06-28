@@ -57,10 +57,11 @@ In this example, the page's template is showing.
 
 In landscape mode, only the center portion of the sleep screen displays, which is why I added '...zzZ' multiple times in the above convert command.
 
-![sleep2-25](https://github.com/mb1986/rm-hacks/assets/154367947/7caa0386-a672-4e88-a6f7-a8d769ab4ee4)
+![Transparent Sleep Screen, landscape](https://github.com/mb1986/rm-hacks/assets/154367947/7caa0386-a672-4e88-a6f7-a8d769ab4ee4)
 
 ## Security
 
 Keep in mind that since the contents of the page will be visible when the tablet goes to sleep, you will need to take steps to prevent sensitive information from being accidentally exposed.
 
 One step, of course, is not to enable light sleep and not to upload a transparent sleep screen.  But if you like those features, just be sure you don't have sensitive information visible when you put your table to sleep.
+
